@@ -1,0 +1,88 @@
+{
+  "data": "2026-11-29",
+  "item_escolhido": 1,
+  "criterio": "Nenhum dos três itens é ato judicial, sanção, norma ou decisão administrativa (critério 1): são três preprints do arXiv. O item 1 vence pelo critério 2, porque mede a divisão de culpa em responsabilidade civil por IA, tese que a curadoria liga ao debate do PL 2338/2023 e que se transpõe ao direito brasileiro por analogia (art. 945 do Código Civil), e traz risco acionável para quem atua em indenização (critério 3). Os itens 2 e 3 tratam de comportamento e de treino de modelos, sem tese jurídica transponível.",
+  "paragrafo": "Um preprint do arXiv, de 24/11/2026, de pesquisadores da Universidade de Maryland e da faculdade de direito da Universidade de Missouri-Kansas City, testou como jurados simulados dividem a culpa em casos de ilícito culposo com IA generativa. Foram 199 participantes norte-americanos, recrutados online, que julgaram cenários hipotéticos, como um falso sequestro e uma perda de dados, e distribuíram percentuais de culpa entre vítima, fornecedor e usuário. Cerca de 36% atribuíram culpa ao próprio sistema de IA. Como a IA não é pessoa para o direito, essa culpa vazou para a vítima ou o usuário em 27% a 73% desses registros, conforme o método de cálculo. Para quem advoga em responsabilidade civil, o estudo mede um mecanismo que desloca a culpa, com efeito direto sobre a indenização, e é dado empírico para o debate do PL 2338/2023. Ressalva: o trabalho não tem revisão por pares, usa amostra online e casos hipotéticos, e as doutrinas testadas são dos EUA, sem equivalente direto no direito brasileiro, que adota culpa concorrente com redução proporcional (art. 945 do Código Civil). A transposição é analógica.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Estudo · arXiv",
+      "titulo": "Jurado simulado culpa a IA. *A culpa pode ir ao usuário ou à vítima.*",
+      "assinatura": true,
+      "rodape": "arXiv 2611.32188 · 24/11/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A IA não é pessoa. Então a culpa *vaza para o usuário ou a vítima.*",
+      "contexto": "Em estudo nos EUA com 199 jurados simulados, cerca de 36% culparam o próprio sistema de IA. O vazamento apareceu em 27% a 73% desses registros."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O estudo",
+      "titulo": "Quatro cenários, três fases",
+      "blocos": [
+        "Cada jurado julgou dois de quatro casos hipotéticos: falso sequestro, plano de emagrecimento, manuscrito vazado e perda de dados.",
+        "Em três fases, dividiu a culpa entre vítima, fornecedor e usuário, com e sem doutrinas americanas de *limiar de culpa*."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Para onde foi a *culpa dada à IA*",
+      "cartoes": [
+        {
+          "t": "O vazamento",
+          "d": "Na medida mais ampla, a culpa vazou em 71 de 97 registros que culpavam a IA: 23 só para a vítima, 31 só para o usuário, 17 para ambos. A taxa vai de 27% a 73% conforme o cálculo.",
+          "destaque": true
+        },
+        {
+          "t": "As regras de corte",
+          "d": "Ao rever a culpa, os jurados raramente cruzaram o limiar. Nas justificativas, não citaram a doutrina nem a consequência em dinheiro."
+        }
+      ],
+      "ressalva": "Preprint sem revisão por pares. Amostra online, casos hipotéticos e doutrinas dos EUA sem equivalente direto no Brasil: a transposição é analogia.",
+      "fonte": "arXiv 2611.32188, de 24/11/2026. Resumo e versão HTML lidos em arxiv.org.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Se o jurado culpa a IA, *quem paga?*",
+      "pontos": [
+        {
+          "t": "A culpa pode mudar de lugar",
+          "d": "No experimento, a culpa atribuída à IA foi parar na vítima ou no usuário, com efeito direto sobre a indenização."
+        },
+        {
+          "t": "No Brasil, é analogia",
+          "d": "As doutrinas são dos EUA. Aqui vale a culpa concorrente do art. 945 do Código Civil. É dado para o debate do PL 2338/2023."
+        },
+        {
+          "t": "O que os autores propõem",
+          "d": "Responsabilidade solidária de quem implanta ou usa IA generativa sem cuidado razoável. É proposta normativa, não resultado medido."
+        }
+      ],
+      "envio": "Envie a quem atua em responsabilidade civil"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*64* itens triados. *3* entregues.",
+      "texto": "Hoje: estudo mede para onde vai a culpa atribuída à IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Em um experimento nos EUA, 199 jurados simulados dividiram a culpa em casos hipotéticos de ilícito culposo com IA generativa. Cerca de 36% culparam o próprio sistema. Como a IA não é pessoa para o direito, essa culpa vazou para a vítima ou para o usuário em 27% a 73% desses registros, conforme o método de cálculo.\n\nA ressalva: é um preprint, sem revisão por pares, com amostra online e casos hipotéticos. As doutrinas testadas são norte-americanas e não têm equivalente direto no Brasil, que adota culpa concorrente com redução proporcional (art. 945 do Código Civil). A leitura para cá é analogia.\n\nInteressa a quem atua em responsabilidade civil: o estudo mede um mecanismo pelo qual a presença da IA desloca a culpa, com efeito direto sobre a indenização. É dado empírico para o debate do PL 2338/2023.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #responsabilidadecivil #inteligenciaartificial #direitodigital #advocacia",
+  "narracao": [
+    "Jurados simulados culparam a própria inteligência artificial. E a culpa pode ir para o usuário ou a vítima.",
+    "Cerca de 36 por cento dos 199 jurados culparam o sistema. Mas a inteligência artificial não é pessoa para o direito, e a culpa vaza para usuário ou vítima.",
+    "Cada um julgou dois de quatro casos hipotéticos e dividiu a culpa entre vítima, fornecedor e usuário.",
+    "O vazamento apareceu em 27 a 73 por cento desses registros, conforme o cálculo. Ressalva: é estudo sem revisão por pares, com amostra recrutada pela internet e casos hipotéticos. As doutrinas são americanas: para o Brasil, é analogia.",
+    "Em responsabilidade civil, o risco é a culpa mudar de lugar e afetar a indenização.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}

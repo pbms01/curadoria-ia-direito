@@ -1,0 +1,91 @@
+{
+  "template": "v3",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "pt_BR-cadu-medium@e929968c3761",
+  "length_scale": 0.75,
+  "duracao_s": 47.0,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 5.65,
+      "fim": 5.8,
+      "palavras": 18
+    },
+    {
+      "slide": 2,
+      "inicio": 5.8,
+      "fala_inicio": 5.98,
+      "fala_fim": 14.94,
+      "fim": 15.09,
+      "palavras": 29
+    },
+    {
+      "slide": 3,
+      "inicio": 15.09,
+      "fala_inicio": 15.27,
+      "fala_fim": 20.3,
+      "fim": 20.45,
+      "palavras": 17
+    },
+    {
+      "slide": 4,
+      "inicio": 20.45,
+      "fala_inicio": 20.63,
+      "fala_fim": 34.24,
+      "fim": 34.39,
+      "palavras": 38
+    },
+    {
+      "slide": 5,
+      "inicio": 34.39,
+      "fala_inicio": 34.57,
+      "fala_fim": 38.87,
+      "fim": 39.02,
+      "palavras": 15
+    },
+    {
+      "slide": 6,
+      "inicio": 39.02,
+      "fala_inicio": 39.2,
+      "fala_fim": 46.0,
+      "fim": 47.0,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3459578,
+  "sha256": "6e72dd26203bcda583162e55d9b5367bde7f208172732faf9143519f69332b28",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "Jurados simulados culparam a própria inteligência artificial e a culpa pode ir para o usuário ou a vítima.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 2,
+      "ouvido": "Cerca de 36% do 199 jurados culparam o sistema, mas a inteligência artificial não é pessoa  para o direito e a culpa vaza para o usuário ou vítima.",
+      "distancia": 0.114
+    },
+    {
+      "slide": 3,
+      "ouvido": "Cada um julgou dois de quatro casos hipotéticos e dividiu a culpa entre  Vítima, fornecedor e usuário.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 4,
+      "ouvido": "O vazamento apareceu em 27 a 73% desses registros, conforme o cálculo.  Resalva, estudo sem revisão por pares, com amostra recultada pela internet e casos hipotéticos.  As doutrinas são americanas. Para o Brasil, é analogia.",
+      "distancia": 0.119
+    },
+    {
+      "slide": 5,
+      "ouvido": "Em responsabilidade civil, o risco é a culpa mudar de lugar e afetar a indenização.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
