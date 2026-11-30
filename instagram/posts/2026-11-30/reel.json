@@ -1,0 +1,91 @@
+{
+  "template": "v3",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "pt_BR-cadu-medium@e929968c3761",
+  "length_scale": 0.75,
+  "duracao_s": 47.6,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 4.13,
+      "fim": 4.28,
+      "palavras": 15
+    },
+    {
+      "slide": 2,
+      "inicio": 4.28,
+      "fala_inicio": 4.46,
+      "fala_fim": 12.0,
+      "fim": 12.15,
+      "palavras": 21
+    },
+    {
+      "slide": 3,
+      "inicio": 12.15,
+      "fala_inicio": 12.33,
+      "fala_fim": 20.05,
+      "fim": 20.2,
+      "palavras": 26
+    },
+    {
+      "slide": 4,
+      "inicio": 20.2,
+      "fala_inicio": 20.38,
+      "fala_fim": 32.57,
+      "fim": 32.72,
+      "palavras": 35
+    },
+    {
+      "slide": 5,
+      "inicio": 32.72,
+      "fala_inicio": 32.9,
+      "fala_fim": 39.46,
+      "fim": 39.61,
+      "palavras": 20
+    },
+    {
+      "slide": 6,
+      "inicio": 39.61,
+      "fala_inicio": 39.79,
+      "fala_fim": 46.6,
+      "fim": 47.6,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3485128,
+  "sha256": "cd7ec0f5144aacff6aae6ddd03b2646825f89a8382004b1c1d1fc743eaa438d6",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "No Reino Unido, um juiz não conseguiu decidir se um vídeo era falso ou autêntico.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 2,
+      "ouvido": "Segundo uma reportagem, juízes britânicos já decidem, em dezenas de casos, se a prova  foi criada ou manipulada com inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 3,
+      "ouvido": "Numa disputa de família, o vídeo veio com saltos na marcação de tempo.  O perito não achou sinal de conteúdo artificial, mas não excluiu a hipótese.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 4,
+      "ouvido": "A reportagem conta mais de 20 casos de precedentes inexistentes atribuídos à inteligência artificial.  Ressalva! A fonte é jornalística. As sentenças não foram conferidas e os números são da reportagem.  Para o Brasil, é inferência.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 5,
+      "ouvido": "Quem advoga precisa perguntar se a prova digital resiste à dúvida.  Uma prova verdadeira também pode ser atacada como sintética.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo Premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

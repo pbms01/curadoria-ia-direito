@@ -1,0 +1,88 @@
+{
+  "data": "2026-11-30",
+  "item_escolhido": 1,
+  "criterio": "Único item que trata de atos judiciais com efeito na prática de quem advoga (critério 1): um levantamento de sentenças britânicas sobre prova possivelmente criada ou manipulada com IA, com risco probatório acionável (critério 3). Os itens 2 e 3 são preprints de avaliação de modelos, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "O Bureau of Investigative Journalism (TBIJ) publicou em 26/11/2026 um levantamento de sentenças publicadas de tribunais do Reino Unido. Segundo a reportagem, há dezenas de casos em que juízes precisaram decidir se uma prova central foi criada ou manipulada com IA, e mais de 20 em que a citação de precedentes inexistentes foi atribuída a ferramentas de IA. No caso de abertura, uma disputa de família na High Court, um vídeo que a mãe apontou como extraído do telefone do pai tinha saltos na marcação de tempo. O perito não encontrou sinal de conteúdo artificial, mas não excluiu a hipótese, e o juiz declarou não conseguir concluir nem pela falsificação nem pela autenticidade. Para quem advoga, o problema sai da citação falsa, que se confere pela existência do julgado, e chega à autenticidade da prova e à contestação de prova genuína como sintética. Ressalva: a fonte é jornalística, as sentenças não foram conferidas e os números são da reportagem; a leitura para o processo brasileiro é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Levantamento · Reino Unido",
+      "titulo": "Vídeo falso ou autêntico? *Um juiz britânico não soube dizer.*",
+      "assinatura": true,
+      "rodape": "Reportagem do TBIJ · 26/11/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "No Reino Unido, juízes já precisam decidir se a prova *foi feita por IA.*",
+      "contexto": "O Bureau of Investigative Journalism leu sentenças britânicas e relata dezenas de casos de prova central possivelmente criada ou manipulada com IA."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Uma disputa de família",
+      "blocos": [
+        "Na High Court, a mãe apontou um vídeo como extraído do telefone do pai. Havia saltos na marcação de tempo.",
+        "O perito não achou sinal de conteúdo artificial, mas não o descartou. O juiz não concluiu se era *falso ou autêntico.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "O que a reportagem *leu nas sentenças*",
+      "cartoes": [
+        {
+          "t": "Prova contestada",
+          "d": "Dezenas de casos em que o juiz teve de decidir se a prova central foi criada ou manipulada com IA. A alegação \"pode ter sido o ChatGPT\", para explicar inconsistências, foi rejeitada.",
+          "destaque": true
+        },
+        {
+          "t": "Citação inexistente",
+          "d": "Mais de 20 casos de precedentes inexistentes atribuídos a IA. Para advogado ouvido, é um piso: a maioria das sentenças de cortes locais não é publicada."
+        }
+      ],
+      "ressalva": "Fonte jornalística: as sentenças não foram conferidas e os números são da reportagem. A leitura para o processo brasileiro é inferência.",
+      "fonte": "TBIJ, \"AI is throwing the court system into disarray\", 26/11/2026. Lida em thebureauinvestigates.com.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Sua prova digital *resiste à dúvida?*",
+      "pontos": [
+        {
+          "t": "O risco mudou de lugar",
+          "d": "Citação falsa se confere pela existência do julgado. No caso relatado, nem perito nem juiz concluíram se o vídeo era autêntico."
+        },
+        {
+          "t": "Até prova verificada gera dúvida",
+          "d": "Em pesquisa citada pela reportagem, 9 de 11 júris simulados absolveram por unanimidade apesar de vídeo verificado por perito."
+        },
+        {
+          "t": "No Brasil, é inferência",
+          "d": "O levantamento é britânico. Serve de alerta para prova digital e cadeia de custódia, não de precedente."
+        }
+      ],
+      "envio": "Envie a quem atua em casos com prova digital"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*84* itens triados. *3* entregues.",
+      "texto": "Hoje: juízes britânicos diante de prova possivelmente feita por IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "No Reino Unido, um juiz declarou não conseguir concluir se um vídeo central em uma disputa de família era falso ou autêntico. O perito não achou sinal de conteúdo artificial, mas não excluiu a hipótese. O caso abre um levantamento do Bureau of Investigative Journalism (TBIJ), de 26/11/2026: segundo a reportagem, há dezenas de casos em que o juiz teve de decidir se a prova central foi criada ou manipulada com IA.\n\nA ressalva: a fonte é jornalística. As sentenças não foram conferidas e os números são da reportagem. A leitura para o processo brasileiro é inferência.\n\nInteressa a quem atua com prova digital: o risco deixa de ser só a citação falsa e passa a incluir a autenticidade da prova e a alegação de que uma prova verdadeira é sintética.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #deepfake #direitodigital #advocacia",
+  "narracao": [
+    "No Reino Unido, um juiz não conseguiu decidir se um vídeo era falso ou autêntico.",
+    "Segundo uma reportagem, juízes britânicos já decidem, em dezenas de casos, se a prova foi criada ou manipulada com inteligência artificial.",
+    "Numa disputa de família, o vídeo veio com saltos na marcação de tempo. O perito não achou sinal de conteúdo artificial, mas não excluiu a hipótese.",
+    "A reportagem conta mais de vinte casos de precedentes inexistentes atribuídos à inteligência artificial. Ressalva: a fonte é jornalística, as sentenças não foram conferidas e os números são da reportagem. Para o Brasil, é inferência.",
+    "Quem advoga precisa perguntar se a prova digital resiste à dúvida. Uma prova verdadeira também pode ser atacada como sintética.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}
