@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-01",
+  "item_escolhido": 1,
+  "criterio": "Único item que é ato judicial (critério 1): decisão que nega medida protetiva contra a divulgação de imagem feita com IA, com risco acionável para quem advoga em casos de imagem (critério 3). Os itens 2 e 3 são preprints de avaliação de agentes e de modelos, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "A Maine District Court (EUA) extinguiu o pedido de medida protetiva de uma integrante do comitê escolar de Bangor contra quem publicou uma imagem gerada ou alterada por IA. Ela trazia o rosto do marido da autora, vereador, sobre o corpo seminu de um homem em situação de rua e, atrás, uma figura feminina vestida, com o rosto dela, abraçando o torso. O pedido dependia de a imagem configurar contato sexual simulado na lei do Maine sobre divulgação não autorizada de imagens privadas, que remete ao conceito penal de contato sexual: toque de genitais ou ânus com finalidade sexual ou ofensiva. Para o juízo, a imagem não envolve essa anatomia nem o elemento subjetivo, e é discurso protegido sobre matéria de interesse público. Para quem advoga, o caso mostra que conteúdo sintético pode escapar de tipos de imagem íntima definidos pela anatomia. Ressalva: a fonte é um post de Eugene Volokh com trechos da decisão; o original não foi localizado, e data, juízo e cargos das partes não foram confirmados. A relação com o direito brasileiro é leitura da curadoria.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Deepfake de políticos eleitos. *Não era imagem íntima ilegal.*",
+      "assinatura": true,
+      "rodape": "The Volokh Conspiracy (Reason) · 30/11/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A lei do Maine pedia contato sexual simulado. *A imagem de IA não se encaixou.*",
+      "contexto": "Uma integrante do comitê escolar de Bangor pediu medida protetiva contra quem publicou a imagem. O juízo extinguiu o pedido."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Dois rostos, uma montagem",
+      "blocos": [
+        "A imagem pôs o rosto de um vereador de Bangor sobre o corpo seminu de um homem em situação de rua.",
+        "Atrás, uma figura feminina vestida, com o rosto da autora, *abraça o torso.* O vereador é marido dela."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Pedido extinto: *discurso protegido*",
+      "cartoes": [
+        {
+          "t": "Fora da definição",
+          "d": "A lei remete ao conceito penal de contato sexual: toque de genitais ou ânus com finalidade sexual ou ofensiva. Para o juízo, a imagem não traz essa anatomia nem o elemento subjetivo.",
+          "destaque": true
+        },
+        {
+          "t": "Interesse público",
+          "d": "O juízo classificou a imagem como discurso protegido sobre matéria de interesse público e extinguiu o pedido de medida protetiva."
+        }
+      ],
+      "ressalva": "Fonte: post com trechos da decisão; o original não foi localizado. Data, juízo e cargos não confirmados. A leitura para o Brasil é inferência.",
+      "fonte": "Eugene Volokh, The Volokh Conspiracy (Reason), 30/11/2026, com trechos da decisão. Original não lido.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "A imagem do caso *cabe na definição legal?*",
+      "pontos": [
+        {
+          "t": "A definição decide",
+          "d": "No Maine, a lei pedia simulação de toque de genitais ou ânus com fim sexual ou ofensivo. Para o juízo, a imagem não trazia isso."
+        },
+        {
+          "t": "Tipo pensado para imagem real",
+          "d": "Para a curadoria, definições anatômicas pensadas para imagens reais podem deixar de fora o conteúdo sintético sugestivo."
+        },
+        {
+          "t": "No Brasil, é inferência",
+          "d": "A comparação com o art. 216-B do Código Penal e com o projeto de lei de deepfakes é leitura da curadoria, não do post."
+        }
+      ],
+      "envio": "Envie a quem atua em casos de deepfake"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*60* itens triados. *3* entregues.",
+      "texto": "Hoje: juízo do Maine afasta lei de imagem íntima em deepfake. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "No Maine (EUA), uma integrante do comitê escolar de Bangor pediu medida protetiva contra quem publicou uma imagem feita com IA: o rosto do marido dela, vereador, sobre o corpo seminu de um homem em situação de rua e, atrás, uma figura feminina vestida, com o rosto dela, abraçando o torso. O juízo extinguiu o pedido. A lei de imagens privadas pedia contato sexual simulado, e a imagem não se encaixou. Para o juízo, é discurso protegido sobre matéria de interesse público.\n\nA ressalva: a fonte é um post do professor Eugene Volokh, de 30/11/2026, com trechos da decisão. O original não foi localizado, e data, juízo e cargos das partes não foram confirmados. A leitura para o Brasil é inferência.\n\nInteressa a quem atua em casos de deepfake: tipos de imagem íntima definidos pela anatomia podem não alcançar o conteúdo sintético apenas sugestivo.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #deepfake #direitodeimagem #direitodigital #advocacia",
+  "narracao": [
+    "Nos Estados Unidos, uma imagem de inteligência artificial com o rosto de dois políticos eleitos não coube na lei de imagem íntima.",
+    "A lei pedia contato sexual simulado. Para o juízo, a imagem não se encaixou, e o pedido de proteção foi extinto.",
+    "O rosto de um vereador aparece no corpo seminu de um homem em situação de rua. Atrás, uma figura vestida, com o rosto da esposa, abraça o torso.",
+    "O juízo viu discurso protegido sobre matéria de interesse público. Ressalva: a fonte é uma publicação com trechos da decisão. O original não foi localizado. Data e juízo não foram confirmados.",
+    "Para o Brasil, é inferência. Mas pergunte: a imagem do caso cabe na definição legal?",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}

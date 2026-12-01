@@ -1,0 +1,91 @@
+{
+  "template": "v3",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "pt_BR-cadu-medium@e929968c3761",
+  "length_scale": 0.75,
+  "duracao_s": 45.94,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 6.42,
+      "fim": 6.57,
+      "palavras": 22
+    },
+    {
+      "slide": 2,
+      "inicio": 6.57,
+      "fala_inicio": 6.75,
+      "fala_fim": 13.14,
+      "fim": 13.29,
+      "palavras": 21
+    },
+    {
+      "slide": 3,
+      "inicio": 13.29,
+      "fala_inicio": 13.47,
+      "fala_fim": 21.53,
+      "fim": 21.68,
+      "palavras": 28
+    },
+    {
+      "slide": 4,
+      "inicio": 21.68,
+      "fala_inicio": 21.86,
+      "fala_fim": 32.36,
+      "fim": 32.51,
+      "palavras": 31
+    },
+    {
+      "slide": 5,
+      "inicio": 32.51,
+      "fala_inicio": 32.69,
+      "fala_fim": 37.81,
+      "fim": 37.96,
+      "palavras": 15
+    },
+    {
+      "slide": 6,
+      "inicio": 37.96,
+      "fala_inicio": 38.14,
+      "fala_fim": 44.94,
+      "fim": 45.94,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3236442,
+  "sha256": "34f1da8308a3163f0c811211aa598b62e3c867de5dee1967b7364a9869d4faca",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "nos Estados Unidos. Uma imagem de inteligência artificial com o rosto de dois políticos eleitos  não cobe na lei de imagem íntima.",
+      "distancia": 0.045
+    },
+    {
+      "slide": 2,
+      "ouvido": "A lei pedia contato sexual simulado.  Para o juízo, a imagem não se encaixou e o pedido de proteção foi extinto.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 3,
+      "ouvido": "O rosto de um vereador aparece no corpo seminu de um homem em situação de rua.  Atrás, uma figura vestida, com o rosto da esposa.  Abraço ou torço.",
+      "distancia": 0.107
+    },
+    {
+      "slide": 4,
+      "ouvido": "O juízo viu discurso protegido sobre matéria de interesse público.  Resalva. A fonte é uma publicação com trechos da decisão.  O original não foi localizado.  Data e juízo não foram confirmados.",
+      "distancia": 0.032
+    },
+    {
+      "slide": 5,
+      "ouvido": "Para o Brasil, é inferência.  Mas pergunte a imagem do caso cabe na definição legal.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
