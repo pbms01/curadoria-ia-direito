@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-02",
+  "item_escolhido": 1,
+  "criterio": "Único item que é ato judicial com efeito direto na prática (critério 1): a juíza alterou as diretrizes do seu gabinete e proibiu o uso de IA na sustentação oral e em julgamento, o que traduz um dever e um risco para quem sustenta (critério 3). Os itens 2 e 3 são preprints de avaliação de RAG jurídico, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "Uma juíza federal dos EUA (S.D. Ill., Nancy J. Rosenstengel, decisão de 30/11/2026) proibiu o uso de IA em sustentações orais e julgamentos perante seu juízo. Segundo a decisão, na sustentação de 12/11/2026, em ação de discriminação por deficiência e retaliação contra a U.S. Steel, o advogado do autor digitava no celular a cada pergunta, fazia pausas de 20 a 30 segundos e lia a resposta da tela. Questionado, admitiu usar IA para puxar o registro do processo. Para a juíza, ele dependia quase inteiramente da ferramenta para se dirigir à corte e seguiu usando-a depois de advertido. Ela não encontrou citação falsa nos memoriais e não aplicou sanção, mas alterou suas diretrizes: o uso de IA na preparação de peças escritas segue permitido; ao sustentar ou durante julgamento, não. Para quem advoga, o caso desloca o debate da citação falsa na peça para o uso em tempo real, sem tempo de verificação. Ressalva: é regra do gabinete de uma juíza dos EUA, não norma brasileira; a decisão foi lida em repositório de terceiros (Midpage), não no sistema oficial (PACER).",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Sustentação oral com IA no celular. *Juíza proíbe o uso.*",
+      "assinatura": true,
+      "rodape": "3:22-cv-02029 (S.D. Ill.) · 30/11/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A cada pergunta, o advogado digitava no celular e *lia a resposta da tela.*",
+      "contexto": "Foi em sustentação oral numa corte federal de Illinois (EUA). Ele admitiu usar IA. A juíza proibiu o uso em sustentações e julgamentos perante ela."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Advertido, ele continuou",
+      "blocos": [
+        "Em ação de discriminação por deficiência contra a U.S. Steel, o advogado do autor seguiu usando a IA mesmo advertido pela juíza.",
+        "Várias respostas citavam casos sem referência, e ele precisou *pedir as citações ao sistema.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Sem sanção, mas com *regra nova*",
+      "cartoes": [
+        {
+          "t": "Na sustentação",
+          "d": "Pelas novas diretrizes da juíza, nenhum advogado ou parte sem advogado pode usar IA ao sustentar perante o juízo ou durante julgamento.",
+          "destaque": true
+        },
+        {
+          "t": "Na peça escrita",
+          "d": "O uso de IA na preparação segue permitido. A juíza não encontrou citação falsa nos memoriais e não aplicou sanção."
+        }
+      ],
+      "ressalva": "Regra do gabinete de uma juíza dos EUA, não norma brasileira. Decisão lida no repositório Midpage; a versão oficial (PACER) não foi conferida.",
+      "fonte": "3:22-cv-02029 (S.D. Ill.), juíza Nancy J. Rosenstengel, 30/11/2026. Texto lido no Midpage, não no PACER.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Você usaria IA *durante a sustentação?*",
+      "pontos": [
+        {
+          "t": "Ao vivo, não há conferência",
+          "d": "O debate sai da citação falsa na peça escrita e vai para o uso em tempo real, sem tempo de verificar a resposta."
+        },
+        {
+          "t": "O problema foi a dependência",
+          "d": "A juíza não achou citação falsa. Para ela, o advogado dependia quase inteiramente da IA para se dirigir à corte."
+        },
+        {
+          "t": "Regra de um juízo dos EUA",
+          "d": "Não é norma brasileira. Na ordem, uma nota de rodapé pede a agentes de IA que lembrem o usuário das regras locais."
+        }
+      ],
+      "envio": "Envie a quem atua em sustentação oral"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*61* itens triados. *3* entregues.",
+      "texto": "Hoje: juíza dos EUA proíbe IA na sustentação oral. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Nos EUA, uma juíza federal de Illinois proibiu o uso de IA em sustentações orais e julgamentos perante seu juízo. Segundo a decisão de 30/11/2026, na sustentação de 12/11 o advogado do autor digitava no celular a cada pergunta, fazia pausas de 20 a 30 segundos e lia a resposta da tela. Ele admitiu usar IA e, para a juíza, dependia quase inteiramente dela para se dirigir à corte.\n\nA ressalva: não houve sanção, e a juíza não encontrou citação falsa nos memoriais. A regra é do gabinete dela, não norma brasileira, e o uso de IA na preparação de peças escritas segue permitido. A decisão foi lida em repositório de terceiros (Midpage), não no sistema oficial (PACER).\n\nInteressa a quem sustenta: o debate sai da citação falsa na peça escrita e vai para o uso em tempo real, sem tempo de verificar a resposta. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #sustentacaooral #inteligenciaartificial #advocacia #direitodigital",
+  "narracao": [
+    "Nos Estados Unidos, um advogado fez a sustentação oral com inteligência artificial no celular. A juíza proibiu o uso.",
+    "A cada pergunta, ele digitava, esperava de vinte a trinta segundos e lia a resposta da tela. Ele admitiu usar IA.",
+    "Mesmo advertido, ele continuou. Citou casos sem referência e pediu as citações ao sistema.",
+    "A juíza mudou suas diretrizes e proibiu IA na sustentação e no julgamento. Na peça escrita, segue permitido. Ressalva: não houve sanção. A regra é do gabinete dela, e a decisão foi lida em repositório de terceiros.",
+    "O debate muda: da citação falsa na peça para o uso ao vivo, sem tempo de conferir. A regra não é brasileira. Você usaria IA ao sustentar?",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "template": "v3",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "pt_BR-cadu-medium@e929968c3761",
+  "length_scale": 0.75,
+  "duracao_s": 50.81,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 6.81,
+      "fim": 6.96,
+      "palavras": 19
+    },
+    {
+      "slide": 2,
+      "inicio": 6.96,
+      "fala_inicio": 7.14,
+      "fala_fim": 14.48,
+      "fim": 14.63,
+      "palavras": 21
+    },
+    {
+      "slide": 3,
+      "inicio": 14.63,
+      "fala_inicio": 14.81,
+      "fala_fim": 19.95,
+      "fim": 20.1,
+      "palavras": 14
+    },
+    {
+      "slide": 4,
+      "inicio": 20.1,
+      "fala_inicio": 20.28,
+      "fala_fim": 33.63,
+      "fim": 33.78,
+      "palavras": 37
+    },
+    {
+      "slide": 5,
+      "inicio": 33.78,
+      "fala_inicio": 33.96,
+      "fala_fim": 42.76,
+      "fim": 42.91,
+      "palavras": 27
+    },
+    {
+      "slide": 6,
+      "inicio": 42.91,
+      "fala_inicio": 43.09,
+      "fala_fim": 49.81,
+      "fim": 50.81,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3569343,
+  "sha256": "0c833acb8bc943e98fc4e63689621795252ac417f99778684aa3b45aa37a99b6",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "Nos Estados Unidos, um advogado fez a sustentação oral com inteligência artificial no celular.  A juíza proigui o uso.",
+      "distancia": 0.053
+    },
+    {
+      "slide": 2,
+      "ouvido": "A cada pergunta, ele digitava, esperava de 20 a 30 segundos e lia a resposta da tela.  Ele admitiu usar inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 3,
+      "ouvido": "Mesmo advertido, ele continuou.  Citou o caso sem referência e pediu as citações ao sistema.",
+      "distancia": 0.143
+    },
+    {
+      "slide": 4,
+      "ouvido": "A juíza mudou suas diretrizes e proibiu inteligência artificial na sustentação e no julgamento.  Na peça escrita, segue permitido.  Resalvo, não houve sanção.  A regra é do gabinete dela, e a decisão foi lida em repositório de terceiros.",
+      "distancia": 0.026
+    },
+    {
+      "slide": 5,
+      "ouvido": "O debate muda.  Da citação falsa na peça para o uso ao vivo, sem tempo de conferir.  A regra não é brasileira.  Você usaria inteligência artificial ao sustentar?",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
