@@ -1,91 +1,97 @@
 {
   "template": "v3",
   "formato": "reel 1080x1920 30fps",
-  "voz": "pt_BR-cadu-medium@e929968c3761",
-  "length_scale": 0.75,
-  "duracao_s": 50.81,
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "duracao_s": 51.36,
   "slides": [
     {
       "slide": 1,
       "inicio": 0.0,
       "fala_inicio": 0.05,
-      "fala_fim": 6.81,
-      "fim": 6.96,
+      "fala_fim": 7.07,
+      "fim": 7.22,
       "palavras": 19
     },
     {
       "slide": 2,
-      "inicio": 6.96,
-      "fala_inicio": 7.14,
-      "fala_fim": 14.48,
-      "fim": 14.63,
+      "inicio": 7.22,
+      "fala_inicio": 7.4,
+      "fala_fim": 15.08,
+      "fim": 15.23,
       "palavras": 21
     },
     {
       "slide": 3,
-      "inicio": 14.63,
-      "fala_inicio": 14.81,
-      "fala_fim": 19.95,
-      "fim": 20.1,
+      "inicio": 15.23,
+      "fala_inicio": 15.41,
+      "fala_fim": 20.85,
+      "fim": 21.0,
       "palavras": 14
     },
     {
       "slide": 4,
-      "inicio": 20.1,
-      "fala_inicio": 20.28,
-      "fala_fim": 33.63,
-      "fim": 33.78,
+      "inicio": 21.0,
+      "fala_inicio": 21.18,
+      "fala_fim": 34.3,
+      "fim": 34.45,
       "palavras": 37
     },
     {
       "slide": 5,
-      "inicio": 33.78,
-      "fala_inicio": 33.96,
-      "fala_fim": 42.76,
-      "fim": 42.91,
+      "inicio": 34.45,
+      "fala_inicio": 34.63,
+      "fala_fim": 43.59,
+      "fim": 43.74,
       "palavras": 27
     },
     {
       "slide": 6,
-      "inicio": 42.91,
-      "fala_inicio": 43.09,
-      "fala_fim": 49.81,
-      "fim": 50.81,
+      "inicio": 43.74,
+      "fala_inicio": 43.92,
+      "fala_fim": 50.36,
+      "fim": 51.36,
       "palavras": 22
     }
   ],
-  "bytes": 3569343,
-  "sha256": "0c833acb8bc943e98fc4e63689621795252ac417f99778684aa3b45aa37a99b6",
+  "bytes": 3664601,
+  "sha256": "f5c4ca2322409109536605587199dcc597b4362df82427172f918e48de013d89",
   "conferencia_fala": [
     {
       "slide": 1,
-      "ouvido": "Nos Estados Unidos, um advogado fez a sustentação oral com inteligência artificial no celular.  A juíza proigui o uso.",
-      "distancia": 0.053
+      "ouvido": "Nos Estados Unidos, um advogado fez a sustentação oral com inteligência artificial no celular.  A juíza proibiu o uso.",
+      "distancia": 0.0
     },
     {
       "slide": 2,
-      "ouvido": "A cada pergunta, ele digitava, esperava de 20 a 30 segundos e lia a resposta da tela.  Ele admitiu usar inteligência artificial.",
+      "ouvido": "A cada pergunta ele digitava, esperava de 20 a 30 segundos e lia a resposta da tela.  Ele admitiu usar inteligência artificial.",
       "distancia": 0.0
     },
     {
       "slide": 3,
-      "ouvido": "Mesmo advertido, ele continuou.  Citou o caso sem referência e pediu as citações ao sistema.",
-      "distancia": 0.143
+      "ouvido": "Mesmo advertido, ele continuou, citou casos sem referência e pediu as citações ao sistema.",
+      "distancia": 0.0
     },
     {
       "slide": 4,
-      "ouvido": "A juíza mudou suas diretrizes e proibiu inteligência artificial na sustentação e no julgamento.  Na peça escrita, segue permitido.  Resalvo, não houve sanção.  A regra é do gabinete dela, e a decisão foi lida em repositório de terceiros.",
-      "distancia": 0.026
+      "ouvido": "A juíza mudou suas diretrizes e proibiu inteligência artificial na sustentação e no julgamento.  Na peça escrita segue permitido.  Resalva não ouve sanção.  A regra é do gabinete dela e a decisão foi lida em repositorio de terceiros.",
+      "distancia": 0.079
     },
     {
       "slide": 5,
-      "ouvido": "O debate muda.  Da citação falsa na peça para o uso ao vivo, sem tempo de conferir.  A regra não é brasileira.  Você usaria inteligência artificial ao sustentar?",
+      "ouvido": "O debate muda da citação falsa na peça para o uso ao vivo sem tempo de conferir.  A regra não é brasileira.  Você usaria inteligência artificial ao sustentar.",
       "distancia": 0.0
     },
     {
       "slide": 6,
-      "ouvido": "Esta é uma das três notícias da curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
       "distancia": 0.0
     }
-  ]
+  ],
+  "motor": "kokoro-onnx 0.6.1",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "observacao": "Voz trocada a pedido do usuario em 2026-12-02 (amostra A, Dora). Gerado por wrapper fora do repositorio; instagram/reel.py inalterado."
 }
