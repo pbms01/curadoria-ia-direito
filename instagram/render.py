@@ -9,11 +9,16 @@ impede que o modelo "redesenhe" o post a cada execucao.
 
 Saida: slide-01.jpg ... slide-NN.jpg (1080x1350, JPEG, exigencia da API do
 Instagram), legenda.txt e render.json (template e tema da capa), na mesma
-pasta do post.json. Template v3: capa com assinatura, slide 2 "achado" em fundo
-invertido, deixa de envio, funil do dia no CTA; a capa alterna clara (dia
-impar) e escura (dia par). Posts no formato v2 continuam renderizando.
-Codigo de saida 2 = algum slide estourou a area util; o agente deve encurtar
-o texto do slide indicado e renderizar de novo.
+pasta do post.json. Template v4: o v3 (capa com assinatura, slide 2 "achado"
+em fundo invertido, deixa de envio, funil do dia no CTA; capa clara em dia
+impar e escura em dia par) com a figura recortada do autor na capa, no lugar
+do circulo de 96px. O post.json nao mudou: posts v2 e v3 continuam renderizando.
+Codigo de saida 2 = algum slide estourou a area util ou o texto da capa entrou
+na figura; o agente deve encurtar o texto indicado e renderizar de novo.
+
+assets/figura.png e o recorte de assets/perfil.jpg (fundo removido, 1000px de
+altura); assets/figura.json e a silhueta dela, usada no teste de invasao. Ao
+trocar a foto, gere os dois de novo.
 """
 import html
 import json
@@ -33,7 +38,47 @@ AUTOR_NOME = "Pedro Mourão"
 AUTOR_QUALIF = "IA e prova digital"
 DESDE = "diária desde jun/2026"  # 1a edicao arquivada: 2026-06-24; antiguidade como fato datado, nao como adjetivo
 LIMITE_LEGENDA = 2200  # limite da API do Instagram
-TEMPLATE = "v3"
+TEMPLATE = "v4"
+# px livres exigidos entre o texto da capa e a silhueta da figura. No carrossel,
+# um titulo de 4 linhas a 106px termina 14px acima do cabelo; no reel sobram 24px.
+# O carrossel e o formato mais apertado: o que passa aqui passa no reel
+FOLGA_FIGURA = 12
+
+# linhas de texto da capa (uma caixa por linha renderizada) e a caixa da figura
+JS_CAPA = """(id)=>{const s=document.querySelector('#'+id);const f=s.querySelector('.figura');if(!f)return null;
+const r=f.getBoundingClientRect();const linhas=[];
+for(const el of s.querySelectorAll('h1,.sub,.caso,.assin')){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;
+  while((n=tw.nextNode())){const rg=document.createRange();rg.selectNodeContents(n);
+    // a caixa do texto e mais alta que a linha quando line-height < altura da fonte: reduz a altura da linha
+    const lh=parseFloat(getComputedStyle(n.parentElement).lineHeight);
+    for(const c of rg.getClientRects()){if(c.width<=0)continue;
+      const d=isNaN(lh)?0:Math.max(0,(c.height-lh)/2);linhas.push([c.left,c.top+d,c.right,c.bottom-d]);}}}
+return {fig:[r.left,r.top,r.right,r.bottom],linhas}}"""
+
+
+def invasao_da_figura(geo: dict | None) -> int:
+    """Quantos px o texto da capa entra na figura do autor (0 = livre).
+
+    A figura e um recorte irregular: assets/figura.json guarda, por faixa
+    horizontal, onde comeca a borda esquerda da silhueta (fracao da largura).
+    O texto vem da esquerda, entao basta comparar o fim de cada linha com essa
+    borda nas faixas que a linha cruza.
+    """
+    if not geo:
+        return 0
+    sil = json.loads((RAIZ / "assets" / "figura.json").read_text(encoding="utf-8"))["esquerda"]
+    fx0, fy0, fx1, fy1 = geo["fig"]
+    larg, alt, n, pior = fx1 - fx0, fy1 - fy0, len(sil), 0
+    for _, y0, x1, y1 in geo["linhas"]:
+        for k, frac in enumerate(sil):
+            if frac is None:
+                continue
+            topo, base = fy0 + alt * k / n, fy0 + alt * (k + 1) / n
+            if y1 + FOLGA_FIGURA <= topo or y0 - FOLGA_FIGURA >= base:
+                continue
+            pior = max(pior, round(x1 + FOLGA_FIGURA - (fx0 + larg * frac)))
+    return max(pior, 0)
 
 
 def fmt(texto: str) -> str:
@@ -95,6 +140,19 @@ p+p{margin-top:30px}
 .assin .por{font-family:"JetBrains Mono",monospace;font-weight:500;font-size:24px;letter-spacing:.08em;text-transform:uppercase;color:var(--lar);margin-bottom:6px}
 .assin .nome{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:34px;letter-spacing:-.01em;color:var(--txt)}
 .assin .qual{font-size:27px;color:var(--txt2);margin-top:4px}
+/* capa v4 (2026-12-03): a figura recortada do autor entra no lugar do circulo
+   de 96px. Ela se apoia na linha do rodape, embaixo a direita; o titulo sobe
+   para o alto do slide e a assinatura vira texto, embaixo a esquerda. A figura
+   e foto real recortada (assets/figura.png), nunca imagem gerada no dia */
+.capa.comfig .corpo{justify-content:flex-start;padding-bottom:0}
+/* right negativo: 88px da margem do slide + 60px de sangria, para a borda reta da foto ficar fora do quadro */
+.capa.comfig .figura{position:absolute;right:-148px;bottom:0;height:500px}
+.capa.comfig .selo,.capa.comfig h1,.capa.comfig .sub,.capa.comfig .caso,.capa.comfig .assin{position:relative;z-index:1}
+.capa.comfig .caso{font-size:24px;margin-top:36px;max-width:700px}
+.capa.comfig .respiro{flex:1}
+.capa.comfig .assin{display:block;margin:0 0 40px}
+.capa.comfig .assin .por{margin-bottom:8px}
+.capa.comfig .assin .nome{font-size:44px}
 /* tema claro (teste A/B de capa). O laranja escurece para manter 3:1 de contraste em titulo */
 .slide.claro{--bg:#F4F4F2;--card:#FFFFFF;--linha:#D4D4CF;--txt:#0A0A0B;--txt2:#3D3D3A;--txt3:#6A6A66;--lar:#D94A00}
 .slide.claro::before{background:repeating-linear-gradient(135deg,transparent 0 26px,rgba(0,0,0,.06) 26px 28px)}
@@ -152,11 +210,15 @@ def corpo_slide(s: dict) -> str:
     if tipo == "capa":
         # subtitulo virou opcional: na v3 a capa leva titulo + assinatura
         sub_html = f'<div class="sub">{fmt(s["subtitulo"])}</div>' if s.get("subtitulo") else ""
-        assin = (f'<div class="assin"><img src="{RAIZ.as_uri()}/assets/perfil.jpg"><div>'
-                 f'<div class="por">{AUTOR_PREFIXO}</div><div class="nome">{AUTOR_NOME}</div><div class="qual">{AUTOR_QUALIF}</div></div></div>'
-                 if s.get("assinatura") else "")
-        return (f'<div class="selo">{fmt(s["selo"])}</div><h1>{fmt(s["titulo"])}</h1>'
-                f'{sub_html}{assin}<div class="caso">{fmt(s["rodape"])}</div>')
+        if not s.get("assinatura"):
+            return (f'<div class="selo">{fmt(s["selo"])}</div><h1>{fmt(s["titulo"])}</h1>'
+                    f'{sub_html}<div class="caso">{fmt(s["rodape"])}</div>')
+        # v4: com assinatura, a capa leva a figura do autor; a assinatura fica so em texto
+        return (f'<img class="figura" src="{RAIZ.as_uri()}/assets/figura.png" alt="">'
+                f'<div class="selo">{fmt(s["selo"])}</div><h1>{fmt(s["titulo"])}</h1>'
+                f'{sub_html}<div class="caso">{fmt(s["rodape"])}</div><div class="respiro"></div>'
+                f'<div class="assin"><div class="por">{AUTOR_PREFIXO}</div><div class="nome">{AUTOR_NOME}</div>'
+                f'<div class="qual">{AUTOR_QUALIF}</div></div>')
     if tipo == "achado":
         return rot + f'<h1>{fmt(s["titulo"])}</h1><div class="ctx">{fmt(s["contexto"])}</div>'
     if tipo == "texto":
@@ -201,6 +263,8 @@ def montar_html(post: dict, reel: bool = False) -> str:
             classes += " claro"
         if s["tipo"] == "capa" and not s.get("subtitulo"):
             classes += " semsub"
+        if s["tipo"] == "capa" and s.get("assinatura"):
+            classes += " comfig"
         # no video nao ha o que arrastar: a seta so existe no carrossel
         base_dir = "" if ultimo or reel else '<span class="seta">arraste →</span>'
         # deixa de envio: o envio por DM e o sinal de descoberta; no slide que a
@@ -232,7 +296,7 @@ def main() -> int:
     # usa o Chrome do sistema quando existe, para nao depender do download de
     # navegador do Playwright (a rede da nuvem nem sempre libera esse host)
     chrome = shutil.which("google-chrome") or shutil.which("chromium")
-    estouros = []
+    estouros, invasoes = [], []
     with sync_playwright() as p:
         nav = p.chromium.launch(executable_path=chrome) if chrome else p.chromium.launch()
         pag = nav.new_page(viewport={"width": LARGURA, "height": ALTURA}, device_scale_factor=1)
@@ -244,6 +308,9 @@ def main() -> int:
                 "(id)=>{const c=document.querySelector('#'+id+' .corpo');return c.scrollHeight-c.clientHeight}", f"s{i}")
             if sobra > 0:
                 estouros.append((i, sobra))
+            invade = invasao_da_figura(pag.evaluate(JS_CAPA, f"s{i}"))
+            if invade:
+                invasoes.append((i, invade))
             pag.locator(f"#s{i}").screenshot(path=str(pasta / f"slide-{i:02d}.jpg"), type="jpeg", quality=92)
         nav.close()
     arq_html.unlink(missing_ok=True)
@@ -255,9 +322,11 @@ def main() -> int:
     clara = capa.get("tema") == "claro" or ("tema" not in capa and int(str(post.get("data", "00"))[-2:] or 0) % 2 == 1)
     (pasta / "render.json").write_text(json.dumps(
         {"template": TEMPLATE, "capa": "clara" if clara else "escura", "slides": total}), encoding="utf-8")
-    if estouros:
-        for i, sobra in estouros:
-            print(f"ERRO: slide {i} estourou a area util em {sobra}px; encurte o texto")
+    for i, sobra in estouros:
+        print(f"ERRO: slide {i} estourou a area util em {sobra}px; encurte o texto")
+    for i, invade in invasoes:
+        print(f"ERRO: slide {i}: o texto da capa entra {invade}px na figura; encurte o titulo")
+    if estouros or invasoes:
         return 2
     print(f"OK: {total} slides em {pasta}")
     return 0
