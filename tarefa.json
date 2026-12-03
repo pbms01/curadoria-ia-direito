@@ -1,6 +1,6 @@
 {
   "_nota": "Configuracao declarada das tarefas agendadas da curadoria. O prompt de cada tarefa e o arquivo indicado em 'prompt', copiado literalmente. Ao editar uma tarefa em claude.ai/code/routines, atualize este arquivo e o prompt no mesmo commit.",
-  "atualizado_em": "2026-11-21",
+  "atualizado_em": "2026-12-03",
   "tarefas": [
     {
       "papel": "nuvem, fonte da verdade (em paralelo com a local ate o corte)",
@@ -54,9 +54,9 @@
       "conectores_alvo": [
         "Zapier"
       ],
-      "dependencias_externas": "Hugging Face (voz Piper pt_BR-cadu-medium em revisao fixa e modelo Whisper small da conferencia da fala, baixados em cada ambiente novo); raw.githubusercontent.com como origem publica do reel e, na reserva, dos slides. O convite ao grupo vai em comentario no proprio post (ManyChat dispensado)",
+      "dependencias_externas": "Hugging Face (voz Kokoro v1.0 pf_dora, repositorio fastrtc/kokoro-onnx em revisao fixa, e modelo Whisper small da conferencia da fala, baixados em cada ambiente novo); raw.githubusercontent.com como origem publica do reel e, na reserva, dos slides. O convite ao grupo vai em comentario no proprio post (ManyChat dispensado)",
       "criada_em": "2026-11-11",
-      "versao_prompt": "instagram v5 (2026-11-21: reel e o post do dia; carrossel so como reserva, com 'publicar carrossel', quando o reel nao e gerado ou nao sai; ERROR 2207077 tratado como transitorio no mesmo container)"
+      "versao_prompt": "instagram v6 (2026-12-03: a voz do reel passa a ser a Kokoro pf_dora, a Dora escolhida pelo usuario em 2026-12-02, pelo pacote kokoro-onnx==0.6.1 no lugar do piper-tts; o template do render.py e o v4, com a figura do autor na capa, sem mudanca no prompt. v5, 2026-11-21: reel e o post do dia; carrossel so como reserva, com 'publicar carrossel', quando o reel nao e gerado ou nao sai; ERROR 2207077 tratado como transitorio no mesmo container)"
     }
   ],
   "conectores_anexados_por_padrao_em_2026-10-16": [
