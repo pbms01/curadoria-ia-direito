@@ -1,61 +1,61 @@
 {
-  "template": "v3",
+  "template": "v4",
   "formato": "reel 1080x1920 30fps",
   "voz": "pt_BR-cadu-medium@e929968c3761",
   "length_scale": 0.75,
-  "duracao_s": 48.07,
+  "duracao_s": 48.22,
   "slides": [
     {
       "slide": 1,
       "inicio": 0.0,
       "fala_inicio": 0.05,
-      "fala_fim": 6.29,
-      "fim": 6.44,
+      "fala_fim": 6.3,
+      "fim": 6.45,
       "palavras": 18
     },
     {
       "slide": 2,
-      "inicio": 6.44,
-      "fala_inicio": 6.62,
-      "fala_fim": 14.49,
-      "fim": 14.64,
+      "inicio": 6.45,
+      "fala_inicio": 6.63,
+      "fala_fim": 14.55,
+      "fim": 14.7,
       "palavras": 23
     },
     {
       "slide": 3,
-      "inicio": 14.64,
-      "fala_inicio": 14.82,
-      "fala_fim": 22.38,
-      "fim": 22.53,
+      "inicio": 14.7,
+      "fala_inicio": 14.88,
+      "fala_fim": 22.46,
+      "fim": 22.61,
       "palavras": 26
     },
     {
       "slide": 4,
-      "inicio": 22.53,
-      "fala_inicio": 22.71,
-      "fala_fim": 32.85,
-      "fim": 33.0,
+      "inicio": 22.61,
+      "fala_inicio": 22.79,
+      "fala_fim": 33.0,
+      "fim": 33.15,
       "palavras": 32
     },
     {
       "slide": 5,
-      "inicio": 33.0,
-      "fala_inicio": 33.18,
-      "fala_fim": 39.93,
-      "fim": 40.08,
+      "inicio": 33.15,
+      "fala_inicio": 33.33,
+      "fala_fim": 40.13,
+      "fim": 40.28,
       "palavras": 19
     },
     {
       "slide": 6,
-      "inicio": 40.08,
-      "fala_inicio": 40.26,
-      "fala_fim": 47.07,
-      "fim": 48.07,
+      "inicio": 40.28,
+      "fala_inicio": 40.46,
+      "fala_fim": 47.22,
+      "fim": 48.22,
       "palavras": 22
     }
   ],
-  "bytes": 3489715,
-  "sha256": "bc21f86f1b24431c3a93d8d9dc24ad35c19baf17f3436e2f627c09e40670fe56",
+  "bytes": 3602214,
+  "sha256": "aeae23b598d00de6a773092a216fb37cf2d5e022a5e2b01181604b653524472c",
   "conferencia_fala": [
     {
       "slide": 1,
@@ -64,27 +64,27 @@
     },
     {
       "slide": 2,
-      "ouvido": "A ferramenta não escreveu a peça do zero, só adaptou o texto da primeira instância.  Os advogados admitiam que não conferiram as mudanças.",
-      "distancia": 0.043
+      "ouvido": "A ferramenta não escreveu a peça do zero,  só adaptou o texto da primeira instância.  Os advogados admitiam que não conferiu as mudanças.",
+      "distancia": 0.087
     },
     {
       "slide": 3,
-      "ouvido": "Segundo um banco de casos, o recurso atribuiu a dois precedentes um teste que eles não  sustentam e transcreveu um trecho que não está no acordam.",
+      "ouvido": "Segundo um banco de casos, o recurso atribuiu a dois precedentes um teste que eles não  sustentam e transcreveu um trecho que não está no acordão.",
       "distancia": 0.038
     },
     {
       "slide": 4,
-      "ouvido": "O tribunal aceitou as explicações e não aplicou o sanção, mas enviou a peça ao órgão disciplinar.  Resalva. É para eventual investigação e o detalhe das citações não foi conferido na fonte oficial.",
-      "distancia": 0.062
+      "ouvido": "O tribunal aceitou as explicações e não aplicou sanção, mas enviou a peça ao órgão disciplinar.  Resalva. É para eventual investigação e o detalhe das citações não foi conferido na fonte oficial.",
+      "distancia": 0.031
     },
     {
       "slide": 5,
-      "ouvido": "Adaptou uma peça com inteligência artificial? Confira tudo de novo antes do protocolo.  A leitura para o Brasil é inferência.",
+      "ouvido": "Adaptou uma peça com inteligência artificial. Confira tudo de novo antes do protocolo.  A leitura para o Brasil é inferência.",
       "distancia": 0.0
     },
     {
       "slide": 6,
-      "ouvido": "Esta é uma das três notícias da curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo Premium.  O link está nos comentários.",
       "distancia": 0.0
     }
   ]
