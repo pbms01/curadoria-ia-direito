@@ -1,61 +1,66 @@
 {
   "template": "v4",
   "formato": "reel 1080x1920 30fps",
-  "voz": "pt_BR-cadu-medium@e929968c3761",
-  "length_scale": 0.75,
-  "duracao_s": 48.22,
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 49.12,
   "slides": [
     {
       "slide": 1,
       "inicio": 0.0,
       "fala_inicio": 0.05,
-      "fala_fim": 6.3,
-      "fim": 6.45,
+      "fala_fim": 6.24,
+      "fim": 6.39,
       "palavras": 18
     },
     {
       "slide": 2,
-      "inicio": 6.45,
-      "fala_inicio": 6.63,
-      "fala_fim": 14.55,
-      "fim": 14.7,
+      "inicio": 6.39,
+      "fala_inicio": 6.57,
+      "fala_fim": 14.2,
+      "fim": 14.35,
       "palavras": 23
     },
     {
       "slide": 3,
-      "inicio": 14.7,
-      "fala_inicio": 14.88,
-      "fala_fim": 22.46,
-      "fim": 22.61,
+      "inicio": 14.35,
+      "fala_inicio": 14.53,
+      "fala_fim": 22.62,
+      "fim": 22.77,
       "palavras": 26
     },
     {
       "slide": 4,
-      "inicio": 22.61,
-      "fala_inicio": 22.79,
-      "fala_fim": 33.0,
-      "fim": 33.15,
+      "inicio": 22.77,
+      "fala_inicio": 22.95,
+      "fala_fim": 34.13,
+      "fim": 34.28,
       "palavras": 32
     },
     {
       "slide": 5,
-      "inicio": 33.15,
-      "fala_inicio": 33.33,
-      "fala_fim": 40.13,
-      "fim": 40.28,
+      "inicio": 34.28,
+      "fala_inicio": 34.46,
+      "fala_fim": 41.35,
+      "fim": 41.5,
       "palavras": 19
     },
     {
       "slide": 6,
-      "inicio": 40.28,
-      "fala_inicio": 40.46,
-      "fala_fim": 47.22,
-      "fim": 48.22,
+      "inicio": 41.5,
+      "fala_inicio": 41.68,
+      "fala_fim": 48.12,
+      "fim": 49.12,
       "palavras": 22
     }
   ],
-  "bytes": 3602214,
-  "sha256": "aeae23b598d00de6a773092a216fb37cf2d5e022a5e2b01181604b653524472c",
+  "bytes": 3681436,
+  "sha256": "5578ad0906e84d18494e00fa5e647248fe8506824f718eeb5202b7efc6620e71",
   "conferencia_fala": [
     {
       "slide": 1,
@@ -64,8 +69,8 @@
     },
     {
       "slide": 2,
-      "ouvido": "A ferramenta não escreveu a peça do zero,  só adaptou o texto da primeira instância.  Os advogados admitiam que não conferiu as mudanças.",
-      "distancia": 0.087
+      "ouvido": "A ferramenta não escreveu a peça do zero, só adaptou o texto da primeira instância.  Os advogados admitiram que não conferiram as mudanças.",
+      "distancia": 0.0
     },
     {
       "slide": 3,
@@ -74,17 +79,17 @@
     },
     {
       "slide": 4,
-      "ouvido": "O tribunal aceitou as explicações e não aplicou sanção, mas enviou a peça ao órgão disciplinar.  Resalva. É para eventual investigação e o detalhe das citações não foi conferido na fonte oficial.",
+      "ouvido": "O tribunal aceitou as explicações e não aplicou sanção, mas enviou a peça ao órgão  disciplinar.  Resalva.  É para eventual investigação e o detalhe das citações não foi conferido na fonte oficial.",
       "distancia": 0.031
     },
     {
       "slide": 5,
-      "ouvido": "Adaptou uma peça com inteligência artificial. Confira tudo de novo antes do protocolo.  A leitura para o Brasil é inferência.",
+      "ouvido": "Adaptou uma peça com inteligência artificial? Confira tudo de novo antes do protocolo.  A leitura para o Brasil é inferência.",
       "distancia": 0.0
     },
     {
       "slide": 6,
-      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo Premium.  O link está nos comentários.",
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
       "distancia": 0.0
     }
   ]
