@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-03",
+  "item_escolhido": 1,
+  "criterio": "Único item que é ato judicial com efeito direto na prática do advogado (critério 1): ordem do Tribunal de Apelações de Michigan que envia ao órgão disciplinar o caso de advogados que não conferiram as alterações feitas pelo ChatGPT em citações. Traz dever e risco acionáveis (critério 3). Os itens 2 e 3 são preprints, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "O Tribunal de Apelações de Michigan (EUA), em ordem de 02/12/2026 (Docket 376006), enviou ao órgão disciplinar da advocacia do estado, a Attorney Grievance Commission, o caso de dois advogados que usaram o ChatGPT para converter em recurso a peça apresentada na primeira instância. Intimados a se explicar, eles admitiram que nenhum dos dois verificou, antes do protocolo, as alterações que a ferramenta fez em citações e transcrições. Segundo o banco de casos de Damien Charlotin, o recurso atribuiu a dois precedentes um teste de três requisitos que eles não sustentam e transcreveu, como de um terceiro julgado, trecho que não consta do acórdão. Para quem advoga, o caso mostra que o risco não está só na peça gerada do zero: a adaptação de uma peça existente para outra instância também alterou citações. Ressalva: o tribunal aceitou as explicações e não aplicou sanção, a remessa é para eventual investigação, a presidente do painel votou contra ela, e o detalhe das citações distorcidas vem do banco Charlotin, não conferido na fonte oficial. A leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "ChatGPT mudou citações da peça. *Tribunal aciona o órgão disciplinar.*",
+      "assinatura": true,
+      "rodape": "Docket 376006 (Mich. Ct. App.) · 02/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O ChatGPT não escreveu a peça do zero. *Só a adaptou para o recurso.*",
+      "contexto": "Em Michigan (EUA), dois advogados admitiram não ter conferido o que a ferramenta mudou em citações e transcrições. O caso foi ao órgão disciplinar."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "O que mudou no texto",
+      "blocos": [
+        "Segundo o banco de casos de Damien Charlotin, o recurso atribuiu a dois precedentes um teste que eles não sustentam.",
+        "E transcreveu, como se fosse de um terceiro julgado, *um trecho que não consta do acórdão.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Sem sanção, com *remessa ao órgão disciplinar*",
+      "cartoes": [
+        {
+          "t": "Remessa disciplinar",
+          "d": "O tribunal enviou o caso à Attorney Grievance Commission, órgão disciplinar da advocacia de Michigan, para eventual investigação.",
+          "destaque": true
+        },
+        {
+          "t": "Sem sanção",
+          "d": "O tribunal aceitou as explicações e não aplicou sanção. A presidente do painel votou contra a remessa. O escritório informou que adotará política de uso de IA."
+        }
+      ],
+      "ressalva": "Não houve sanção: a remessa é para eventual investigação. O detalhe das citações vem do banco Charlotin e não foi conferido na fonte oficial.",
+      "fonte": "Order de 02/12/2026, Docket 376006 (Mich. Ct. App.), em courts.michigan.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Adaptou a peça com IA? *Confira de novo.*",
+      "pontos": [
+        {
+          "t": "Reescrever também altera",
+          "d": "A falha não veio de peça gerada do zero. Veio da adaptação de uma peça existente para outra instância."
+        },
+        {
+          "t": "Conferir antes do protocolo",
+          "d": "Os advogados admitiram que nenhum dos dois verificou, antes de protocolar, o que a ferramenta mudou em citações e transcrições."
+        },
+        {
+          "t": "Sem sanção não é sem risco",
+          "d": "O tribunal não aplicou sanção, mas enviou o caso ao órgão disciplinar. É decisão dos EUA; a leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em recursos nos tribunais"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*68* itens triados. *3* entregues.",
+      "texto": "Hoje: ChatGPT altera citações e caso vai ao órgão disciplinar. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Em Michigan (EUA), dois advogados usaram o ChatGPT para converter em recurso a peça apresentada na primeira instância. Intimados a se explicar, admitiram que nenhum dos dois conferiu, antes do protocolo, o que a ferramenta mudou em citações e transcrições. Em ordem de 02/12/2026, o Tribunal de Apelações do estado enviou o caso ao órgão disciplinar da advocacia.\n\nA ressalva: o tribunal aceitou as explicações e não aplicou sanção, e a remessa é para eventual investigação. O detalhe das citações distorcidas vem do banco de casos de Damien Charlotin e não foi conferido na fonte oficial.\n\nInteressa a quem advoga porque a falha não veio de peça gerada do zero, e sim da adaptação de uma peça existente para outra instância. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #inteligenciaartificial #advocacia #recursos #eticaprofissional",
+  "narracao": [
+    "Nos Estados Unidos, o ChatGPT adaptou um recurso e mudou as citações. O caso foi ao órgão disciplinar.",
+    "A ferramenta não escreveu a peça do zero. Só adaptou o texto da primeira instância. Os advogados admitiram que não conferiram as mudanças.",
+    "Segundo um banco de casos, o recurso atribuiu a dois precedentes um teste que eles não sustentam. E transcreveu um trecho que não está no acórdão.",
+    "O tribunal aceitou as explicações e não aplicou sanção. Mas enviou a peça ao órgão disciplinar. Ressalva: é para eventual investigação, e o detalhe das citações não foi conferido na fonte oficial.",
+    "Adaptou uma peça com IA? Confira tudo de novo antes do protocolo. A leitura para o Brasil é inferência.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}
