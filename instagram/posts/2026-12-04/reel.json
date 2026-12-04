@@ -1,0 +1,96 @@
+{
+  "template": "v4",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 49.08,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 6.15,
+      "fim": 6.3,
+      "palavras": 16
+    },
+    {
+      "slide": 2,
+      "inicio": 6.3,
+      "fala_inicio": 6.48,
+      "fala_fim": 14.78,
+      "fim": 14.93,
+      "palavras": 28
+    },
+    {
+      "slide": 3,
+      "inicio": 14.93,
+      "fala_inicio": 15.11,
+      "fala_fim": 23.66,
+      "fim": 23.81,
+      "palavras": 24
+    },
+    {
+      "slide": 4,
+      "inicio": 23.81,
+      "fala_inicio": 23.99,
+      "fala_fim": 33.47,
+      "fim": 33.62,
+      "palavras": 27
+    },
+    {
+      "slide": 5,
+      "inicio": 33.62,
+      "fala_inicio": 33.8,
+      "fala_fim": 41.31,
+      "fim": 41.46,
+      "palavras": 23
+    },
+    {
+      "slide": 6,
+      "inicio": 41.46,
+      "fala_inicio": 41.64,
+      "fala_fim": 48.08,
+      "fim": 49.08,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3533292,
+  "sha256": "0533b0cecd6ae516219f49939586cc251d5c50e4a010294504815280a5a8e3fc",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "Num estudo de perícia digital, a inteligência artificial achou todos os arquivos e extrapolou  mesmo assim.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 2,
+      "ouvido": "Instruído a se ater a evidência, o modelo concluiu além dela.  No total, 26 afirmações sem suporte e 20 e um desvios no peso da prova.",
+      "distancia": 0.036
+    },
+    {
+      "slide": 3,
+      "ouvido": "Os autores chamam de desvio epistêmico, plano vira ato consumado, proximidade no  tempo vira causa, falta de registro vira prova de que nada ocorreu.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 4,
+      "ouvido": "Só o comando com apenas o formato da resposta não desviou.  Resalva.  Versão preliminar com um só modelo, três cenários, a mostra pequena e a avaliação  dos próprios autores.",
+      "distancia": 0.148
+    },
+    {
+      "slide": 5,
+      "ouvido": "Laudo digital feito com inteligência artificial, pergunte o que foi observado e o que foi inferido.  A leitura para o Brasil é inferência.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

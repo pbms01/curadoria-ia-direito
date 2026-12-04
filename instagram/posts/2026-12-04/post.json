@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-04",
+  "item_escolhido": 1,
+  "criterio": "Nenhum dos três itens é ato judicial, sanção, norma ou decisão administrativa (critério 1): são dois preprints do arXiv e a notícia de um incidente de segurança no site da ABA. O item 1 vence pelo critério 2, porque mede uma tese probatória transponível por inferência (o modelo acerta o dado e altera o peso da prova), e pelo critério 3, porque dá a quem atua com prova digital um risco e perguntas para conferir laudo feito com IA. O item 2 liga o robots.txt ao AI Act europeu e o item 3 não traz tese jurídica, com o vetor do ataque não divulgado.",
+  "paragrafo": "Um preprint publicado no arXiv em 03/12/2026 (2612.04853), de autores da Towson University, mediu o que um modelo de IA afirma ao analisar cenários de perícia digital. Em 120 respostas do Gemini 3.6 Flash, com 1.256 afirmações auditadas, o modelo localizou 100% dos arquivos, hashes e horários procurados. Mesmo assim, fez 26 afirmações sem suporte e 21 desvios no peso da prova. Os autores chamam o fenômeno de desvio epistêmico: plano vira ato consumado, proximidade no tempo vira causa, falta de registro vira prova de que o evento não ocorreu. Só o comando que dava apenas o formato da resposta não teve desvio. Para quem advoga, o risco é o laudo em que o dado está certo e a conclusão excede a evidência. Ressalva: é preprint, com um só modelo, três cenários controlados e rotulagem pelos próprios autores; a amostra é pequena para tratar o formato como solução; as taxas por condição divergem entre o resumo e a tabela do artigo; o aceite em conferência consta só do arXiv. A leitura para a perícia no Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Estudo · arXiv",
+      "titulo": "IA achou todos os arquivos da perícia. *E extrapolou mesmo assim.*",
+      "assinatura": true,
+      "rodape": "arXiv 2612.04853 · 03/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A instrução era se ater à evidência. *A IA concluiu além dela.*",
+      "contexto": "Autores da Towson University auditaram 1.256 afirmações do Gemini 3.6 Flash em perícia digital: 26 sem suporte e 21 desvios no peso da prova."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O estudo",
+      "titulo": "Quando a IA muda o peso da prova",
+      "blocos": [
+        "Os autores chamam de desvio epistêmico: plano vira ato consumado, questão em aberto vira fato, proximidade no tempo vira causa.",
+        "E a falta de registro vira *prova de que o evento não ocorreu.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Arquivo certo *não garantiu a conclusão*",
+      "cartoes": [
+        {
+          "t": "O desvio",
+          "d": "Em 120 respostas, o modelo localizou 100% dos arquivos, hashes e horários procurados. Mas fez 26 afirmações sem suporte e 21 desvios no peso da prova.",
+          "destaque": true
+        },
+        {
+          "t": "O que não desviou",
+          "d": "O comando que dava só o formato da resposta (329 afirmações) não teve desvio. Rótulos explícitos de certeza não eliminaram a extrapolação."
+        }
+      ],
+      "ressalva": "Preprint: um só modelo, três cenários controlados, rotulagem pelos autores. Amostra pequena para tratar o formato como solução.",
+      "fonte": "arXiv 2612.04853, v1 de 03/12/2026. Resumo e HTML lidos em arxiv.org.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Laudo digital feito com IA: *três perguntas*",
+      "pontos": [
+        {
+          "t": "Foi observado ou inferido?",
+          "d": "O estudo rotula cada afirmação: com suporte, inferência razoável, sem suporte ou contrariada pela evidência."
+        },
+        {
+          "t": "A falta de registro prova algo?",
+          "d": "Para os autores, é desvio tratar a ausência de registro como prova de que o evento não ocorreu."
+        },
+        {
+          "t": "Achar o arquivo basta?",
+          "d": "No estudo, o modelo achou 100% dos arquivos e ainda assim desviou. A leitura para a perícia no Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em casos com prova digital"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*58* itens triados. *3* entregues.",
+      "texto": "Hoje: IA acerta os arquivos da perícia e extrapola na conclusão. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um estudo publicado no arXiv em 03/12/2026 testou o Gemini 3.6 Flash em três cenários de perícia digital. Em 120 respostas, ele localizou 100% dos arquivos, hashes e horários procurados. Ainda assim, fez 26 afirmações sem suporte e 21 desvios no peso da prova. Para os autores, é desvio o plano que vira ato consumado e a falta de registro que vira prova de que o evento não ocorreu.\n\nA ressalva: é preprint, com um só modelo, cenários controlados e rotulagem dos próprios autores. O comando que dava só o formato da resposta não teve desvio, mas a amostra é pequena para tratá-lo como solução. As taxas por condição divergem entre o resumo e a tabela do artigo, e o aceite em conferência consta só do arXiv.\n\nPara quem atua com prova digital, o risco é o laudo em que o dado está certo e a conclusão excede a evidência. A leitura para a perícia no Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #periciadigital #direitodigital #advocacia",
+  "narracao": [
+    "Num estudo de perícia digital, a inteligência artificial achou todos os arquivos. E extrapolou mesmo assim.",
+    "Instruído a se ater à evidência, o modelo concluiu além dela. No total, vinte e seis afirmações sem suporte e vinte e um desvios no peso da prova.",
+    "Os autores chamam de desvio epistêmico. Plano vira ato consumado. Proximidade no tempo vira causa. Falta de registro vira prova de que nada ocorreu.",
+    "Só o comando com apenas o formato da resposta não desviou. Ressalva: versão preliminar, com um só modelo, três cenários, amostra pequena e avaliação dos próprios autores.",
+    "Laudo digital feito com inteligência artificial? Pergunte o que foi observado e o que foi inferido. A leitura para o Brasil é inferência.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}

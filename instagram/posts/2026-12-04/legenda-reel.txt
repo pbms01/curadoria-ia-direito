@@ -1,0 +1,11 @@
+Um estudo publicado no arXiv em 03/12/2026 testou o Gemini 3.6 Flash em três cenários de perícia digital. Em 120 respostas, ele localizou 100% dos arquivos, hashes e horários procurados. Ainda assim, fez 26 afirmações sem suporte e 21 desvios no peso da prova. Para os autores, é desvio o plano que vira ato consumado e a falta de registro que vira prova de que o evento não ocorreu.
+
+A ressalva: é preprint, com um só modelo, cenários controlados e rotulagem dos próprios autores. O comando que dava só o formato da resposta não teve desvio, mas a amostra é pequena para tratá-lo como solução. As taxas por condição divergem entre o resumo e a tabela do artigo, e o aceite em conferência consta só do arXiv.
+
+Para quem atua com prova digital, o risco é o laudo em que o dado está certo e a conclusão excede a evidência. A leitura para a perícia no Brasil é inferência.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+Narração em voz sintética.
+
+#iajuridica #provadigital #periciadigital #direitodigital #advocacia
