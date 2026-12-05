@@ -1,0 +1,96 @@
+{
+  "template": "v4",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 48.42,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 5.92,
+      "fim": 6.07,
+      "palavras": 17
+    },
+    {
+      "slide": 2,
+      "inicio": 6.07,
+      "fala_inicio": 6.25,
+      "fala_fim": 14.16,
+      "fim": 14.31,
+      "palavras": 22
+    },
+    {
+      "slide": 3,
+      "inicio": 14.31,
+      "fala_inicio": 14.49,
+      "fala_fim": 20.64,
+      "fim": 20.79,
+      "palavras": 17
+    },
+    {
+      "slide": 4,
+      "inicio": 20.79,
+      "fala_inicio": 20.97,
+      "fala_fim": 33.85,
+      "fim": 34.0,
+      "palavras": 41
+    },
+    {
+      "slide": 5,
+      "inicio": 34.0,
+      "fala_inicio": 34.18,
+      "fala_fim": 40.64,
+      "fim": 40.79,
+      "palavras": 20
+    },
+    {
+      "slide": 6,
+      "inicio": 40.79,
+      "fala_inicio": 40.97,
+      "fala_fim": 47.42,
+      "fim": 48.42,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3630848,
+  "sha256": "b298b4e1507d0ae47672ab7671f961747938a2e7353359dd28d0d0341a9b56aa",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "Na Flórida, a petição de um preso chegou com citações falsas.  O tribunal mandou apurar quem redigiu.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 2,
+      "ouvido": "Segundo o tribunal, presos no Estado não têm acesso à inteligência artificial.  Daí a hipótese, um terceiro, não advogado, escreveu a peça.",
+      "distancia": 0.045
+    },
+    {
+      "slide": 3,
+      "ouvido": "O preso pedia a reabertura do prazo de apelação.  As peças chegaram pela correspondência jurídica da prisão.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 4,
+      "ouvido": "O tribunal negou o pedido e remeteu a decisão à administração prisional e ao órgão que  regula a advocacia.  Resalva, o relato é da Reuters, a ordem não foi lida.  O uso de inteligência artificial é suspeita.  Remessa não é sanção.",
+      "distancia": 0.024
+    },
+    {
+      "slide": 5,
+      "ouvido": "Para quem advoga, a citação inventada virou indício de quem redigiu a peça.  A leitura para o Brasil é inferência.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

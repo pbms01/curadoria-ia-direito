@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-05",
+  "item_escolhido": 1,
+  "criterio": "Único item que atende ao critério 1: é ordem judicial (4th District Court of Appeal da Flórida) com remessa ao órgão que regula a advocacia, para apurar exercício ilegal da profissão. Os itens 2 e 3 são preprints do arXiv (guardrails de agentes e direito ao apagamento no GDPR), que só venceriam se nenhum item fosse ato judicial.",
+  "paragrafo": "A 4th District Court of Appeal da Flórida negou o pedido de um preso estadual para reabrir o prazo de apelação, por perda do prazo de dois anos, e chamou as peças de \"AI slop\", com citações de precedentes \"alucinadas\". A ordem registra que, ao que consta ao tribunal, presos na Flórida não têm acesso à internet aberta nem a ferramentas de redação com IA. Como as peças chegaram pela correspondência jurídica da prisão, o tribunal levantou a hipótese de redação por terceiro não advogado. A decisão foi remetida à administração prisional, para investigação e eventual sanção disciplinar, e ao órgão que regula a advocacia, para apurar exercício ilegal da profissão. Para quem advoga, a citação inventada foi tratada como indício de quem redigiu a peça, e não só como defeito de citação. Ressalva: a ordem não foi lida; o relato é da Reuters, de 03/12/2026, sem número do processo nem composição do painel. O uso de IA é suspeita do tribunal, a ferramenta não foi identificada e remessa não é sanção. A leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Citações falsas em peça de preso. *Tribunal manda apurar a autoria.*",
+      "assinatura": true,
+      "rodape": "4th DCA da Flórida · Reuters, 03/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Preso na Flórida não tem IA, segundo o tribunal. *Então quem redigiu a peça?*",
+      "contexto": "Um tribunal de apelação da Flórida viu citações inventadas na petição de um preso estadual e levantou a hipótese de redação por terceiro não advogado."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Como a peça *chegou ao tribunal*",
+      "blocos": [
+        "Um preso estadual pediu à 4th District Court of Appeal, na Flórida, a reabertura do prazo de apelação.",
+        "A ordem chamou as peças de \"AI slop\", com precedentes \"alucinados\". Elas chegaram pela *correspondência jurídica da prisão.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Negou o pedido e *mandou investigar*",
+      "cartoes": [
+        {
+          "t": "Duas remessas",
+          "d": "A decisão vai à administração prisional, para investigação e eventual sanção disciplinar, e ao órgão que regula a advocacia na Flórida, para apurar exercício ilegal da profissão.",
+          "destaque": true
+        },
+        {
+          "t": "Pedido negado",
+          "d": "A reabertura do prazo de apelação foi negada por perda do prazo de dois anos."
+        }
+      ],
+      "ressalva": "A ordem não foi lida: o relato é da Reuters, sem número do processo. O uso de IA é suspeita do tribunal, não fato apurado. Remessa não é sanção.",
+      "fonte": "Reuters, 03/12/2026, lida no Yahoo News. Ordem da 4th DCA da Flórida não localizada; processo não verificado.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Citação inventada: *quem redigiu a peça?*",
+      "pontos": [
+        {
+          "t": "Alucinação vira indício",
+          "d": "O tribunal tratou a citação inventada como pista de quem redigiu a peça, por qual canal e com qual ferramenta."
+        },
+        {
+          "t": "O risco sai do processo",
+          "d": "A remessa mira disciplina prisional e exercício ilegal da advocacia por terceiro não identificado. Ainda não há sanção."
+        },
+        {
+          "t": "Vale para o Brasil?",
+          "d": "A ordem é da Flórida e o relato é da Reuters. Qualquer leitura para a advocacia brasileira é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em execução penal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*49* itens triados. *3* entregues.",
+      "texto": "Hoje: tribunal manda apurar quem redigiu peça com citações falsas. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um tribunal de apelação da Flórida negou o pedido de um preso para reabrir o prazo de apelação e chamou as peças de \"AI slop\", com citações de precedentes \"alucinadas\". Ao que consta ao tribunal, presos no estado não têm acesso a ferramentas de IA. Daí a hipótese de que um terceiro, que não é advogado, redigiu as peças. A decisão foi remetida à administração prisional e ao órgão que regula a advocacia, para apurar exercício ilegal da profissão.\n\nA ressalva: a ordem não foi lida. O relato é da Reuters, de 03/12/2026, sem número do processo. O uso de IA é suspeita do tribunal, não fato apurado, e remessa não é sanção.\n\nPara quem advoga, o ponto é a citação inventada tratada como indício de quem redigiu a peça, e por qual canal. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #inteligenciaartificial #direitodigital #eticanaadvocacia",
+  "narracao": [
+    "Na Flórida, a petição de um preso chegou com citações falsas. O tribunal mandou apurar quem redigiu.",
+    "Segundo o tribunal, presos no estado não têm acesso a inteligência artificial. Daí a hipótese: um terceiro, não advogado, escreveu a peça.",
+    "O preso pedia a reabertura do prazo de apelação. As peças chegaram pela correspondência jurídica da prisão.",
+    "O tribunal negou o pedido e remeteu a decisão à administração prisional e ao órgão que regula a advocacia. Ressalva: o relato é da Reuters, a ordem não foi lida. O uso de inteligência artificial é suspeita. Remessa não é sanção.",
+    "Para quem advoga: a citação inventada virou indício de quem redigiu a peça. A leitura para o Brasil é inferência.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}
