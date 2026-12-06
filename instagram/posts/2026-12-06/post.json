@@ -84,5 +84,44 @@
     "Por dois votos a um, o caso volta à primeira instância. Ressalva: não há julgamento de mérito sobre infração. E a decisão foi lida em cópia hospedada em blog, não no registro oficial.",
     "Para quem advoga: o risco alcança a coleta e a limpeza de textos de terceiros. A leitura para o Brasil é inferência.",
     "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
-  ]
+  ],
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "A OpenAI",
+        "volta a",
+        "responder",
+        "*na Justiça.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A acusação",
+      "texto": "Copiar artigos *sem autor e sem título* para treinar o ChatGPT.",
+      "itens": [
+        {
+          "t": "Autor",
+          "em": "autor"
+        },
+        {
+          "t": "Título",
+          "em": "título"
+        },
+        {
+          "t": "Aviso de direitos"
+        }
+      ],
+      "efeito": "risca"
+    },
+    "achado": {
+      "texto": "Para um tribunal americano, *essa cópia já basta* para a ação seguir.",
+      "nota": "2 votos a 1 · 2º Circuito · 04/12/2026"
+    },
+    "ressalva": {
+      "texto": "Não há julgamento de mérito, e a decisão foi lida em *cópia não oficial.*"
+    },
+    "importa": {
+      "texto": "O risco chega à *coleta e à limpeza dos dados.*",
+      "nota": "Segundo as autoras, a extração descartou autor, título e aviso de direitos. A leitura para o Brasil é inferência."
+    }
+  }
 }
