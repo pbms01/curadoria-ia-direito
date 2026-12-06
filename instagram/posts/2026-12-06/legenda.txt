@@ -1,0 +1,9 @@
+Um tribunal federal de apelações dos EUA reabriu a ação de dois veículos de mídia, Raw Story e AlterNet, contra a OpenAI. Segundo as autoras, a empresa baixou seus artigos e, ao extrair o texto, gravou cópias sem título, autor e aviso de direitos, usadas no treino do ChatGPT. Por 2 a 1, os juízes entenderam que o dano não depende de divulgação: basta a cópia feita na limpeza dos dados.
+
+A ressalva: a decisão trata só da legitimidade para a ação. Não há julgamento de mérito sobre infração nem sobre fair use, a defesa de uso justo, e há voto vencido. O texto foi lido em cópia hospedada em blog de terceiro; o registro oficial não foi aberto.
+
+Para quem advoga, o risco deixa de estar só na resposta do modelo e alcança a coleta e a limpeza de textos de terceiros. A decisão aplica lei dos EUA: a leitura para o Brasil é inferência.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+#iajuridica #direitoautoral #inteligenciaartificial #direitodigital #advocacia

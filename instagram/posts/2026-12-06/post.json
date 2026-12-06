@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-06",
+  "item_escolhido": 1,
+  "criterio": "Único item que atende ao critério 1: decisão de tribunal federal de apelações dos EUA (2º Circuito) que anula a sentença e reabre ação sobre a remoção de informações de autoria em dados de treino, com risco concreto para quem assessora a coleta e a limpeza de textos de terceiros. Os itens 2 e 3 são preprints do arXiv (auditoria de resumos de IA em buscadores e detecção de prompt injection), que só venceriam se nenhum item fosse ato judicial.",
+  "paragrafo": "Um tribunal federal de apelações dos EUA (2º Circuito, caso 25-1756, decisão de 04/12/2026) reabriu a ação dos veículos de mídia Raw Story e AlterNet contra a OpenAI. Por 2 a 1, os juízes entenderam que as autoras alegam de forma plausível legitimidade para processar com base na regra que proíbe remover de propósito as informações de gestão de direitos autorais, como título, autor e aviso de direitos. Segundo as autoras, a OpenAI baixou os artigos e, por extração de texto, gravou novas cópias sem esses dados, usadas no treino do ChatGPT. Para a maioria, o dano não depende de divulgação: basta a cópia não autorizada gerada na extração. Para quem advoga, o risco alcança a coleta e a limpeza de textos de terceiros, não só a resposta do modelo. Ressalva: a decisão trata só da legitimidade, sem mérito sobre infração ou fair use (a defesa de uso justo), e há voto vencido quanto ao nexo causal. Ela foi lida em cópia hospedada em blog de terceiro; o registro oficial não foi aberto. A leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Apagar autoria ao treinar IA. *OpenAI volta a responder à ação.*",
+      "assinatura": true,
+      "rodape": "Caso 25-1756 (2d Cir.) · 04/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A cópia feita ao limpar dados de treino *já basta para acionar a Justiça.*",
+      "contexto": "Tribunal federal de apelações dos EUA reabriu a ação de dois veículos de mídia contra a OpenAI. Para a maioria, o dano não depende de divulgação."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "O que as autoras *alegam*",
+      "blocos": [
+        "Raw Story e AlterNet afirmam que a OpenAI baixou seus artigos com dois programas, chamados \"Dragnet\" e \"Newspaper\".",
+        "A extração de texto, dizem, separa o corpo do artigo e grava cópia *sem título, autor e aviso de direitos.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Por 2 a 1, *a ação volta a tramitar*",
+      "cartoes": [
+        {
+          "t": "Legitimidade aceita",
+          "d": "Para a maioria, as autoras alegam de forma plausível legitimidade para a ação: a cópia não autorizada gerada na extração tem relação próxima com o dano tradicional de infração.",
+          "destaque": true
+        },
+        {
+          "t": "Sentença anulada",
+          "d": "O caso volta à primeira instância para admitir a emenda da inicial. O juiz Jacobs, vencido, diverge quanto ao nexo causal entre a remoção das informações e o dano."
+        }
+      ],
+      "ressalva": "Só trata de legitimidade: não há mérito sobre infração nem fair use. Decisão lida em cópia hospedada em blog; registro oficial não conferido.",
+      "fonte": "25-1756 (2d Cir.), voto condutor do juiz Wesley, 04/12/2026. PDF lido em cópia em blog, não no site oficial.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "A limpeza dos dados *apaga a autoria?*",
+      "pontos": [
+        {
+          "t": "O risco chega à ingestão",
+          "d": "A decisão desloca o risco da resposta do modelo para a etapa anterior: baixar, limpar e gravar textos de terceiros."
+        },
+        {
+          "t": "O que a regra protege",
+          "d": "Título, autor e aviso de direitos. A regra dos EUA veda a remoção intencional; segundo as autoras, a extração os descartou."
+        },
+        {
+          "t": "Vale para o Brasil?",
+          "d": "A decisão aplica lei dos EUA e não julga o mérito. A leitura para o Brasil, inclusive para bases jurídicas, é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em direito autoral"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*72* itens triados. *3* entregues.",
+      "texto": "Hoje: tribunal reabre ação contra a OpenAI por limpeza de dados. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um tribunal federal de apelações dos EUA reabriu a ação de dois veículos de mídia, Raw Story e AlterNet, contra a OpenAI. Segundo as autoras, a empresa baixou seus artigos e, ao extrair o texto, gravou cópias sem título, autor e aviso de direitos, usadas no treino do ChatGPT. Por 2 a 1, os juízes entenderam que o dano não depende de divulgação: basta a cópia feita na limpeza dos dados.\n\nA ressalva: a decisão trata só da legitimidade para a ação. Não há julgamento de mérito sobre infração nem sobre fair use, a defesa de uso justo, e há voto vencido. O texto foi lido em cópia hospedada em blog de terceiro; o registro oficial não foi aberto.\n\nPara quem advoga, o risco deixa de estar só na resposta do modelo e alcança a coleta e a limpeza de textos de terceiros. A decisão aplica lei dos EUA: a leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitoautoral #inteligenciaartificial #direitodigital #advocacia",
+  "narracao": [
+    "Apagar autor e título de textos para treinar inteligência artificial. Um tribunal dos Estados Unidos reabriu a ação contra a OpenAI.",
+    "Para a maioria, o dano não exige divulgação. A cópia feita na limpeza dos dados basta para acionar a Justiça.",
+    "Segundo dois veículos de mídia, a empresa baixou seus artigos e gravou cópias sem título, autor e aviso de direitos.",
+    "Por dois votos a um, o caso volta à primeira instância. Ressalva: não há julgamento de mérito sobre infração. E a decisão foi lida em cópia hospedada em blog, não no registro oficial.",
+    "Para quem advoga: o risco alcança a coleta e a limpeza de textos de terceiros. A leitura para o Brasil é inferência.",
+    "Esta é uma das três notícias da curadoria de hoje. As outras duas estão no grupo Premium. O link está nos comentários."
+  ]
+}

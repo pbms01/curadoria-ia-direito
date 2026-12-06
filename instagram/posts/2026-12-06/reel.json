@@ -1,0 +1,96 @@
+{
+  "template": "v4",
+  "formato": "reel 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 46.28,
+  "slides": [
+    {
+      "slide": 1,
+      "inicio": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 7.92,
+      "fim": 8.07,
+      "palavras": 21
+    },
+    {
+      "slide": 2,
+      "inicio": 8.07,
+      "fala_inicio": 8.25,
+      "fala_fim": 14.52,
+      "fim": 14.67,
+      "palavras": 20
+    },
+    {
+      "slide": 3,
+      "inicio": 14.67,
+      "fala_inicio": 14.85,
+      "fala_fim": 21.62,
+      "fim": 21.77,
+      "palavras": 20
+    },
+    {
+      "slide": 4,
+      "inicio": 21.77,
+      "fala_inicio": 21.95,
+      "fala_fim": 31.85,
+      "fim": 32.0,
+      "palavras": 33
+    },
+    {
+      "slide": 5,
+      "inicio": 32.0,
+      "fala_inicio": 32.18,
+      "fala_fim": 38.51,
+      "fim": 38.66,
+      "palavras": 22
+    },
+    {
+      "slide": 6,
+      "inicio": 38.66,
+      "fala_inicio": 38.84,
+      "fala_fim": 45.28,
+      "fim": 46.28,
+      "palavras": 22
+    }
+  ],
+  "bytes": 3516285,
+  "sha256": "aedd65e6480358c5a10c212c1d71ce28337fa375bc97b43fa38b524b0ac70d02",
+  "conferencia_fala": [
+    {
+      "slide": 1,
+      "ouvido": "Apagar autor e título de textos para treinar inteligência artificial.  Um tribunal dos Estados Unidos reabriu a ação contra a OpenAI.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 2,
+      "ouvido": "Para a maioria, o dano não exige divulgação.  A cópia feita na limpeza dos dados basta para acionar a justiça.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 3,
+      "ouvido": "Segundo dois veículos de mídia, a empresa baixou seus artigos e gravou cópias sem título,  autor e aviso de direitos.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 4,
+      "ouvido": "Por dois votos a um, o caso volta à primeira instância.  Resalva, não a julgamento de mérito sobre infração, e a decisão foi lida em cópia  hospedada em blog, não no registro oficial.",
+      "distancia": 0.061
+    },
+    {
+      "slide": 5,
+      "ouvido": "Para quem advoga, o risco alcança a coleta e a limpeza de textos de terceiros.  A leitura para o Brasil é inferência.",
+      "distancia": 0.0
+    },
+    {
+      "slide": 6,
+      "ouvido": "Esta é uma das três notícias da Curadoria de hoje.  As outras duas estão no grupo premium.  O link está nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
