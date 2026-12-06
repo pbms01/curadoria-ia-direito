@@ -1,0 +1,48 @@
+{
+  "_nota": "Exemplo do campo \"roteiro\" do post.json (reel curto, instagram v7): o roteiro do prototipo aprovado em 2026-12-06. Serve de referencia de formato e de tom, nunca de conteudo. As falas resultantes estao em \"_falas\", so para leitura: o script as deriva sozinho.",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "A OpenAI",
+        "volta a",
+        "responder",
+        "*na Justiça.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A acusação",
+      "texto": "Copiar artigos *sem autor e sem título* para treinar o ChatGPT.",
+      "itens": [
+        {
+          "t": "Autor",
+          "em": "autor"
+        },
+        {
+          "t": "Título",
+          "em": "título"
+        },
+        {
+          "t": "Aviso de direitos"
+        }
+      ],
+      "efeito": "risca"
+    },
+    "achado": {
+      "texto": "Para um tribunal americano, *essa cópia já basta* para a ação seguir.",
+      "nota": "2 votos a 1 · 2º Circuito · 04/12/2026"
+    },
+    "ressalva": {
+      "texto": "Não há julgamento de mérito, e a decisão foi lida em *cópia não oficial.*"
+    },
+    "importa": {
+      "texto": "O risco chega à *coleta e à limpeza dos dados.*",
+      "nota": "Segundo as autoras, a extração descartou autor, título e aviso de direitos. A leitura para o Brasil é inferência."
+    }
+  },
+  "_falas": [
+    "A OpenAI volta a responder na Justiça.",
+    "A acusação: Copiar artigos sem autor e sem título para treinar o ChatGPT. Para um tribunal americano, essa cópia já basta para a ação seguir.",
+    "Ressalva: Não há julgamento de mérito, e a decisão foi lida em cópia não oficial. Para quem advoga, O risco chega à coleta e à limpeza dos dados.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ]
+}

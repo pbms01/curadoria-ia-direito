@@ -1,6 +1,6 @@
 {
   "_nota": "Configuracao declarada das tarefas agendadas da curadoria. O prompt de cada tarefa e o arquivo indicado em 'prompt', copiado literalmente. Ao editar uma tarefa em claude.ai/code/routines, atualize este arquivo e o prompt no mesmo commit.",
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-06",
   "tarefas": [
     {
       "papel": "nuvem, fonte da verdade (em paralelo com a local ate o corte)",
@@ -36,7 +36,7 @@
       "criada_em": "2026-09-24"
     },
     {
-      "papel": "nuvem, prepara o post diario do Instagram (reel narrado desde 2026-11-22; carrossel so como reserva, com 'publicar carrossel') a partir da curadoria e publica so apos aprovacao na sessao",
+      "papel": "nuvem, prepara o post diario do Instagram (reel curto desde 2026-12-07; reel de slides narrados de 2026-11-22 a 2026-12-06; carrossel so como reserva, com 'publicar carrossel') a partir da curadoria e publica so apos aprovacao na sessao",
       "nome": "Post Instagram curadoria",
       "id": "trig_01Qf9tVPsZjbqAB48Bt95KH2",
       "cron": "CRON_TZ=America/Sao_Paulo 7 6 * * *",
@@ -46,7 +46,7 @@
       "requer_computador": false,
       "repositorio": "pbms01/curadoria-ia-direito",
       "entrada": "curadorias/curadoria-ia-direito_AAAA-MM-DD.md",
-      "saida": "instagram/posts/AAAA-MM-DD/ (post.json, slide-01..06.jpg de conferencia e de reserva, legenda.txt, render.json, reel.mp4, legenda-reel.txt, reel.json, publicado.json)",
+      "saida": "instagram/posts/AAAA-MM-DD/ (post.json com o roteiro do reel, slide-01..06.jpg de conferencia e de reserva, legenda.txt, render.json, reel.mp4, legenda-reel.txt, reel.json, publicado.json)",
       "prompt": "prompt/instagram-nuvem.md",
       "conectores_usados_pelo_prompt": [
         "Zapier (Instagram for Business, conta 17841420480513479: Make API GET/Mutating Request para container, media_publish e comentario do reel; Publish Photo(s) so no carrossel de reserva)"
@@ -54,9 +54,9 @@
       "conectores_alvo": [
         "Zapier"
       ],
-      "dependencias_externas": "Hugging Face (voz Kokoro v1.0 pf_dora, repositorio fastrtc/kokoro-onnx em revisao fixa, e modelo Whisper small da conferencia da fala, baixados em cada ambiente novo); raw.githubusercontent.com como origem publica do reel e, na reserva, dos slides. O convite ao grupo vai em comentario no proprio post (ManyChat dispensado)",
+      "dependencias_externas": "Hugging Face (voz Kokoro v1.0 pf_dora, repositorio fastrtc/kokoro-onnx em revisao fixa, e modelo Whisper small, que desde a v7 mede o instante de cada palavra e por isso e obrigatorio para gerar o reel, baixados em cada ambiente novo); raw.githubusercontent.com como origem publica do reel e, na reserva, dos slides. O convite ao grupo vai em comentario no proprio post (ManyChat dispensado)",
       "criada_em": "2026-11-11",
-      "versao_prompt": "instagram v6 (2026-12-03: a voz do reel passa a ser a Kokoro pf_dora, a Dora escolhida pelo usuario em 2026-12-02, pelo pacote kokoro-onnx==0.6.1 no lugar do piper-tts; o template do render.py e o v4, com a figura do autor na capa, sem mudanca no prompt. v5, 2026-11-21: reel e o post do dia; carrossel so como reserva, com 'publicar carrossel', quando o reel nao e gerado ou nao sai; ERROR 2207077 tratado como transitorio no mesmo container)"
+      "versao_prompt": "instagram v7 (2026-12-06, valendo na execucao de 2026-12-07: reel curto de cerca de 24 s, gerado pelo reel_curto.py a partir do campo \"roteiro\", em 4 tempos e 6 telas, com gancho de ate 8 palavras, palavra acesa quando dita e ressalva dentro dos primeiros 15 s; a publicacao passa a enviar thumb_offset; as metricas ganham reel_formato, reel_duracao_s, taxa_pulo e tempo_medio_s. Motivo: com os slides narrados, taxa de pulo de 67 a 71%, cerca de 300 visualizacoes e 6 s de tempo medio. Prototipo aprovado pelo usuario em 2026-12-06. v6, 2026-12-03: a voz do reel passa a ser a Kokoro pf_dora, a Dora escolhida pelo usuario em 2026-12-02, pelo pacote kokoro-onnx==0.6.1 no lugar do piper-tts; o template do render.py e o v4, com a figura do autor na capa, sem mudanca no prompt. v5, 2026-11-21: reel e o post do dia; carrossel so como reserva, com 'publicar carrossel', quando o reel nao e gerado ou nao sai; ERROR 2207077 tratado como transitorio no mesmo container)"
     }
   ],
   "conectores_anexados_por_padrao_em_2026-10-16": [

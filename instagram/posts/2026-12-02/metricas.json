@@ -14,6 +14,10 @@
   "reel_curtidas": 2,
   "reel_comentarios": 0,
   "reel_views": null,
+  "reel_formato": "slides",
+  "reel_duracao_s": 51.36,
+  "taxa_pulo": null,
+  "tempo_medio_s": null,
   "insights_api": "sem permissao",
   "origem_manual": []
 }
