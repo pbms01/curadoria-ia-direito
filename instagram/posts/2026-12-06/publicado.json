@@ -11,5 +11,17 @@
     "id": "18045009266892239",
     "permalink": "https://www.instagram.com/reel/Dgm0gokgnId/",
     "comentario_link": "18445423408178908"
+  },
+  "reel_b": {
+    "publicado_em": "2026-12-06T14:06:37-03:00",
+    "arquivo": "reel-curto.mp4",
+    "formato": "reel curto",
+    "commit": "87f09509457a81cc401f024b3c4947070a78dd2a",
+    "container": "18137568664682684",
+    "id": "17997226658906201",
+    "permalink": "https://www.instagram.com/reel/DgnWZwmNEFM/",
+    "comentario_link": "18142472026768918",
+    "thumb_offset_ms": 2140,
+    "motivo": "teste A/B pedido pelo usuario na sessao: mesma noticia e mesma legenda do reel de slides publicado as 09h10; muda so o video. A medicao automatica de D+3 le apenas \"reel\"; os numeros deste dependem de leitura a parte."
   }
 }
