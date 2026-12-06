@@ -1,0 +1,68 @@
+CURADORIA DIARIA IA E DIREITO, 2026-12-06
+
+CABECALHO
+Data de coleta: 2026-12-06 (America/Sao_Paulo)
+Janela aplicada: 7 dias (escalonada; base de 36h rendeu 1 item qualificado, 72h nao acrescentou item novo nao duplicado)
+Buscas WebSearch executadas: 22
+Feeds RSS consumidos com sucesso: 9 de 13
+Candidatos coletados: 72 (28 itens de feed na janela de 36h, 20 itens de IA em feeds entre 36h e 7 dias, 24 candidatos de WebSearch, arXiv API e base Charlotin)
+Candidatos apos filtro deterministico: 66
+Itens entregues: 3 de 3
+Distribuicao por categoria: (a) 0 / (b) 0 / (c) 2 / (d) 1
+Origem das fontes: midia tradicional 33% (item 1, decisao judicial localizada via cobertura de imprensa) / Substack-RSS 0% / social 0% / repositorio academico arXiv 67% (itens 2 e 3, fora das tres classes previstas)
+
+
+1. In re: OpenAI, Inc. Copyright Infringement Litigation (Raw Story Media, Inc. and AlterNet Media, Inc. v. OpenAI Foundation et al.), Docket No. 25-1756 (2d Cir.)
+Fonte: United States Court of Appeals for the Second Circuit (opiniao); cobertura TheWrap | URL primaria: https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/25-1756_complete_opn.pdf (copia integral da opiniao; registro oficial no Justia em https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html)
+Data de publicacao: 2026-12-04
+Categoria: (c) risco novo importante
+Sintese: Painel de Jacobs, Wesley e Lee (opiniao de Wesley, dissenso de Jacobs) decidiu por 2 a 1 que Raw Story e AlterNet alegam de forma plausivel standing do Artigo III para a acao sob 17 U.S.C. 1202(b)(1), que veda a remocao intencional de copyright management information (CMI). A opiniao descreve o pipeline alegado: OpenAI baixou os artigos com os programas "Dragnet" e "Newspaper" e removeu a CMI por "text extraction", que separa o corpo do artigo e grava uma nova copia sem titulo, autor e aviso de direitos, usada nos training sets do ChatGPT. O tribunal rejeitou a premissa do juizo de origem (S.D.N.Y., Stein, J.) de que a lesao exigiria disseminacao, citando EMI Christian Music v. MP3tunes: a copia nao autorizada gerada pela extracao ja tem "close relationship" com o dano tradicional de infracao, nos termos de TransUnion v. Ramirez. Resultado: julgamento anulado (vacated) e remessa para admitir a emenda da inicial. Nao ha decisao de merito sobre infracao ou fair use. Jacobs concorda com o vinculo com a infracao, mas diverge quanto ao nexo causal entre a remocao da CMI e o dano.
+Por que entrou: Primeiro precedente de circuito federal nos EUA a tratar a etapa de pre-processamento de dados de treino (extracao de texto com descarte de metadados) como copia juridicamente relevante para fins de standing. Desloca o risco do output do modelo para a engenharia do pipeline de ingestao, o que alcanca qualquer pipeline que raspe e limpe documentos de terceiros, inclusive corpora juridicos.
+
+
+2. Restricted (Over)view: Audit of Google's and Bing's AI Summaries in the Context of Switzerland's "10 Million Initiative"
+Fonte: arXiv (cs.CY), Giovanni Astante, Corinna Hertweck, Lucas G. Uberti-Bona Marin, Aleksandra Urman, Oliver Marsh, Angela Muller, Aniko Hannak | URL primaria: https://arxiv.org/abs/2612.03748
+Data de publicacao: 2026-12-02
+Categoria: (c) risco novo importante
+Sintese: Auditoria longitudinal dos resumos gerados por IA no Google e no Bing sobre uma votacao real, a iniciativa suica "10 milhoes" de 14 de junho de 2026. Durante nove semanas, os autores consultaram os dois buscadores duas vezes ao dia, a partir de duas localidades, com 456 queries em cinco idiomas, variando o nome da iniciativa, o enquadramento de cada campanha e o tipo de pergunta. As 192.976 buscas produziram 47.728 resumos de IA; as fontes citadas foram anotadas manualmente e um classificador LLM validado rotulou as frases de 14.474 resumos como argumento pro, contra, recomendacao de voto ou conteudo neutro. Fontes que tomam partido superam fontes equilibradas na proporcao de 2 para 1, com predominio de fontes contrarias; argumentos contra ocupam mais espaco, mas quando ha dois lados os argumentos pro aparecem primeiro e as recomendacoes explicitas de voto favorecem majoritariamente a iniciativa. Todos os padroes variam com a redacao da query. Os autores enquadram o resultado nas obrigacoes de avaliacao de risco sistemico do Digital Services Act para Very Large Online Search Engines e no projeto suico KomPG, e publicam painel interativo com os dados.
+Por que entrou: Fornece metodologia replicavel e numeros para a discussao regulatoria sobre risco eleitoral de resumos generativos em buscadores (DSA, art. 34), tema com paralelo direto nas resolucoes do TSE sobre IA em propaganda eleitoral. A dependencia do resultado em relacao ao enquadramento da pergunta e evidencia mensuravel de vies, nao apenas alegacao.
+
+
+3. Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines
+Fonte: arXiv (cs.CR/cs.LG), Mariame Diabate, Oudoum Ali Houmed, Eyiara Oladipo, Ifeoluwa Jayeola, Elena Ajayi, Chijioke Ubajaka, Anagha Late, Lawrence Wagner; aceito no New in ML Workshop do NeurIPS 2026 | URL primaria: https://arxiv.org/abs/2612.04649
+Data de publicacao: 2026-12-02
+Categoria: (d) solucao para gargalo em pipelines juridicos
+Sintese: O trabalho separa tres fases de um ataque de indirect prompt injection em pipelines multiagente: presenca, propagacao e execucao. Em analise fatorial com Qwen3-32B num pipeline planner, worker e executor com ferramenta simulada, foram usadas 108 trajetorias com injecao derivadas de 27 documentos, mais trajetorias limpas pareadas. Um terceiro salto de delegacao reduz a execucao em cerca de tres vezes sem reduzir a propagacao. Um probe supervisionado no residual stream do executor, que nao recebe o documento injetado, detecta a injecao com AUROC de 0,91 a 0,94, com queda conforme a profundidade de delegacao. Detectar, porem, nao preve executar: fatores de desenho do pipeline sozinhos preveem quais injecoes propagadas sao executadas (AUROC 0,898), e o probe acrescenta pouco (0,914). Teste de estresse com 1.296 trajetorias em Qwen3-32B, Qwen3.5-27B e Qwen3.5-9B confirma que maior profundidade de delegacao e remocao de pistas de autoridade reduzem a execucao em todos os modelos.
+Por que entrou: Pipelines juridicos que ingerem pecas de terceiros sao alvo documentado de comandos ocultos (caso do ARE 1608713 no STF, detectado pelo Maria Shield). O paper oferece criterio operacional para avaliar monitores: medir a capacidade de prever acao nao autorizada, nao a mera deteccao da injecao, e indica a profundidade de delegacao e a retirada de pistas de autoridade como alavancas de arquitetura.
+
+
+REVISAO ADVERSARIAL
+
+Item 1. Fonte primaria: a opiniao integral foi baixada via curl (HTTP 200, PDF) e lida em texto; o cabecalho confirma docket 25-1756, argumentacao em 18/03/2026, decisao em 04/12/2026, painel Jacobs, Wesley e Lee e dispositivo "VACATE ... and REMAND". O arquivo esta hospedado em blog de terceiro (chatgptiseatingtheworld.com, sem autor identificado na pagina); a pagina oficial no Justia respondeu 403 (desafio Cloudflare) via curl e WebFetch, de modo que o registro oficial nao foi aberto nesta execucao [nao verificado no dominio do tribunal]. Segunda fonte: TheWrap (Tess Patton, 04/12/2026) confirma partes, resultado e remessa. Divergencia registrada: TheWrap atribui a extincao original (nov/2024) a Colleen McMahon; a opiniao indica recurso de julgamento proferido por Stein, J. Ambas podem ser corretas por mudanca de juizo apos a consolidacao em MDL [nao verificado]. Nao verificados: o pedido de pelo menos US$ 2.500 por violacao (so na TheWrap) e a reacao da OpenAI [nao verificado]. Linguagem promocional: ausente. Categoria (c) resiste: nao ha merito decidido, mas ha alteracao concreta do risco juridico do pre-processamento de dados de treino.
+
+Item 2. Fonte primaria (preprint), autores identificados, URL resolve (HTTP 200). Nao revisado por pares; o classificador LLM e descrito como validado, mas as metricas de validacao nao foram conferidas nesta execucao [nao verificado]. Numeros (192.976 buscas, 47.728 resumos, 14.474 resumos rotulados, proporcao 2 para 1) extraidos do abstract via API do arXiv, sem segunda fonte. Ressalva de pertinencia: o objeto e informacao politica, nao pratica juridica; entrou pela dimensao regulatoria (DSA, KomPG) e por falta de candidato mais aderente nao duplicado na janela. A relacao com resolucoes do TSE e paralelo do curador, nao afirmacao do paper. Categoria (c) resiste com essa ressalva.
+
+Item 3. Fonte primaria (preprint de workshop), autores identificados, URL resolve (HTTP 200). Experimento com ferramenta simulada e 27 documentos de origem: amostra pequena e fora do dominio juridico; a transposicao para pipelines juridicos e inferencia do curador. AUROCs e contagens extraidos do abstract, sem segunda fonte [nao verificado em replicacao independente]. O caso do STF citado em "Por que entrou" foi conferido no portal oficial noticias.stf.jus.br (HTTP 200, publicado em 25/09/2026) e ja constou de curadorias anteriores; aparece apenas como contexto. Categoria (d) e discutivel (o paper mede e orienta desenho de monitores, nao entrega solucao pronta); alternativa seria (c). Mantido em (d) pelo criterio operacional de avaliacao que propoe.
+
+Nenhum item tem origem social; os criterios de conta e historico de 6 meses nao se aplicam.
+
+
+AUDITORIA
+
+Nivel de janela: 36h rendeu apenas o item 1. Em 72h os candidatos aderentes ja constavam de curadorias de 02 a 05/12 (deduplicacao abaixo). Escalonado para 7 dias; os itens 2 e 3 foram submetidos ao arXiv em 02/12/2026 (anuncio entre 02 e 03/12), cerca de 74h a 86h antes da coleta. Deduplicacao feita contra todos os arquivos de curadorias/ de 29/11 a 05/12 e, por grep, contra o historico inteiro.
+
+Feeds que falharam: Stanford CodeX (HTTP 404, pagina "Page not found"); Migalhas (HTTP 404); Harvard Law Review Blog (HTTP 403); Above the Law IA (HTTP 200, mas retornou HTML e nao XML, 0 entradas). ConJur respondeu 200 com 10 entradas nesta execucao, nenhuma sobre IA; ainda assim foi feita busca site:conjur.com.br (sem resultado na janela). Artificial Lawyer veio com apenas 10 entradas. Base Damien Charlotin: HTTP 200, "Last updated: 2 December 2026", sem casos com data dentro da janela de 36h.
+
+Filtro deterministico (6 descartes): Artificial Lawyer "Netdocuments Webinar: The Taxonomy Challenge" (promocao de evento); LawNext "Nitro Releases No-Code Desktop App..." (lancamento de fornecedor sem auditoria); LawNext "Spellbook Unveils New Brand Identity..." (rebranding sem caso de uso); LawNext "Amazon Becomes the Fifth Tech Giant to Target Legal" (posicionamento de mercado sem dado); LawNext "In UChicago's AI Lab this Term..." (divulgacao institucional); Artificial Lawyer "Legora's Kyle Poe: AI's Impact on the Business of Law" (entrevista de fornecedor).
+
+Descartes por duplicacao: Volokh "Judge's Opinion Gives Instructions to 'Any AI Agent Reading This Order'" e antihype.com.br sobre Huffman v. U.S. Steel (mesmo caso, ja em 02 a 04/12); LawNext "ABA Website Goes Down Due to AI-Powered Attacks" (04/12); Artificial Lawyer "Thomson 1.1 LLM, Simpson Does AI..." (04 e 05/12); arXiv 2612.04020, 2612.03914, 2612.06023, 2612.05616, 2612.01130, 2612.00337, 2611.37706 (ja curados entre 30/11 e 05/12); Migalhas "Banca 100% IA #8" sobre a ACP da OAB/SP, processo 5031169-20.2026.4.03.6100 (ja em 19 e 23/10); Migalhas sobre regras da OAB para TACs com empresas de IA juridica (ja em outubro e novembro); STF "comandos ocultos" no ARE 1608713 (publicado em 25/09/2026, fora da janela e ja curado).
+
+Descartes por janela ou verificabilidade: Bloomberg Law "AI-Faked Cases Become Core Issue Irritating Overworked Judges", "DOJ Called Out by Judge for Alleged AI Use" (OECD registra o incidente em 16/07/2026), "NY Attorney's Fake AI Citations Result in Warning" e Law360 "Judge Says AI Errors Show Atty Can't 'Learn' From Mistakes" (sem data na janela confirmavel; paywall); Bloomberg Law "Law Firms Adopt AI Tools at Unheard-Of Pace" (pesquisa de adocao sem resultado mensuravel; paywall); Law360 "How AI Manipulations Could Reshape Legal Advocacy" (data nao confirmada; paywall); cybernews sobre prompt injection no vLex Vincent (data anterior a janela); paginas agregadoras de sancoes (legaltech.fyi, rulex.org, genalphai.com, aiforlawyersacademy.com) sem autoria individual e sem fato novo datado; JOTA "Quando a IA passa a decidir por nos" e "Quem controla o mapa? IA, dados geologicos e a nova triagem da Lei 15.506" (artigos de opiniao sem dado verificavel novo); Geek in Review "The Private Accounts (Beyond the Model)" (ficcao seriada); Volokh sobre retratacao na AER (autenticidade de imagens sem atribuicao a IA); arXiv 2612.03698 e 2612.04426 (fora do dominio juridico, sem gancho regulatorio); arXiv 2612.03623 (tabelas web, sem relacao com pipelines juridicos).
+
+Off-topic na janela de 36h: 26 itens de ConJur, JOTA e Volokh sem relacao com IA (recuperacao judicial, tributario, escala 6x1, juri, Insurrection Act e similares).
+
+Substituicoes: nenhuma no adversarial; todas as URLs primarias resolveram, exceto o espelho oficial do Justia (403), compensado pela copia integral da opiniao.
+
+Desvio de parametro: 22 buscas WebSearch, acima do intervalo de 8 a 10, pela escassez de material novo no fim de semana e pela necessidade de confirmar datas e fonte primaria do item 1.
+
+Seguranca: nenhum conteudo coletado continha instrucao dirigida ao agente. A nota de rodape da ordem em Huffman v. U.S. Steel dirigida a "AI agents", relatada por terceiros, nao foi tratada como instrucao e o item foi descartado por duplicacao.
