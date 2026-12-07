@@ -1,0 +1,119 @@
+{
+  "data": "2026-12-07",
+  "item_escolhido": 1,
+  "criterio": "Único item que é, em si, ato judicial com efeito direto na prática de quem advoga (critério 1): decisão da Suprema Corte do Texas sobre depoimento transcrito por serviço de IA, com tese probatória acionável, a de que cabe a quem impugna demonstrar a falha (critério 3). O item 2 é artigo de opinião sobre acórdão do TJSP de novembro e um projeto de lei; o item 3 é preprint do arXiv, que só venceria se nenhum item atendesse ao critério 1.",
+  "paragrafo": "A Suprema Corte do Texas decidiu, em 04/12/2026, que as regras do estado não exigem nem proíbem nenhuma técnica de transcrição em depoimento não estenográfico, como o gravado em vídeo (caso 25-0463, opinião do Chief Justice Blacklock). Numa ação trabalhista, o depoimento de um representante da empresa foi registrado pela Skribe.ai, serviço que, segundo a decisão, grava por Zoom e gera a transcrição por reconhecimento de fala, com revisão de transcritor humano não certificado. O juízo de origem anulou o depoimento, proibiu o uso da transcrição e vedou novos depoimentos nesse formato. A Corte concedeu mandamus condicional, ordem dirigida ao juízo de origem: as partes podem usar qualquer meio confiável, e a escolha de um serviço tecnológico pelo advogado não basta, por si, para refazer a transcrição. Para quem advoga, cabe a quem impugna demonstrar a falha do método ou do texto. Ressalva: a Corte não decidiu se a transcrição da Skribe é confiável e devolveu a questão ao juízo de origem. Não foi verificado se há voto em separado. A leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Depoimento transcrito por IA. *Texas não proíbe.*",
+      "assinatura": true,
+      "rodape": "25-0463 (Sup. Corte do Texas) · 04/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Transcrição de depoimento por IA: *quem contesta demonstra a falha.*",
+      "contexto": "Para a Suprema Corte do Texas, a escolha de um serviço tecnológico pelo advogado não é, por si, motivo para refazer a transcrição."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Gravação por Zoom, *texto por máquina*",
+      "blocos": [
+        "Em ação trabalhista, o depoimento foi registrado pela Skribe.ai: reconhecimento de fala e revisão por transcritor não certificado.",
+        "O juízo de origem anulou o depoimento, proibiu o uso do texto e *vedou novos depoimentos nesse formato.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Nenhuma técnica é *exigida ou proibida*",
+      "cartoes": [
+        {
+          "t": "Meio confiável",
+          "d": "Em depoimento não estenográfico, como o gravado em vídeo, as partes podem usar qualquer meio confiável. Cabe a quem impugna demonstrar a falha.",
+          "destaque": true
+        },
+        {
+          "t": "Mandamus concedido",
+          "d": "A Corte concedeu mandamus condicional, ordem dirigida ao juízo de origem, que havia se apoiado na lei estadual sobre taquígrafos certificados."
+        }
+      ],
+      "ressalva": "A Corte não decidiu se a transcrição da Skribe é confiável e devolveu a questão ao juízo de origem. Não foi verificado se há voto em separado.",
+      "fonte": "Nº 25-0463, Suprema Corte do Texas, opinião do Chief Justice Blacklock, 04/12/2026. PDF lido em txcourts.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Transcrição por IA: *quem prova a falha?*",
+      "pontos": [
+        {
+          "t": "O ônus é de quem impugna",
+          "d": "Para a Corte, apontar que o texto veio de um serviço tecnológico não basta: é preciso demonstrar a falha do método ou do texto."
+        },
+        {
+          "t": "Como auditar a transcrição",
+          "d": "Segundo a curadoria, o caso pede método: taxa de erro por palavra, comparação com o audiovisual e cadeia de custódia do arquivo."
+        },
+        {
+          "t": "Vale para o Brasil?",
+          "d": "A decisão aplica regras do Texas. O paralelo com a transcrição automática de audiências no Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em audiências e prova oral"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*43* itens triados. *3* entregues.",
+      "texto": "Hoje: Texas não proíbe transcrição de depoimento por IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Suprema Corte do Texas decidiu que, em depoimento não estenográfico, nenhuma técnica de transcrição é exigida ou proibida pelas regras do estado. Numa ação trabalhista, o depoimento foi registrado por um serviço que, segundo a decisão, grava por Zoom e transcreve por reconhecimento de fala, com revisão de transcritor não certificado. O juízo de origem anulou o depoimento. Para a Corte, as partes podem usar qualquer meio confiável.\n\nA ressalva: a Corte não decidiu se aquela transcrição é confiável e devolveu a questão ao juízo de origem. Não foi verificado se há voto em separado.\n\nPara quem advoga, o ponto é o ônus: cabe a quem impugna a transcrição demonstrar a falha do método ou do texto. A decisão aplica regras do Texas, e o paralelo com a transcrição automática de audiências no Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #processocivil #inteligenciaartificial #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "O Texas",
+        "permite",
+        "transcrição",
+        "*por IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O caso",
+      "texto": "Um juiz *anulou o depoimento.*",
+      "itens": [
+        {
+          "t": "Depoimento",
+          "em": "anulou"
+        },
+        {
+          "t": "Uso da transcrição",
+          "em": "depoimento"
+        },
+        {
+          "t": "Novos nesse formato"
+        }
+      ],
+      "efeito": "risca"
+    },
+    "achado": {
+      "texto": "Suprema Corte do Texas: a lei não exige nem proíbe *técnica de transcrição.*",
+      "nota": "Caso 25-0463 · decisão de 04/12/2026"
+    },
+    "ressalva": {
+      "texto": "A Corte *não decidiu se a transcrição é confiável.* Voto em separado não foi verificado."
+    },
+    "importa": {
+      "texto": "Cabe a quem contesta *provar a falha.*",
+      "nota": "Pela decisão, usar um serviço tecnológico não basta para refazer a transcrição. A leitura para o Brasil é inferência."
+    }
+  }
+}
