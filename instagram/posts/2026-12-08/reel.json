@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.45,
+  "palavras": 64,
+  "capa_ms": 3020,
+  "gancho_px": 139,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.101,
+      "t1": 3.151,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 3.151,
+      "fala_inicio": 3.351,
+      "fala_fim": 10.903,
+      "t1": 10.953,
+      "palavras": 19
+    },
+    {
+      "tempo": 3,
+      "t0": 10.953,
+      "fala_inicio": 11.153,
+      "fala_fim": 19.921,
+      "t1": 19.971,
+      "palavras": 24
+    },
+    {
+      "tempo": 4,
+      "t0": 19.971,
+      "fala_inicio": 20.171,
+      "fala_fim": 24.651,
+      "t1": 25.451,
+      "palavras": 13
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.151
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.151,
+      "t1": 5.551
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 5.551,
+      "t1": 10.953
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 10.953,
+      "t1": 16.733
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 16.733,
+      "t1": 19.971
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.971,
+      "t1": 25.451
+    }
+  ],
+  "falas": [
+    "Advogada cita precedentes falsos e perde a tese.",
+    "A decisão: Remessa ao órgão disciplinar. Suprema Corte de Nebraska puniu a citação falsa sem provar uso de IA.",
+    "Ressalva: A advogada negou ter usado IA. A decisão foi lida em cópia não oficial. Para quem advoga, O dever é conferir cada citação.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ],
+  "bytes": 5542502,
+  "sha256": "ad9e58a7c222b3e2770112840d97270ef7535d194e13202089dd8875d8d74ec3",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Advogada cita precedentes falsos e perde a tese.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "A decisão remessa ao órgão disciplinar.  Suprema Corte de Nebraska puniu a citação falsa, sem provar uso de inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva, a advogada negou ter usado inteligência artificial a decisão foi lida em cópia não  oficial.  Para quem advoga, o dever é conferir cada citação.",
+      "distancia": 0.04
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

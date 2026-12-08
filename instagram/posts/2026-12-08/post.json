@@ -1,0 +1,118 @@
+{
+  "data": "2026-12-08",
+  "item_escolhido": 1,
+  "criterio": "Único item que é ato judicial com efeito direto na prática de quem advoga (critério 1): decisão da Suprema Corte de Nebraska que risca a tese apoiada em precedentes inexistentes e remete o caso ao órgão disciplinar, com dever acionável de conferir cada autoridade citada (critério 3). Os itens 2 e 3 são preprints do arXiv, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "A Suprema Corte de Nebraska qualificou como abuso do processo, em 04/12/2026, a citação de dois precedentes inexistentes em apelação criminal (322 Neb. 892, opinião da Justice Stacy). O recurso atacava condenação por homicídio qualificado, com prisão perpétua, e a defesa, a cargo da Defensoria Pública do Condado de Douglas, usou os dois casos para sustentar uma tese sobre prova circunstancial. Chamada a se justificar, a advogada não contestou que as citações eram fictícias, negou o uso de IA generativa, atribuiu o problema a recortes e colagens e admitiu não ter conferido os casos. A Corte considerou o abuso não generalizado, mandou riscar as citações e os argumentos correlatos, encaminhou o caso ao órgão disciplinar e manteve a condenação. Para quem advoga, a sanção veio sem prova de uso de IA: o dever de conferir a autoridade citada independe da origem do texto, e a sanção processual recaiu sobre o réu. Ressalva: o uso de IA não foi identificado, e a opinião foi lida em cópia fora do site oficial do tribunal. A leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Defesa citou dois precedentes que não existem. *A tese foi riscada.*",
+      "assinatura": true,
+      "rodape": "Sup. Corte de Nebraska, S-25-165 · 04/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Citação falsa foi punida *sem prova de uso de IA.*",
+      "contexto": "A Suprema Corte de Nebraska riscou a tese da defesa em apelação criminal. A advogada negou uso de IA generativa e admitiu não ter conferido os casos."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Apelação contra *prisão perpétua*",
+      "blocos": [
+        "A defesa, a cargo da Defensoria Pública do Condado de Douglas, recorreu de condenação por homicídio qualificado.",
+        "Para sustentar uma tese sobre prova circunstancial, a peça citou *dois precedentes que não existem.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Abuso do processo, *tese riscada*",
+      "cartoes": [
+        {
+          "t": "Tese riscada",
+          "d": "A Corte viu abuso do processo, mas não generalizado. Mandou riscar as citações falsas e os argumentos correlatos e manteve a condenação.",
+          "destaque": true
+        },
+        {
+          "t": "Remessa disciplinar",
+          "d": "O caso foi encaminhado ao órgão disciplinar (Counsel for Discipline). A advogada não contestou que as citações eram fictícias."
+        }
+      ],
+      "ressalva": "O uso de IA não foi identificado: a advogada negou e atribuiu o erro a recortes e colagens. A opinião foi lida em cópia fora do site oficial da Corte.",
+      "fonte": "322 Neb. 892, Sup. Corte de Nebraska, 04/12/2026. Lido em cópia em damiencharlotin.com, não no site oficial.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Você conferiu *cada caso citado?*",
+      "pontos": [
+        {
+          "t": "O dever não depende de IA",
+          "d": "A sanção veio sem prova de uso de IA. O que se cobra é a conferência da autoridade citada, qualquer que seja a origem do texto."
+        },
+        {
+          "t": "A sanção atinge o cliente",
+          "d": "A tese foi riscada do recurso do réu, em processo com pena de prisão perpétua. A condenação foi mantida."
+        },
+        {
+          "t": "Vale para o Brasil?",
+          "d": "A decisão aplica o direito de Nebraska. O paralelo com o dever de conferir precedentes no Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em recursos criminais"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*42* itens triados. *3* entregues.",
+      "texto": "Hoje: Nebraska risca tese apoiada em precedentes inexistentes. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Suprema Corte de Nebraska mandou riscar de uma apelação criminal dois precedentes que não existem e os argumentos apoiados neles. O recurso atacava condenação por homicídio qualificado, com pena de prisão perpétua. A Corte viu abuso do processo, encaminhou o caso ao órgão disciplinar e manteve a condenação.\n\nA ressalva: o uso de IA não foi identificado. A advogada negou ter usado IA generativa, atribuiu o erro a recortes e colagens e admitiu não ter conferido os casos. A opinião foi lida em cópia hospedada fora do site oficial do tribunal.\n\nPara quem advoga, o ponto é o dever de conferir cada autoridade citada, qualquer que seja a origem do texto. A sanção processual recaiu sobre o réu, que teve a tese riscada. A decisão aplica o direito de Nebraska, e a leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #processopenal #eticaprofissional #inteligenciaartificial",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Advogada cita",
+        "precedentes",
+        "falsos",
+        "*e perde a tese.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A decisão",
+      "texto": "Remessa ao *órgão disciplinar.*",
+      "itens": [
+        {
+          "t": "Tese riscada"
+        },
+        {
+          "t": "Condenação mantida"
+        },
+        {
+          "t": "Remessa disciplinar",
+          "em": "disciplinar"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "Suprema Corte de Nebraska puniu a citação falsa *sem provar uso de IA.*",
+      "nota": "322 Neb. 892 · Justice Stacy · 04/12/2026"
+    },
+    "ressalva": {
+      "texto": "A advogada negou ter usado IA. A decisão foi lida em *cópia não oficial.*"
+    },
+    "importa": {
+      "texto": "O dever é *conferir cada citação.*",
+      "nota": "A advogada admitiu não ter conferido os casos. A sanção recaiu sobre o réu. A leitura para o Brasil é inferência."
+    }
+  }
+}
