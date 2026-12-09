@@ -1,0 +1,120 @@
+{
+  "data": "2026-12-09",
+  "item_escolhido": 1,
+  "criterio": "Único item que é ato judicial com sanção e efeito direto na prática de quem advoga (critério 1), em jurisdição brasileira (critério 2) e com risco acionável: multa à parte e ofícios para apurar a conduta de quem assinou a peça (critério 3). O item 2 é estudo empírico estrangeiro e o item 3 é preprint de engenharia, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "A 18ª Turma do TRT da 2ª Região multou uma empresa por ato atentatório à dignidade da justiça, em 10% sobre o valor da causa, de R$ 3 mil. As contrarrazões traziam texto em fonte branca sobre fundo branco, repetido nas três páginas, com pedido de limitar a condenação a R$ 11.954,86, que não é o valor da causa, e citação de recurso de revista sem relação com os autos. A detecção partiu de relatório técnico do Chat-JT, ferramenta oficial de IA da Justiça do Trabalho. A empresa alegou erro de editoração por reaproveitamento de arquivo padrão, sem dolo. A relatora, desembargadora Susete Mendes Barbosa de Azevedo, afastou a tese: a técnica, por si só, é apta a interferir na análise automatizada dos autos, e a parte responde pelo conteúdo integral das peças. A Turma mandou oficiar a OAB-SP e o Ministério Público Federal para apurar infração ética da advogada subscritora e possível fraude processual. Ressalva: o acórdão aguarda julgamento de embargos de declaração, e o inteiro teor não foi lido. A fonte é a notícia oficial do TRT-2.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · Brasil",
+      "titulo": "Comando oculto em fonte branca nas contrarrazões. *O TRT-2 multou.*",
+      "assinatura": true,
+      "rodape": "18ª Turma do TRT-2 · notícia de 08/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A IA da Justiça do Trabalho detectou o comando oculto *em fonte branca.*",
+      "contexto": "O TRT-2 multou uma empresa por texto em fonte branca sobre fundo branco nas contrarrazões. O relatório veio do Chat-JT, ferramenta oficial de IA."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "O que dizia o *texto oculto*",
+      "blocos": [
+        "Repetido nas três páginas, pedia limitar a condenação a R$ 11.954,86, que não é o valor da causa daquele processo.",
+        "Citava ainda um recurso de revista sem relação com os autos. A empresa alegou *erro de editoração.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Multa e ofícios à *OAB-SP e ao MPF*",
+      "cartoes": [
+        {
+          "t": "Multa",
+          "d": "Ato atentatório à dignidade da justiça: 10% sobre o valor da causa, de R$ 3 mil. Para a relatora, a técnica, por si só, é apta a interferir na análise automatizada dos autos.",
+          "destaque": true
+        },
+        {
+          "t": "Ofícios",
+          "d": "À OAB-SP e ao Ministério Público Federal, para apurar infração ética da advogada que assinou a peça e possível fraude processual."
+        }
+      ],
+      "ressalva": "O acórdão aguarda julgamento de embargos de declaração. O inteiro teor não foi lido: a fonte é a notícia oficial do TRT-2.",
+      "fonte": "Proc. 1000050-47.2026.5.02.0024, 18ª Turma, TRT-2. Lido na notícia oficial do tribunal, de 08/12/2026.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "O que há no seu *arquivo padrão?*",
+      "pontos": [
+        {
+          "t": "Erro de editoração não bastou",
+          "d": "A empresa alegou reaproveitamento de caixas de texto de arquivo padrão do escritório, sem dolo. A relatora afastou a tese."
+        },
+        {
+          "t": "A parte responde pela peça",
+          "d": "Para a relatora, a parte responde pelo conteúdo integral das peças, e a técnica já é apta a interferir na análise automatizada."
+        },
+        {
+          "t": "O risco alcança quem assina",
+          "d": "A Turma mandou oficiar a OAB-SP, para apurar infração ética da advogada, e o MPF, para apurar possível fraude processual."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso trabalhista"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*77* itens triados. *3* entregues.",
+      "texto": "Hoje: TRT-2 multa empresa por comando oculto em contrarrazões. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A 18ª Turma do TRT da 2ª Região multou uma empresa por ato atentatório à dignidade da justiça. As contrarrazões traziam texto em fonte branca sobre fundo branco, repetido nas três páginas, com pedido de limitar a condenação. A detecção partiu do Chat-JT, ferramenta oficial de IA da Justiça do Trabalho. A multa é de 10% sobre o valor da causa, de R$ 3 mil.\n\nA ressalva: segundo o TRT-2, o acórdão aguarda julgamento de embargos de declaração. O inteiro teor não foi lido, e a fonte é a notícia oficial do tribunal.\n\nPara quem advoga: a empresa alegou erro de editoração por reaproveitamento de arquivo padrão, sem dolo. A relatora afastou a tese e afirmou que a parte responde pelo conteúdo integral das peças. A Turma mandou oficiar a OAB-SP e o Ministério Público Federal para apurar infração ética da advogada e possível fraude processual.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitodotrabalho #processodotrabalho #advocacia #inteligenciaartificial",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Justiça do",
+        "Trabalho multa",
+        "empresa por",
+        "*comando oculto.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A decisão",
+      "texto": "Multa e ofícios à *Ordem e ao Ministério Público Federal.*",
+      "itens": [
+        {
+          "t": "Multa à empresa",
+          "em": "Multa"
+        },
+        {
+          "t": "Ofício à OAB-SP",
+          "em": "Ordem"
+        },
+        {
+          "t": "Ofício ao MPF",
+          "em": "Ministério"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "A IA da Justiça do Trabalho *detectou o comando em fonte branca.*",
+      "nota": "18ª Turma do TRT-2 · notícia de 08/12/2026"
+    },
+    "ressalva": {
+      "texto": "Há embargos pendentes, e a decisão foi lida *só na notícia do tribunal.*"
+    },
+    "importa": {
+      "texto": "A parte responde *pela peça inteira.*",
+      "nota": "A empresa alegou erro de editoração por reaproveitamento de arquivo padrão, sem dolo. A relatora afastou a tese."
+    }
+  }
+}

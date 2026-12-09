@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 24.9,
+  "palavras": 68,
+  "capa_ms": 2920,
+  "gancho_px": 118,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.122,
+      "t1": 3.172,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 3.172,
+      "fala_inicio": 3.372,
+      "fala_fim": 11.82,
+      "t1": 11.87,
+      "palavras": 24
+    },
+    {
+      "tempo": 3,
+      "t0": 11.87,
+      "fala_inicio": 12.07,
+      "fala_fim": 19.366,
+      "t1": 19.416,
+      "palavras": 23
+    },
+    {
+      "tempo": 4,
+      "t0": 19.416,
+      "fala_inicio": 19.616,
+      "fala_fim": 24.096,
+      "t1": 24.896,
+      "palavras": 13
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.172
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.172,
+      "t1": 7.112
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 7.112,
+      "t1": 11.87
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 11.87,
+      "t1": 16.31
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 16.31,
+      "t1": 19.416
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.416,
+      "t1": 24.896
+    }
+  ],
+  "falas": [
+    "Justiça do Trabalho multa empresa por comando oculto.",
+    "A decisão: Multa e ofícios à Ordem e ao Ministério Público Federal. A IA da Justiça do Trabalho detectou o comando em fonte branca.",
+    "Ressalva: Há embargos pendentes, e a decisão foi lida só na notícia do tribunal. Para quem advoga, A parte responde pela peça inteira.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ],
+  "bytes": 5161385,
+  "sha256": "e340d26ded4373cda29035b9ac48a3c45ed745616ad5b5b5aa29290d37d15be0",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Justiça do trabalho multa, empresa por comando oculto.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "A decisão multa e ofício à ordem e ao Ministério Público Federal.  A inteligência artificial da justiça do trabalho detectou o comando em fonte branca.",
+      "distancia": 0.04
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva a embargos pendentes e a decisão foi lida só na notícia do tribunal, para  quem advoga a parte responde pela peça inteira.",
+      "distancia": 0.087
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
