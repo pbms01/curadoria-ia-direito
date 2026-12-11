@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-11",
+  "item_escolhido": 1,
+  "criterio": "Único item com ato judicial (critério 1): ordem da Delhi High Court que suspende um processo e cobra explicação do juiz por indício de texto automático na decisão. Os itens 2 e 3 são preprints, que só venceriam se nenhum item atendesse ao critério 1.",
+  "paragrafo": "A Alta Corte de Délhi (Delhi High Court, juiz Girish Kathpalia, ordem de 10/12/2026 na revisão criminal CRL.REV.P. 716/2026) suspendeu um processo criminal e mandou o juiz de origem apresentar comentários em uma semana, em envelope lacrado. O motivo está no parágrafo 8 da decisão impugnada, de 17/11/2026: um marcador de rascunho não preenchido, que mandava inserir outras alegações do promotor ou do advogado da parte denunciante. O próprio promotor declarou não ter como sustentar a decisão. Para a Corte, ou um software ditou o texto, ou o estenógrafo foi usado além dos limites permitidos. Para quem advoga, o caso mostra que o indício de geração automática pode estar na decisão do juiz, e não só na peça do advogado, e que apontá-lo teve consequência processual concreta, a suspensão do processo. Ressalva: o uso de IA é hipótese do tribunal, não fato provado; a decisão não foi anulada; a ordem foi lida em cópia hospedada pela MediaNama, fora do portal do tribunal, sem conferência de autenticidade pelo QR code; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · Índia",
+      "titulo": "A decisão do juiz trazia um lembrete de rascunho. *A Corte cogita IA.*",
+      "assinatura": true,
+      "rodape": "CRL.REV.P. 716/2026 · Delhi HC · 10/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A decisão do juiz veio de software ou do estenógrafo, *diz a Alta Corte de Délhi.*",
+      "contexto": "O texto saiu com um marcador de rascunho não preenchido. A Corte suspendeu o processo criminal e deu uma semana para o juiz se explicar."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "O que estava no parágrafo 8",
+      "blocos": [
+        "Entre colchetes, a decisão de 17/11/2026 dizia: inserir outras alegações do promotor ou do advogado da parte denunciante.",
+        "A defesa apontou o trecho na revisão criminal. O promotor declarou não ter como *sustentar a decisão*."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Processo suspenso e *juiz chamado a explicar*",
+      "cartoes": [
+        {
+          "t": "Explicação",
+          "d": "O juiz deve apresentar comentários em envelope lacrado, em uma semana. Para a Alta Corte, ou um software ditou a decisão, ou foi o estenógrafo quem a escreveu.",
+          "destaque": true
+        },
+        {
+          "t": "Suspensão",
+          "d": "O processo na origem fica suspenso. A Alta Corte marcou nova sessão para 20/01/2027."
+        }
+      ],
+      "ressalva": "O uso de IA é hipótese da Alta Corte, não fato provado. A decisão do juiz não foi anulada. A ordem foi lida em cópia, fora do portal do tribunal.",
+      "fonte": "CRL.REV.P. 716/2026, Delhi High Court, 10/12/2026. Lida em cópia na MediaNama, fora do portal do tribunal.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "A decisão tem *marca de rascunho?*",
+      "pontos": [
+        {
+          "t": "O vestígio está no texto",
+          "d": "A defesa apontou um marcador de modelo não preenchido, e a Alta Corte de Délhi suspendeu o processo na origem."
+        },
+        {
+          "t": "Vestígio não prova IA",
+          "d": "A própria Corte admite outra hipótese: o estenógrafo. Não há confirmação de uso de IA nem anulação da decisão."
+        },
+        {
+          "t": "Vale para as suas minutas",
+          "d": "O mesmo vestígio interessa à auditoria de minutas assistidas por IA. A leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em defesa criminal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*71* itens triados. *3* entregues.",
+      "texto": "Hoje: decisão judicial com lembrete de rascunho e suspeita de IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A decisão de um juiz criminal de Délhi, na Índia, saiu com um lembrete de rascunho no meio do texto: inserir outras alegações do promotor ou do advogado da parte denunciante. A defesa apontou o trecho, e o promotor disse não ter como sustentar a decisão. A Alta Corte de Délhi suspendeu o processo e deu uma semana para o juiz se explicar, em envelope lacrado.\n\nRessalva: o uso de IA é hipótese da Corte, não fato provado. Ela mesma cogita que o estenógrafo tenha escrito o texto. A decisão não foi anulada, e a ordem foi lida em cópia hospedada pela MediaNama, fora do portal do tribunal.\n\nPara quem advoga, o caso mostra que o indício de texto gerado por máquina pode estar na decisão, não só na petição, e que apontá-lo teve consequência: o processo foi suspenso. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitodigital #processopenal #inteligenciaartificial #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Juiz indiano",
+        "terá de explicar",
+        "*suspeita de IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O vestígio",
+      "texto": "A decisão dizia: *inserir alegações da acusação.*"
+    },
+    "achado": {
+      "texto": "Alta Corte de Délhi cobrou explicação e *suspendeu o processo.*",
+      "nota": "Delhi HC · CRL.REV.P. 716/2026 · 10/12/2026"
+    },
+    "ressalva": {
+      "texto": "IA é hipótese, não fato. A ordem foi lida *fora do portal oficial.*"
+    },
+    "importa": {
+      "texto": "Marca de rascunho *pode embasar o recurso.*",
+      "nota": "A defesa apontou o trecho. A decisão não foi anulada até aqui. A leitura para o Brasil é inferência."
+    }
+  }
+}
