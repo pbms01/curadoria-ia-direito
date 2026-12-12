@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 24.49,
+  "palavras": 62,
+  "capa_ms": 3260,
+  "gancho_px": 147,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.399,
+      "t1": 3.449,
+      "palavras": 6
+    },
+    {
+      "tempo": 2,
+      "t0": 3.449,
+      "fala_inicio": 3.649,
+      "fala_fim": 10.945,
+      "t1": 10.995,
+      "palavras": 21
+    },
+    {
+      "tempo": 3,
+      "t0": 10.995,
+      "fala_inicio": 11.195,
+      "fala_fim": 18.961,
+      "t1": 19.011,
+      "palavras": 22
+    },
+    {
+      "tempo": 4,
+      "t0": 19.011,
+      "fala_inicio": 19.211,
+      "fala_fim": 23.691,
+      "t1": 24.491,
+      "palavras": 13
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.449
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.449,
+      "t1": 6.549
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 6.549,
+      "t1": 10.995
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 10.995,
+      "t1": 14.675
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 14.675,
+      "t1": 19.011
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.011,
+      "t1": 24.491
+    }
+  ],
+  "falas": [
+    "IA adultera recibo e detector erra.",
+    "O estudo: Detectores visuais ficaram perto do acaso. O melhor modelo de linguagem deu falso alarme em um terço dos originais.",
+    "Ressalva: Sem revisão por pares e sem replicação independente. Para quem advoga, Pergunte ao perito em que gerador o detector foi treinado.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ],
+  "bytes": 5201935,
+  "sha256": "ebca34164ea327544ab8960303c50721b25dd1eeea73ac0432423d0eff08495b",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Inteligência Artificial Adultera Recibo e Detector Erra",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O estudo, detectores visuais, ficaram perto do acaso.  O melhor modelo de linguagem deu falso alarme em um terço dos originais.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva sem revisão por pares e sem replicação independente.  Para quem advoga, pergunte ao perito em que gerador o detector foi treinado.",
+      "distancia": 0.045
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

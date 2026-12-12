@@ -1,0 +1,9 @@
+Editores generativos de imagem reescrevem valor, data ou nome de um recibo na fonte da própria página, sem alterar o resto. Um estudo no arXiv, de pesquisadores da UC Santa Barbara e da Amazon, avaliou doze modelos contra esse tipo de falsificação. Os detectores visuais ficaram perto do acaso, e o modelo de linguagem mais forte marcou como adulterada 1 em cada 3 páginas genuínas.
+
+Ressalva: é preprint, sem revisão por pares. Os números foram conferidos no próprio artigo, sem segunda fonte nem replicação independente.
+
+Para quem advoga, recibo e nota fiscal são prova cotidiana. Um detector treinado no conjunto perdeu desempenho diante de gerador que não conhecia, o que indica laudo com validade condicionada ao gerador conhecido. É ponto de quesitação pericial. A leitura para o Brasil é inferência.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+#iajuridica #provadigital #periciadigital #direitodigital #advocacia

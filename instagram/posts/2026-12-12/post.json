@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-12",
+  "item_escolhido": 1,
+  "criterio": "Nenhum item atende ao critério 1 (são três preprints), o que admite a escolha de estudo. Pelos critérios 2 e 3 vence o item 1: recibo, fatura e formulário são prova documental cotidiana no processo brasileiro e o estudo dá a quem advoga uma tese probatória acionável (laudo de detector com validade condicionada ao gerador conhecido), ao passo que o item 2 cuida de atribuição de origem em perícia de deepfake e o item 3 é engenharia de RAG.",
+  "paragrafo": "Um preprint publicado no arXiv em 10/12/2026 por pesquisadores da University of California, Santa Barbara, e da Amazon (DocTwin, arXiv 2612.17277) mediu a detecção de documentos adulterados por editores generativos de imagem, que reescrevem valor, data ou nome na fonte da própria página sem alterar o restante. O conjunto reúne 27.314 falsificações de recibos, faturas e formulários, cada uma pareada com o documento genuíno. Em doze modelos avaliados sem treino específico, os detectores visuais ficaram perto do acaso, e o modelo de linguagem mais forte, Claude Opus 5, marcou como adulterada uma página genuína em cada três. Um detector treinado no conjunto chegou a 6% de falso alarme, mas perdeu desempenho diante de gerador ausente do treino. Para quem advoga, recibo e nota fiscal são prova documental cotidiana, e o resultado indica que o laudo baseado em detector treinado tem validade condicionada ao gerador conhecido, ponto de quesitação pericial. Ressalva: é preprint, sem revisão por pares; os números foram conferidos no próprio artigo, sem segunda fonte nem replicação independente; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Estudo · arXiv",
+      "titulo": "Recibo editado por IA: detectores visuais ficaram *perto do acaso.*",
+      "assinatura": true,
+      "rodape": "DocTwin · arXiv 2612.17277 · 10/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O melhor modelo de linguagem deu falso alarme em *1 de cada 3 páginas genuínas.*",
+      "contexto": "Preprint no arXiv avaliou doze modelos contra recibos e faturas editados por IA generativa. Os detectores visuais ficaram perto do acaso."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O estudo",
+      "titulo": "Cada falsificação tem um gêmeo genuíno",
+      "blocos": [
+        "Editores generativos de imagem reescrevem valor, data ou nome na fonte da própria página, sem alterar o restante.",
+        "O conjunto DocTwin pareia 27.314 falsificações de recibos, faturas e formulários com *o documento original*."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Detector treinado cai diante de *gerador novo*",
+      "cartoes": [
+        {
+          "t": "Com treino",
+          "d": "Treinado no conjunto, um detector chegou a AUC de 0,873 (0,5 é acaso) com 6% de falso alarme. Com gerador ausente do treino, caiu para 0,65 em campo único e 0,68 em campos acoplados.",
+          "destaque": true
+        },
+        {
+          "t": "Sem treino",
+          "d": "Os detectores visuais ficaram perto do acaso. O modelo de linguagem mais forte, Claude Opus 5, teve AUC de 0,769 e 33% de falso alarme."
+        }
+      ],
+      "ressalva": "Preprint, sem revisão por pares. Números conferidos no próprio artigo, sem segunda fonte nem replicação independente.",
+      "fonte": "arXiv 2612.17277v1, DocTwin, de 10/12/2026. HTML do preprint lido no arXiv.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "O laudo conhece *o gerador usado?*",
+      "pontos": [
+        {
+          "t": "Recibo é prova cotidiana",
+          "d": "O estudo indica que a conferência visual e os detectores disponíveis separam mal o original da edição generativa localizada."
+        },
+        {
+          "t": "Laudo vale para qual gerador?",
+          "d": "O detector treinado perdeu desempenho diante de gerador novo. O dado indica laudo com validade condicionada ao gerador conhecido."
+        },
+        {
+          "t": "Leve à quesitação pericial",
+          "d": "Pergunte qual detector foi usado, em que geradores foi treinado e qual o falso alarme. A leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em prova documental"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*118* itens triados. *3* entregues.",
+      "texto": "Hoje: detectores erram diante de recibo e fatura editados por IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Editores generativos de imagem reescrevem valor, data ou nome de um recibo na fonte da própria página, sem alterar o resto. Um estudo no arXiv, de pesquisadores da UC Santa Barbara e da Amazon, avaliou doze modelos contra esse tipo de falsificação. Os detectores visuais ficaram perto do acaso, e o modelo de linguagem mais forte marcou como adulterada 1 em cada 3 páginas genuínas.\n\nRessalva: é preprint, sem revisão por pares. Os números foram conferidos no próprio artigo, sem segunda fonte nem replicação independente.\n\nPara quem advoga, recibo e nota fiscal são prova cotidiana. Um detector treinado no conjunto perdeu desempenho diante de gerador que não conhecia, o que indica laudo com validade condicionada ao gerador conhecido. É ponto de quesitação pericial. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #periciadigital #direitodigital #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "IA adultera",
+        "recibo e",
+        "*detector erra.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O estudo",
+      "texto": "Detectores visuais ficaram *perto do acaso.*"
+    },
+    "achado": {
+      "texto": "O melhor modelo de linguagem deu falso alarme em *um terço dos originais.*",
+      "nota": "12 modelos · 33% de falso alarme · 10/12/2026"
+    },
+    "ressalva": {
+      "texto": "Sem revisão por pares e *sem replicação independente.*"
+    },
+    "importa": {
+      "texto": "Pergunte ao perito *em que gerador o detector foi treinado.*",
+      "nota": "No estudo, o detector treinado perdeu desempenho diante de gerador novo. A leitura para o Brasil é inferência."
+    }
+  }
+}
