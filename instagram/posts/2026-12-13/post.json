@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-13",
+  "item_escolhido": 1,
+  "criterio": "Nenhum item atende ao critério 1 (são três preprints do arXiv), o que admite a escolha de estudo; pelo critério 2 vence o item 1, o único com vínculo direto com a prática brasileira, porque o alvo é o IPED, ferramenta de triagem forense desenvolvida pela Polícia Federal. Pelo critério 3, ele dá a quem advoga uma tese probatória acionável (quesitar o papel da triagem automatizada e a completude do exame), ao passo que o item 2 trata de tema vizinho ao do post de 12/12 e o item 3 é resultado de benchmark sem uso pericial documentado.",
+  "paragrafo": "Um estudo da Dakota State University, submetido ao arXiv em 08/12/2026, atacou o classificador de nudez embarcado no IPED, ferramenta de triagem forense desenvolvida pela Polícia Federal, na versão 4.3.1. O filtro marca para revisão a imagem com escore igual ou superior a 0,5, e seus pesos (os parâmetros do modelo) vêm sem cifragem na instalação. Com eles, os autores alteraram cada imagem em até 4 unidades por pixel, numa escala de 0 a 255, e 98,5% delas ficaram abaixo do limiar. Um segundo método zerou a detecção em uma amostra de 500 imagens. O teste usou um conjunto público de conteúdo adulto. Para quem advoga, o dado interessa à quesitação sobre o papel da triagem automatizada no laudo e ao controle de completude do exame pericial. Ressalva: é preprint, sem revisão por pares nem replicação independente; não foi conferido se o classificador vem ativado por padrão nos perfis de processamento usados pela PF; o ataque exige os pesos exatos do modelo; e a leitura de risco para a quesitação é inferência da curadoria.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Estudo · arXiv",
+      "titulo": "Filtro de nudez da ferramenta da PF *falhou com imagem alterada.*",
+      "assinatura": true,
+      "rodape": "arXiv 2612.13806 · 08/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "98,5% das imagens escaparam do filtro *após leve alteração.*",
+      "contexto": "Estudo da Dakota State University atacou o classificador de nudez do IPED, ferramenta de triagem forense desenvolvida pela Polícia Federal."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O estudo",
+      "titulo": "Os pesos vêm com a instalação",
+      "blocos": [
+        "Os pesos (parâmetros) do modelo vêm sem cifragem. O adversário tem *acesso completo a ele.*",
+        "Outro método zerou a detecção em 500 imagens. Com 20% dos rótulos de treino invertidos, ela caiu de 99,91% para 81,65%."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "O filtro não marcou *a imagem alterada*",
+      "cartoes": [
+        {
+          "t": "Evasão do filtro",
+          "d": "Com alteração de até 4 unidades por pixel (escala de 0 a 255), 98,5% das imagens ficaram abaixo do limiar que as marcaria para revisão.",
+          "destaque": true
+        },
+        {
+          "t": "Limites do teste",
+          "d": "Segundo os autores, o ataque exige os pesos exatos do modelo. Outros classificadores e conteúdo ilustrado ou animado não foram avaliados."
+        }
+      ],
+      "ressalva": "Preprint, sem revisão por pares nem replicação. Não se conferiu se o filtro vem ativo por padrão na PF. A leitura pericial é inferência da curadoria.",
+      "fonte": "arXiv 2612.13806v1, de 08/12/2026. HTML lido no arXiv: alvo, metodologia, resultados e limitações.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Que papel a triagem teve *no laudo?*",
+      "pontos": [
+        {
+          "t": "Papel da triagem automatizada",
+          "d": "O estudo interessa à quesitação: que peso o filtro teve na escolha do que o examinador revisou?"
+        },
+        {
+          "t": "Completude do exame",
+          "d": "Segundo o estudo, a imagem alterada pode ficar fora da fila priorizada do examinador. Cabe conferir o que foi visto fora dela."
+        },
+        {
+          "t": "O que ainda não se sabe",
+          "d": "Não se conferiu se o filtro vem ativo por padrão nos perfis usados pela PF. A leitura pericial é inferência da curadoria."
+        }
+      ],
+      "envio": "Envie a quem atua em processo penal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*112* itens triados. *3* entregues.",
+      "texto": "Hoje: filtro de nudez de ferramenta da PF falha em teste. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um estudo da Dakota State University atacou o filtro de nudez do IPED, ferramenta de triagem forense desenvolvida pela Polícia Federal. Com alteração de até 4 unidades por pixel, 98,5% das imagens de teste ficaram abaixo do limiar que as marcaria para revisão.\n\nRessalva: é preprint, sem revisão por pares nem replicação independente. O ataque exige os pesos exatos do modelo, e não foi conferido se o filtro vem ativado por padrão nos perfis usados pela PF.\n\nPara quem advoga, o dado interessa à quesitação sobre o papel da triagem automatizada no laudo e ao controle de completude do exame pericial. Essa leitura é inferência da curadoria.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #periciadigital #processopenal #forensedigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Filtro da",
+        "Polícia Federal",
+        "*falhou em teste.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O teste",
+      "texto": "Alterar levemente *imagens de nudez.*"
+    },
+    "achado": {
+      "texto": "Quase todas as imagens alteradas *escaparam do filtro forense.*",
+      "nota": "98,5% abaixo do limiar · IPED 4.3.1 · arXiv"
+    },
+    "ressalva": {
+      "texto": "Sem revisão por pares. Uso do filtro pela Polícia Federal não conferido. Leitura jurídica *é inferência.*"
+    },
+    "importa": {
+      "texto": "Questione o papel da *triagem no laudo.*",
+      "nota": "Segundo os autores, o ataque exige os pesos exatos do modelo. A leitura para o Brasil é inferência."
+    }
+  }
+}

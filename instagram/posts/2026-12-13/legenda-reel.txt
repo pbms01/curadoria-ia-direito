@@ -1,0 +1,11 @@
+Um estudo da Dakota State University atacou o filtro de nudez do IPED, ferramenta de triagem forense desenvolvida pela Polícia Federal. Com alteração de até 4 unidades por pixel, 98,5% das imagens de teste ficaram abaixo do limiar que as marcaria para revisão.
+
+Ressalva: é preprint, sem revisão por pares nem replicação independente. O ataque exige os pesos exatos do modelo, e não foi conferido se o filtro vem ativado por padrão nos perfis usados pela PF.
+
+Para quem advoga, o dado interessa à quesitação sobre o papel da triagem automatizada no laudo e ao controle de completude do exame pericial. Essa leitura é inferência da curadoria.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+Narração em voz sintética.
+
+#iajuridica #provadigital #periciadigital #processopenal #forensedigital
