@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 26.07,
+  "palavras": 66,
+  "capa_ms": 3213,
+  "gancho_px": 123,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.655,
+      "t1": 3.705,
+      "palavras": 7
+    },
+    {
+      "tempo": 2,
+      "t0": 3.705,
+      "fala_inicio": 3.905,
+      "fala_fim": 11.031,
+      "t1": 11.081,
+      "palavras": 20
+    },
+    {
+      "tempo": 3,
+      "t0": 11.081,
+      "fala_inicio": 11.281,
+      "fala_fim": 20.539,
+      "t1": 20.589,
+      "palavras": 26
+    },
+    {
+      "tempo": 4,
+      "t0": 20.589,
+      "fala_inicio": 20.789,
+      "fala_fim": 25.269,
+      "t1": 26.069,
+      "palavras": 13
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.705
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.705,
+      "t1": 7.945
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 7.945,
+      "t1": 11.081
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 11.081,
+      "t1": 17.041
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 17.041,
+      "t1": 20.589
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 20.589,
+      "t1": 26.069
+    }
+  ],
+  "falas": [
+    "Tribunais multam por comando oculto para IA.",
+    "O levantamento: Trinta e uma decisões sobre ordens escondidas em peças. Tribunais condenaram o comando oculto em vinte e uma.",
+    "Ressalva: Sem lista nem método publicados, e lido apenas na Folha. Valor de multa diverge entre fontes. Para quem advoga, Lapso comprovado já afastou a acusação.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ],
+  "bytes": 5200362,
+  "sha256": "39c1479e0167926e2e82346cc16c08614a71f5438b31cfe257b2ffe115b62193",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Tribunais multam por comando oculto para inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O levantamento, 30 e uma decisões sobre ordens escondidas em peças.  Tribunais condenaram o comando oculto em 21.",
+      "distancia": 0.05
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Essalva-se em lista nem em método publicados e lido apenas na folha.  Valor de multa diverge entre fontes.  Para quem advoga, lapso comprovado já afastou a acusação.",
+      "distancia": 0.154
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}

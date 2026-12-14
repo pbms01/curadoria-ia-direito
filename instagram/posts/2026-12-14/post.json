@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-14",
+  "item_escolhido": 1,
+  "criterio": "Único item que atende ao critério 1: decisões de tribunais com multa por litigância de má-fé ou ato atentatório à dignidade da Justiça e ofícios à OAB, com efeito direto sobre quem assina peças. Atende também aos critérios 2 e 3 (jurisdição brasileira; risco de sanção e tese sobre dolo e perícia do texto oculto). Os itens 2 e 3 são preprints do arXiv, que só venceriam na falta de item do critério 1.",
+  "paragrafo": "Um levantamento da Jusfy, feito a pedido da Folha de S.Paulo e publicado em 13/12/2026, reuniu 31 decisões de tribunais brasileiros sobre comandos ocultos dirigidos a ferramentas de IA em peças processuais, prática conhecida como prompt injection. As decisões vão de novembro de 2022 a novembro de 2026 e vêm de tribunais estaduais e trabalhistas de 13 estados, do STJ (3) e do STF (2). Em 21 delas a prática foi condenada, com multa por litigância de má-fé ou ato atentatório à dignidade da Justiça e ofícios à OAB, ao Ministério Público ou à Polícia Federal. Em 6, a acusação foi afastada por comprovação de lapso. No TJ-RS, segundo a Folha, uma condenação foi revertida porque o texto detectado era resíduo de planilha Excel. Para quem advoga, o dado interessa à prova do dolo e à perícia sobre texto oculto. Ressalva: a metodologia e a lista de decisões não foram publicadas, o levantamento só foi lido na Folha, e o valor da multa mantida no STF diverge entre as fontes e não foi conferido.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Levantamento · Brasil",
+      "titulo": "Comando oculto para IA: *21 condenações em 31 decisões.*",
+      "assinatura": true,
+      "rodape": "Levantamento Jusfy · Folha · 13/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "No TJ-RS, a condenação por comando oculto caiu: *era resíduo de planilha.*",
+      "contexto": "A Folha relata o caso ao noticiar 31 decisões sobre comandos ocultos para IA em peças processuais. Em 6, a acusação caiu por lapso comprovado."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O levantamento",
+      "titulo": "De 13 estados ao STF",
+      "blocos": [
+        "A pedido da Folha, a Jusfy reuniu decisões de 2022 a 2026: 26 de tribunais estaduais e trabalhistas, 3 do STJ e 2 do STF.",
+        "Sentenças de primeira instância ficaram fora. A nota técnica do CNJ *não fixa punições.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Condenação em *21 das 31 decisões*",
+      "cartoes": [
+        {
+          "t": "21 condenações",
+          "d": "Multa por litigância de má-fé ou ato atentatório à dignidade da Justiça, com ofícios à OAB, ao Ministério Público ou à Polícia Federal.",
+          "destaque": true
+        },
+        {
+          "t": "10 sem condenação",
+          "d": "Em 6, a acusação foi afastada por comprovação de lapso. Em 2 houve apenas advertência, e 2 não enfrentaram o tema."
+        }
+      ],
+      "ressalva": "Metodologia e lista de decisões não publicadas; levantamento lido só na Folha. O valor da multa no STF diverge entre as fontes e não foi conferido.",
+      "fonte": "Folha de S.Paulo (FolhaJus), 13/12/2026, lida na íntegra. Decisões e levantamento da Jusfy não foram abertos.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Há texto oculto *na peça que você assina?*",
+      "pontos": [
+        {
+          "t": "O risco da sanção",
+          "d": "Segundo o levantamento, 21 decisões condenaram a prática, com multa e ofícios à OAB, ao Ministério Público ou à Polícia Federal."
+        },
+        {
+          "t": "A prova do dolo",
+          "d": "Em 6 decisões, a acusação foi afastada por comprovação de lapso. O dado interessa a quem precisa discutir o dolo."
+        },
+        {
+          "t": "A perícia sobre o texto oculto",
+          "d": "No TJ-RS, segundo a Folha, parecer técnico mostrou que o texto detectado era resíduo de planilha Excel."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*68* itens triados. *3* entregues.",
+      "texto": "Hoje: comando oculto para IA rende multa em 21 de 31 decisões. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um levantamento da Jusfy, feito a pedido da Folha, reuniu 31 decisões de tribunais brasileiros sobre comandos ocultos dirigidos a ferramentas de IA em peças processuais. Em 21 delas a prática foi condenada, com multa e ofícios à OAB, ao Ministério Público ou à Polícia Federal. Há decisões do STJ e do STF.\n\nRessalva: a metodologia e a lista de decisões não foram publicadas, e o levantamento só foi lido na matéria da Folha. O valor da multa mantida no STF diverge entre as fontes e não foi conferido.\n\nPara quem advoga, o dado pesa dos dois lados. Em 6 decisões a acusação foi afastada por comprovação de lapso. No TJ-RS, segundo a Folha, uma condenação caiu porque o texto detectado era resíduo de planilha Excel. Isso interessa à prova do dolo e à perícia sobre texto oculto.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #litiganciademafe #provadigital #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Tribunais",
+        "multam por",
+        "comando oculto",
+        "*para IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O levantamento",
+      "texto": "Trinta e uma decisões sobre *ordens escondidas em peças.*"
+    },
+    "achado": {
+      "texto": "Tribunais condenaram o comando oculto *em vinte e uma.*",
+      "nota": "21 de 31 decisões · Jusfy para a Folha"
+    },
+    "ressalva": {
+      "texto": "Sem lista nem método publicados, e lido apenas na Folha. Valor de multa *diverge entre fontes.*"
+    },
+    "importa": {
+      "texto": "Lapso comprovado *já afastou a acusação.*",
+      "nota": "Segundo a Folha, 6 decisões afastaram a acusação. No TJ-RS, o texto detectado era resíduo de planilha Excel."
+    }
+  }
+}
