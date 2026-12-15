@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-15",
+  "item_escolhido": 2,
+  "criterio": "O item 2 atende de forma mais direta ao critério 1: decisão judicial que liquida sanção contra advogadas e seus escritórios por citações fictícias em peças, com risco e tese acionáveis para quem assina petições e para quem pede ressarcimento. O item 1 também é sanção, mas disciplinar e contra magistrada, com efeito indireto sobre a advocacia e sem a decisão primária; o item 3 é preprint e só venceria na falta de item do critério 1.",
+  "paragrafo": "O juiz G. Murray Snow, do tribunal federal do Arizona, fixou em US$ 53.462,88 os honorários que duas advogadas e seus dois escritórios devem pagar, em responsabilidade conjunta, à defesa do Phoenix Suns, em ação trabalhista. A decisão, de 11/12/2026, liquida a sanção de 31/03/2026, que havia identificado ao menos 18 citações ou transcrições fictícias em quatro peças. A defesa pediu US$ 144.930,18 por 148,1 horas. O tribunal aceitou todas as horas e trocou as tarifas de Los Angeles e San Francisco pelas de Phoenix. Descobrir e analisar as citações falsas consumiu 9,5 horas; as demais foram para a moção de sanção, a réplica e o exame das peças corretivas. O tribunal rejeitou o argumento de que conferir citações seria tarefa administrativa não indenizável. Para quem advoga, a decisão mede o custo que a citação não conferida transfere à parte contrária. Ressalva: o uso de IA é conclusão do tribunal, contestada pelas advogadas; não foi verificado se houve recurso; a soma de 9,5 horas é da curadoria; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Citações fictícias em quatro peças. *A conta ficou em US$ 53 mil.*",
+      "assinatura": true,
+      "rodape": "CV-25-01295-PHX-GMS (D. Ariz.) · 11/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Achar as citações falsas tomou 9,5 horas. *A conta cobriu 148,1.*",
+      "contexto": "Um juiz federal do Arizona fixou o que duas advogadas e seus escritórios devem pagar à defesa do Phoenix Suns por citações fictícias: US$ 53.462,88."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "A sanção de março",
+      "blocos": [
+        "Em 31/03/2026, o tribunal apontou ao menos 18 citações ou transcrições fictícias em quatro peças de ação trabalhista.",
+        "A sanção trouxe curso de ética em IA e envio da decisão às seccionais da ordem. Em dezembro, *veio o valor.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Conferir citação *não é tarefa administrativa*",
+      "cartoes": [
+        {
+          "t": "US$ 53.462,88",
+          "d": "Honorários que duas advogadas e seus dois escritórios devem pagar, em conjunto, à defesa do Phoenix Suns. O tribunal aceitou as 148,1 horas pedidas.",
+          "destaque": true
+        },
+        {
+          "t": "Tarifas de Phoenix",
+          "d": "A defesa pediu US$ 144.930,18. O tribunal trocou as tarifas de Los Angeles e San Francisco pelas de Phoenix e manteve o desconto de 15% da própria defesa."
+        }
+      ],
+      "ressalva": "O uso de IA é conclusão do tribunal, contestada pelas advogadas. Não foi verificado se houve recurso. A soma de 9,5 horas é da curadoria.",
+      "fonte": "Doc. 120, nº CV-25-01295-PHX-GMS (D. Ariz.), juiz G. Murray Snow, 11/12/2026. PDF lido no CourtListener.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Quem paga pela citação *não conferida?*",
+      "pontos": [
+        {
+          "t": "O risco de pagar a conta",
+          "d": "Duas advogadas e seus escritórios respondem em conjunto por US$ 53.462,88 em honorários da parte contrária."
+        },
+        {
+          "t": "Conferir é trabalho jurídico",
+          "d": "O tribunal rejeitou a tese de que conferir citações é tarefa administrativa não indenizável. Serve a quem pede ressarcimento."
+        },
+        {
+          "t": "Quem responde pela minuta",
+          "d": "Segundo as advogadas, a minuta veio de um auxiliar não advogado. A sanção recaiu sobre elas e sobre os dois escritórios."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*66* itens triados. *3* entregues.",
+      "texto": "Hoje: citações fictícias custam US$ 53 mil a duas advogadas. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um juiz federal do Arizona fixou em US$ 53.462,88 os honorários que duas advogadas e seus escritórios devem pagar à defesa do Phoenix Suns. A quantia liquida a sanção de março de 2026, que apontou ao menos 18 citações ou transcrições fictícias em quatro peças de uma ação trabalhista.\n\nRessalva: o uso de IA é conclusão do tribunal. As advogadas negam ter gerado os julgados com IA e atribuem a minuta a um auxiliar não advogado. Não foi verificado se houve recurso. A decisão é americana, e a leitura para o Brasil é inferência.\n\nPara quem advoga, dois dados. Achar e analisar as citações falsas tomou 9,5 das 148,1 horas aceitas, na soma da curadoria; o resto foi a moção de sanção, a réplica e o exame das peças corretivas. E o tribunal rejeitou a tese de que conferir citações é tarefa administrativa não indenizável.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #contencioso #honorarios #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Duas advogadas",
+        "devem pagar por",
+        "*citações falsas.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A decisão",
+      "texto": "Cinquenta e três mil dólares *à parte contrária.*",
+      "itens": [
+        {
+          "t": "Honorários",
+          "em": "dólares"
+        },
+        {
+          "t": "Curso de ética em IA"
+        },
+        {
+          "t": "Envio à ordem"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "Conferir citação *é trabalho jurídico,* diz o juiz americano.",
+      "nota": "D. Ariz. · juiz G. Murray Snow · 11/12/2026"
+    },
+    "ressalva": {
+      "texto": "Uso de IA é conclusão do tribunal, contestada pelas advogadas. *Recurso não verificado.*"
+    },
+    "importa": {
+      "texto": "Discutir a sanção tomou mais horas *que achar o erro.*",
+      "nota": "Das 148,1 horas aceitas, 9,5 foram para achar as citações, na soma da curadoria. A leitura para o Brasil é inferência."
+    }
+  }
+}
