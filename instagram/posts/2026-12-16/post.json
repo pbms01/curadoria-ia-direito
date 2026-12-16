@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-16",
+  "item_escolhido": 1,
+  "criterio": "O item 1 é o único que atende ao critério 1: decisão judicial que extingue a ação por inteiro e trata as citações fabricadas em petições como fundamento independente, com risco direto para quem assina peças e para o cliente. Os itens 2 e 3 são preprints (benchmark de pesquisa jurídica e detector de voz sintética) e só venceriam na falta de ato judicial, sanção ou norma.",
+  "paragrafo": "O juiz Raúl M. Arias-Marxuach, do tribunal federal dos EUA em Porto Rico, extinguiu por inteiro, em 11/12/2026, a ação antitruste da Puerto Rico Soccer League contra a FIFA, a CONCACAF e a federação porto-riquenha, sem possibilidade de nova propositura. A decisão se apoia em três fundamentos: o descumprimento da ordem de pagar US$ 24.492,10 em honorários, fixados em setembro de 2025, as 55 citações fabricadas em quatro petições de março de 2025 e a resposta evasiva a uma intimação para produção de prova. As citações são tratadas em tópico próprio, como fundamento independente. Os autores negaram ter usado IA; o juiz registrou que o resultado é o mesmo, porque as citações não existem. Para quem advoga, a consequência da citação inexistente alcançou o direito de ação do cliente, e não só o advogado. Ressalva: o uso de IA não foi declarado provado; a extinção resulta do conjunto de faltas; não foi verificado se houve recurso; a comparação com os arts. 80 e 81 do CPC é da curadoria.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "55 citações fabricadas. *A ação contra a FIFA foi extinta.*",
+      "assinatura": true,
+      "rodape": "3:23-cv-01203 (D.P.R.) · 11/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O juiz dispensou a prova do uso de IA: *as citações não existem.*",
+      "contexto": "Um tribunal federal dos EUA, em Porto Rico, extinguiu a ação de uma liga de futebol contra a FIFA. Um dos fundamentos: 55 citações fabricadas."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Uma sanção que ficou sem pagamento",
+      "blocos": [
+        "Em setembro de 2025, o tribunal fixou em US$ 24.492,10 os honorários devidos pelos advogados à parte contrária.",
+        "Mais de um ano depois, o valor seguia sem pagamento. Em 11/12/2026, veio a extinção, *sem nova propositura.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Extinção com prejuízo, *por três fundamentos*",
+      "cartoes": [
+        {
+          "t": "Extinção integral",
+          "d": "A ação antitruste contra a FIFA, a CONCACAF e a federação porto-riquenha foi extinta com prejuízo, isto é, sem possibilidade de nova propositura.",
+          "destaque": true
+        },
+        {
+          "t": "Três fundamentos",
+          "d": "Ordem de pagamento descumprida, 55 citações fabricadas e resposta evasiva a intimação para produzir prova. As citações são fundamento independente."
+        }
+      ],
+      "ressalva": "O uso de IA é negado pelos autores e não foi declarado provado. A extinção resulta do conjunto de faltas. Não foi verificado se houve recurso.",
+      "fonte": "Doc. 430, 3:23-cv-01203 (D.P.R.), juiz Raúl M. Arias-Marxuach, 11/12/2026. PDF oficial lido no govinfo.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Citação falsa: *o risco chega ao cliente*",
+      "pontos": [
+        {
+          "t": "O cliente perde a ação",
+          "d": "A extinção alcançou o direito de ação dos autores. O juiz anotou que eles optaram por manter a equipe jurídica."
+        },
+        {
+          "t": "Negar o uso de IA não basta",
+          "d": "Os autores negaram ter usado IA. Para o juiz, o resultado é o mesmo, porque as citações não existem."
+        },
+        {
+          "t": "E no Brasil?",
+          "d": "O CPC responde à litigância de má-fé com multa, indenização, honorários e despesas (arts. 80 e 81). A comparação é da curadoria."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*68* itens triados. *3* entregues.",
+      "texto": "Hoje: ação contra a FIFA é extinta após citações fabricadas. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um juiz federal dos EUA, em Porto Rico, extinguiu por inteiro a ação antitruste de uma liga de futebol contra a FIFA, sem possibilidade de nova propositura. Um dos três fundamentos: 55 citações fabricadas em quatro petições. Os outros são o não pagamento de honorários fixados pelo tribunal e a resposta evasiva a uma intimação para produzir prova.\n\nRessalva: os autores negam ter usado IA, e o tribunal não declara esse uso provado. Para o juiz, o resultado é o mesmo, porque as citações não existem. A extinção resulta do conjunto de faltas. Não foi verificado se houve recurso.\n\nPara quem advoga: a consequência da citação inexistente alcançou o direito de ação do cliente, e não só o advogado. No Brasil, o CPC responde à litigância de má-fé com multa, indenização, honorários e despesas (arts. 80 e 81). A comparação é da curadoria.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #contencioso #litiganciademafe #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Ação contra",
+        "a FIFA cai por",
+        "*citações falsas.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O caso",
+      "texto": "Cinquenta e cinco *citações fabricadas.*"
+    },
+    "achado": {
+      "texto": "Com ou sem IA, diz o juiz, *as citações não existem.*",
+      "nota": "Tribunal federal de Porto Rico · 11/12/2026"
+    },
+    "ressalva": {
+      "texto": "Os autores negam ter usado IA. Houve mais dois fundamentos. *Recurso não verificado.*"
+    },
+    "importa": {
+      "texto": "O risco chega *à ação do cliente.*",
+      "nota": "O juiz anotou que os autores mantiveram a equipe jurídica. A leitura para o Brasil é inferência."
+    }
+  }
+}
