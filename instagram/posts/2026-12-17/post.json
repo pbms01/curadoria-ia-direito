@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-17",
+  "item_escolhido": 1,
+  "criterio": "O item 1 é o único que atende ao critério 1: decisão de corte de apelação que multa o advogado signatário em US$ 12.000, comunica o fato à State Bar e deixa de examinar o mérito do recurso, com efeito direto sobre quem revisa e assina peças. Os itens 2 e 3 são preprints (laudo de adulteração de imagem redigido por modelo e avaliação de citações em respostas geradas) e só venceriam na falta de ato judicial, sanção ou norma.",
+  "paragrafo": "A corte de apelação da Califórnia (4º Distrito, Divisão 3, opinião assinada por Delaney, J., de 14/12/2026) confirmou, sem examinar o mérito, a sentença que homologou um laudo arbitral superior a US$ 3,5 milhões. O recurso trazia sete citações literais atribuídas a precedentes que existem, mas nenhuma consta das decisões indicadas. Um advogado associado usou ferramentas de IA para redigir e pesquisar; o advogado responsável, único signatário, declarou não saber e não ter conferido as citações. Ele foi multado em US$ 12.000, com comunicação à State Bar, depois de sancionado em primeiro grau, em janeiro de 2026, por conduta semelhante. Para o tribunal, o precedente real com citação falsa equivale ao precedente inexistente e custa mais a detectar. Para quem advoga, conferir se o julgado existe não basta: o trecho e a tese precisam ser confrontados com o inteiro teor. Ressalva: o único argumento mantido pela parte foi considerado renunciado (waived, em tradução aproximada) pelo conjunto de falhas da peça, inclusive a falta de remissão aos autos, e não só pelas citações; não foi verificado se houve recurso.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Precedente real, trecho falso. *Advogado multado em US$ 12 mil.*",
+      "assinatura": true,
+      "rodape": "G065286 (Cal. Ct. App.) · 14/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Para a corte, julgado real com trecho falso *equivale a um precedente inventado.*",
+      "contexto": "A corte de apelação da Califórnia multou em US$ 12.000 o advogado que assinou recurso com sete citações literais ausentes dos julgados indicados."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Quem usou a IA não foi quem assinou",
+      "blocos": [
+        "Um advogado associado usou ferramentas de IA para redigir e pesquisar o recurso.",
+        "O advogado responsável, único signatário, declarou que não sabia e que *não conferiu as citações.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Multa ao signatário, *mérito sem exame*",
+      "cartoes": [
+        {
+          "t": "Sanção",
+          "d": "Multa de US$ 12.000 ao signatário e comunicação à State Bar, que fiscaliza a advocacia. Ele já fora sancionado em primeiro grau, em janeiro de 2026, por conduta semelhante.",
+          "destaque": true
+        },
+        {
+          "t": "Sentença mantida",
+          "d": "Confirmada a sentença que homologou laudo arbitral superior a US$ 3,5 milhões. O único argumento mantido foi tido por renunciado."
+        }
+      ],
+      "ressalva": "A perda do argumento decorre do conjunto de falhas, não só das citações. \"Renunciado\" é tradução aproximada. Não foi verificado se houve recurso.",
+      "fonte": "G065286 (Cal. Ct. App., 4º Dist.), 14/12/2026. PDF oficial lido em courts.ca.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Quem assina responde *pelo trecho citado*",
+      "pontos": [
+        {
+          "t": "Existir o julgado não basta",
+          "d": "Segundo a corte, a citação falsa de julgado real custa mais a detectar, porque a pesquisa do julgado retorna resultado."
+        },
+        {
+          "t": "Delegar não afasta a sanção",
+          "d": "O signatário declarou não saber e não ter conferido as citações. Um associado havia usado IA para redigir. A multa foi dele."
+        },
+        {
+          "t": "A política de IA do escritório",
+          "d": "A corte criticou a regra interna que exige conferência de quem usa a ferramenta, mas não de quem revisa e assina."
+        }
+      ],
+      "envio": "Envie a quem atua em grau recursal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*72* itens triados. *3* entregues.",
+      "texto": "Hoje: advogado multado por citação falsa de julgado real. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A corte de apelação da Califórnia multou em US$ 12.000 o advogado que assinou um recurso com sete citações literais atribuídas a julgados que existem, mas não contêm os trechos. Um associado usou ferramentas de IA para redigir e pesquisar; o signatário declarou que não sabia e que não conferiu. O mérito do recurso não foi examinado.\n\nRessalva: a perda do argumento decorre do conjunto de falhas da peça, inclusive a falta de remissão aos autos, e não só das citações. Não foi verificado se houve recurso contra a decisão.\n\nPara quem advoga: segundo a corte, o julgado real com trecho falso equivale ao precedente inventado e custa mais a detectar, porque a pesquisa retorna resultado. Conferir se o julgado existe não basta; é preciso confrontar o trecho com o inteiro teor. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #contencioso #recursos #eticaprofissional #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Advogado assina",
+        "sem conferir",
+        "*e recebe multa.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O caso",
+      "texto": "Um associado usou IA. Sete citações de julgados reais *eram falsas.*"
+    },
+    "achado": {
+      "texto": "A corte da Califórnia puniu quem assinou. *Multa de doze mil dólares.*",
+      "nota": "US$ 12.000 · Cal. Ct. App. · 14/12/2026"
+    },
+    "ressalva": {
+      "texto": "A peça tinha outras falhas, além das citações. *Recurso não verificado.*"
+    },
+    "importa": {
+      "texto": "Conferir se o julgado existe *não basta.*",
+      "nota": "Para a corte, citação falsa de julgado real equivale a precedente inventado. A leitura para o Brasil é inferência."
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.77,
+  "palavras": 67,
+  "capa_ms": 2480,
+  "gancho_px": 115,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 2.589,
+      "t1": 2.639,
+      "palavras": 7
+    },
+    {
+      "tempo": 2,
+      "t0": 2.639,
+      "fala_inicio": 2.839,
+      "fala_fim": 12.225,
+      "t1": 12.275,
+      "palavras": 25
+    },
+    {
+      "tempo": 3,
+      "t0": 12.275,
+      "fala_inicio": 12.475,
+      "fala_fim": 20.241,
+      "t1": 20.291,
+      "palavras": 22
+    },
+    {
+      "tempo": 4,
+      "t0": 20.291,
+      "fala_inicio": 20.491,
+      "fala_fim": 24.971,
+      "t1": 25.771,
+      "palavras": 13
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 2.639
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 2.639,
+      "t1": 8.279
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 8.279,
+      "t1": 12.275
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 12.275,
+      "t1": 16.975
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 16.975,
+      "t1": 20.291
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 20.291,
+      "t1": 25.771
+    }
+  ],
+  "falas": [
+    "Advogado assina sem conferir e recebe multa.",
+    "O caso: Um associado usou IA. Sete citações de julgados reais eram falsas. A corte da Califórnia puniu quem assinou. Multa de doze mil dólares.",
+    "Ressalva: A peça tinha outras falhas, além das citações. Recurso não verificado. Para quem advoga, Conferir se o julgado existe não basta.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+  ],
+  "bytes": 4944751,
+  "sha256": "21b943848cd59759d1fa78267a08325d98c96bcb9948c3884dbf549fdaddbfb0",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Advogado assina sem conferir e recebe multa.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O caso, um associado usou inteligência artificial, sete citações de julgados reais eram falsas.  A Corte da Califórnia puniu quem assinou, multa de 12 mil dólares.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Essalva a peça tinha outras falhas além das citações, recurso não verificado, para  quem advoga conferir se o julgado existe não basta.",
+      "distancia": 0.045
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "distancia": 0.0
+    }
+  ]
+}
