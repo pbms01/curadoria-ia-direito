@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-18",
+  "item_escolhido": 1,
+  "criterio": "O item 1 é o único que atende ao critério 1: ato judicial (High Court de Telangana) que anula em bloco quase 30 decisões administrativas sobre terras, por entender que foram redigidas com IA e sem exame de quem decide, com tese acionável para quem impugna decisão estatal. Os itens 2 e 3 são preprints do arXiv e só venceriam na falta de ato judicial, sanção ou norma.",
+  "paragrafo": "O juiz N.V. Shravan Kumar, da High Court de Telangana (Índia), anulou quase 30 decisões do Collector do distrito de Jangaon, autoridade administrativa com função quase judicial, sobre titularidade de terras agrícolas e registros fundiários. Os casos voltam ao Principal Secretary da Receita para nova decisão, com novas notificações às partes. Em 01/12/2026, ao suspender a ordem do caso-piloto, a corte já havia registrado que as decisões parecem ter sido proferidas inteiramente com IA, em termos vagos e incompreensíveis. Ouvido por vídeo em 17/12, o Collector negou o uso de IA; a corte não aceitou a explicação e questionou a delegação da assinatura digital a servidores subordinados. Para quem advoga, o vício apontado não é a citação inventada, e sim a falta de exame pessoal do caso por quem decide. Ressalva: o uso de IA não foi provado nem admitido, é conclusão do juiz; a decisão de 17/12 foi oral e ainda não foi publicada, de modo que o número de decisões, a remessa e as diretrizes anunciadas vêm da imprensa; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · Índia",
+      "titulo": "Tribunal anula quase 30 decisões *atribuídas à IA.*",
+      "assinatura": true,
+      "rodape": "WP 40202/2026 (Telangana HC) · 17/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Tribunal da Índia: a IA pode ajudar a redigir, *mas não decidir.*",
+      "contexto": "A High Court de Telangana anulou quase 30 decisões de uma autoridade administrativa sobre terras, por entender que foram redigidas com IA."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Terras agrícolas em disputa",
+      "blocos": [
+        "O Collector do distrito de Jangaon decidia sobre titularidade de terras agrícolas e registros fundiários.",
+        "Em 01/12, a corte suspendeu uma das ordens. Em 17/12, ouviu o Collector por vídeo. Ele *negou o uso de IA.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Decisões anuladas, *casos devolvidos*",
+      "cartoes": [
+        {
+          "t": "Anulação em bloco",
+          "d": "Quase 30 decisões do Collector, autoridade administrativa com função quase judicial. Os casos voltam ao Principal Secretary da Receita, com novas notificações às partes.",
+          "destaque": true
+        },
+        {
+          "t": "O limite da IA",
+          "d": "A autoridade não pode depender apenas da IA, que pode ajudar na redação e na revisão gramatical, mas não decidir. O juiz anunciou diretrizes na versão escrita."
+        }
+      ],
+      "ressalva": "O uso de IA não foi provado nem admitido: é conclusão do juiz, negada pela autoridade. Decisão oral: número, remessa e diretrizes vêm da imprensa.",
+      "fonte": "WP 40202/2026 (Telangana HC). Decisão oral lida em MediaNama e Deccan Chronicle. Ordem de 01/12 em PDF.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Houve exame humano? *Três pontos a conferir*",
+      "pontos": [
+        {
+          "t": "A fundamentação é inteligível?",
+          "d": "Em 01/12, a corte registrou que as decisões estavam redigidas em termos vagos e incompreensíveis."
+        },
+        {
+          "t": "Quem assinou de fato?",
+          "d": "A corte questionou a delegação da assinatura digital das decisões a servidores subordinados, pelo sistema e-office."
+        },
+        {
+          "t": "Há prova de análise humana?",
+          "d": "A autoridade disse ter decidido pelos autos e por relatórios de servidores. A corte não aceitou a explicação."
+        }
+      ],
+      "envio": "Envie a quem atua em direito administrativo"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*67* itens triados. *3* entregues.",
+      "texto": "Hoje: tribunal indiano anula decisões atribuídas à IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A High Court de Telangana, na Índia, anulou quase 30 decisões de uma autoridade administrativa sobre terras agrícolas e registros fundiários. Para o juiz, elas parecem ter sido redigidas inteiramente com IA, em termos vagos e incompreensíveis. Os casos voltam para nova decisão, com novas notificações às partes.\n\nRessalva: o uso de IA não foi provado nem admitido. É conclusão do juiz a partir do texto das decisões, e a autoridade nega. A decisão de 17/12 foi oral e ainda não foi publicada: o número de decisões anuladas e a remessa vêm da imprensa.\n\nPara quem advoga: o vício apontado não é a citação inventada, e sim a falta de exame pessoal do caso por quem decide. Fundamentação inteligível, autoria da assinatura digital e prova de análise humana são os pontos a conferir. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitoadministrativo #inteligenciaartificial #advocacia #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Tribunal anula",
+        "decisões",
+        "*atribuídas à IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O caso",
+      "texto": "Quase trinta decisões *sobre terras.*"
+    },
+    "achado": {
+      "texto": "Juiz indiano: a IA ajuda a redigir, *mas não decide.*",
+      "nota": "High Court de Telangana · Índia · 17/12/2026"
+    },
+    "ressalva": {
+      "texto": "Uso de IA não provado e negado pela autoridade. *Decisão oral, lida na imprensa.*"
+    },
+    "importa": {
+      "texto": "A tese: *falta de exame humano.*",
+      "nota": "A corte também questionou a delegação da assinatura digital. A leitura para o Brasil é inferência."
+    }
+  }
+}
