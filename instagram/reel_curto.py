@@ -23,7 +23,8 @@ Estrutura fixa, em 4 tempos e 6 telas:
                invertido, o achado (o ponto central)
   3. ressalva  a ressalva central, com a linha de fonte do slide 4, e a
                relevancia para quem advoga
-  4. convite   literal, com o funil do dia (do slide 6)
+  4. convite   literal, com o aviso de que a legenda traz mais detalhes (so
+               na tela, sem fala) e o funil do dia (do slide 6)
 
 A letra do gancho tem 150 px e encolhe ate 108 px para a linha mais larga
 caber (cerca de 12 a 16 caracteres por linha).
@@ -74,6 +75,10 @@ ROTULO_ACHADO = "O ponto central"
 ROTULO_IMPORTA = "Para quem advoga"
 FALA_CONVITE = "As outras duas notícias de hoje estão no *grupo Premium.*"
 PASSO_CONVITE = "Link nos *comentários*"
+# Aviso de que a legenda traz mais detalhes da noticia, para quem acompanha o reel decidir se a abre
+# (pedido do usuario em 2026-12-18). Fica so na tela, do inicio ao fim do convite, e nao e dito: uma
+# frase a mais na fala custaria cerca de 1 s num formato que existe para ser curto (limite de 27 s).
+PASSO_LEGENDA = "Mais detalhes na *legenda*"
 
 
 def norm(p: str) -> str:
@@ -204,7 +209,8 @@ class Montagem:
         funil = f'<div class="funil ex" data-d="0.5">{forte(cta["funil"])}</div>' if cta.get("funil") else ""
         self.tela(3, "cta",
                   f'<h2>{self.w(FALA_CONVITE, 3)}</h2>'
-                  f'<div class="passo" data-m="passo"><span class="n">01</span><span>{self.w(PASSO_CONVITE, 3)}</span></div>{funil}'
+                  f'<div class="passo" data-m="passo"><span class="n">01</span><span>{self.w(PASSO_CONVITE, 3)}</span></div>'
+                  f'<div class="passo p2 ex" data-d="0.3"><span class="n">02</span><span>{forte(PASSO_LEGENDA)}</span></div>{funil}'
                   f'<div class="autor ex" data-d="0.0"><img src="{perfil}" alt=""><div><div class="h">{render.HANDLE}</div>'
                   f'<div class="r">{e(cta.get("rodape", ""))}</div></div></div>', ini)
 
@@ -296,6 +302,9 @@ h2{font-size:96px;line-height:1.04;letter-spacing:-.034em}
 .passo{margin-top:52px;display:flex;align-items:center;gap:26px;background:var(--card);border:2px solid var(--lar);border-radius:24px;
   padding:30px 36px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:50px;transform:scale(calc(1 + .035*var(--p,0)))}
 .passo .n{font-family:"JetBrains Mono",monospace;font-size:26px;color:var(--lar)}
+/* segundo passo (aviso da legenda): como no slide 6 do carrossel, so o primeiro passo tem borda laranja */
+.passo.p2{margin-top:18px;border-color:var(--linha)}
+.passo b{color:var(--lar);font-weight:700}
 .funil{margin-top:44px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:44px;letter-spacing:-.02em}
 .funil b{color:var(--lar);font-weight:700}
 .autor{display:flex;align-items:center;gap:28px;margin-top:52px}
