@@ -23,8 +23,8 @@ Estrutura fixa, em 4 tempos e 6 telas:
                invertido, o achado (o ponto central)
   3. ressalva  a ressalva central, com a linha de fonte do slide 4, e a
                relevancia para quem advoga
-  4. convite   literal, com o aviso de que a legenda traz mais detalhes (so
-               na tela, sem fala) e o funil do dia (do slide 6)
+  4. convite   literal, com o aviso de que a legenda traz mais detalhes (dito
+               e mostrado, como segundo passo) e o funil do dia (do slide 6)
 
 A letra do gancho tem 150 px e encolhe ate 108 px para a linha mais larga
 caber (cerca de 12 a 16 caracteres por linha).
@@ -67,7 +67,8 @@ SAIDA_TEMPO = 0.05
 CAUDA = 0.8            # o convite fica na tela depois da ultima palavra
 ADIANTO = 0.10         # a palavra acende um pouco antes de ser dita
 ANTECIPA_TELA = 0.18   # a tela nova entra antes da sua primeira palavra
-DURACAO = (15.0, 27.0)  # 77 palavras com "IA" expandida deram 27,8 s no teste: acima disso, encurtar
+DURACAO = (15.0, 27.0)  # 77 palavras com "IA" expandida deram 27,8 s no teste: acima disso, encurtar.
+#                         Com o aviso da legenda no convite (2026-12-18), 64 palavras com tres "IA" deram 26,8 s
 PALAVRAS_TOTAL = (55, 80)
 # limites em palavras do que o agente escreve (o prototipo aprovado tem 7, 11, 12, 14 e 10)
 LIMITES = {"gancho": 8, "fato": 14, "achado": 14, "ressalva": 16, "importa": 12}
@@ -76,8 +77,9 @@ ROTULO_IMPORTA = "Para quem advoga"
 FALA_CONVITE = "As outras duas notícias de hoje estão no *grupo Premium.*"
 PASSO_CONVITE = "Link nos *comentários*"
 # Aviso de que a legenda traz mais detalhes da noticia, para quem acompanha o reel decidir se a abre
-# (pedido do usuario em 2026-12-18). Fica so na tela, do inicio ao fim do convite, e nao e dito: uma
-# frase a mais na fala custaria cerca de 1 s num formato que existe para ser curto (limite de 27 s).
+# (pedido do usuario em 2026-12-18). E o segundo passo do convite, mostrado e dito por ultimo: o usuario
+# pediu a fala sabendo do custo (4 palavras, cerca de 1,5 s). O limite de 27 s nao mudou, entao o
+# convite passou de 13 para 17 palavras e o roteiro que o agente escreve ficou com menos folga.
 PASSO_LEGENDA = "Mais detalhes na *legenda*"
 
 
@@ -158,7 +160,7 @@ def montar_falas(post: dict) -> list[str]:
     return [sem_marca(" ".join(r["gancho"]["linhas"])),
             f'{sem_marca(r["fato"]["rotulo"])}: {t("fato")} {t("achado")}',
             f'Ressalva: {t("ressalva")} {ROTULO_IMPORTA}, {t("importa")}',
-            f"{sem_marca(FALA_CONVITE)} {sem_marca(PASSO_CONVITE)}."]
+            f"{sem_marca(FALA_CONVITE)} {sem_marca(PASSO_CONVITE)}. {sem_marca(PASSO_LEGENDA)}."]
 
 
 class Montagem:
@@ -210,7 +212,7 @@ class Montagem:
         self.tela(3, "cta",
                   f'<h2>{self.w(FALA_CONVITE, 3)}</h2>'
                   f'<div class="passo" data-m="passo"><span class="n">01</span><span>{self.w(PASSO_CONVITE, 3)}</span></div>'
-                  f'<div class="passo p2 ex" data-d="0.3"><span class="n">02</span><span>{forte(PASSO_LEGENDA)}</span></div>{funil}'
+                  f'<div class="passo p2" data-m="passo2"><span class="n">02</span><span>{self.w(PASSO_LEGENDA, 3)}</span></div>{funil}'
                   f'<div class="autor ex" data-d="0.0"><img src="{perfil}" alt=""><div><div class="h">{render.HANDLE}</div>'
                   f'<div class="r">{e(cta.get("rodape", ""))}</div></div></div>', ini)
 
@@ -302,9 +304,8 @@ h2{font-size:96px;line-height:1.04;letter-spacing:-.034em}
 .passo{margin-top:52px;display:flex;align-items:center;gap:26px;background:var(--card);border:2px solid var(--lar);border-radius:24px;
   padding:30px 36px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:50px;transform:scale(calc(1 + .035*var(--p,0)))}
 .passo .n{font-family:"JetBrains Mono",monospace;font-size:26px;color:var(--lar)}
-/* segundo passo (aviso da legenda): como no slide 6 do carrossel, so o primeiro passo tem borda laranja */
-.passo.p2{margin-top:18px;border-color:var(--linha)}
-.passo b{color:var(--lar);font-weight:700}
+/* segundo passo (aviso da legenda): borda neutra, como no slide 6 do carrossel, que acende quando o passo e dito */
+.passo.p2{margin-top:18px;border-color:color-mix(in srgb,var(--lar) calc(var(--a,0)*100%),var(--linha))}
 .funil{margin-top:44px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:44px;letter-spacing:-.02em}
 .funil b{color:var(--lar);font-weight:700}
 .autor{display:flex;align-items:center;gap:28px;margin-top:52px}
@@ -481,7 +482,8 @@ def main() -> int:
                 anterior = dita[norm(it["em"])] if it.get("em") else anterior + 0.3
                 tela["marcos"][f"i{k}"] = round(anterior, 3)
         if tela["tipo"] == "cta":
-            tela["marcos"] = {"passo": round(dita[norm(sem_marca(PASSO_CONVITE).split()[0])], 3)}
+            tela["marcos"] = {"passo": round(dita[norm(sem_marca(PASSO_CONVITE).split()[0])], 3),
+                              "passo2": round(dita[norm(sem_marca(PASSO_LEGENDA).split()[0])], 3)}
     # quadro de capa para a publicacao (thumb_offset): o gancho ja inteiro aceso
     fim_gancho = max(tok["t"] for tok in m.tok if tok["tempo"] == 0)
     capa_ms = int(round(min(fim_gancho + 0.35, telas[1]["t0"] - 0.08) * 1000))
