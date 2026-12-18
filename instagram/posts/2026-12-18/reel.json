@@ -8,8 +8,8 @@
     "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
     "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
   },
-  "duracao_s": 25.64,
-  "palavras": 60,
+  "duracao_s": 26.77,
+  "palavras": 64,
   "capa_ms": 3263,
   "gancho_px": 135,
   "tempos": [
@@ -25,25 +25,25 @@
       "tempo": 2,
       "t0": 3.727,
       "fala_inicio": 3.927,
-      "fala_fim": 10.689,
-      "t1": 10.739,
+      "fala_fim": 10.391,
+      "t1": 10.441,
       "palavras": 17
     },
     {
       "tempo": 3,
-      "t0": 10.739,
-      "fala_inicio": 10.939,
-      "fala_fim": 20.113,
-      "t1": 20.163,
+      "t0": 10.441,
+      "fala_inicio": 10.641,
+      "fala_fim": 19.814,
+      "t1": 19.864,
       "palavras": 24
     },
     {
       "tempo": 4,
-      "t0": 20.163,
-      "fala_inicio": 20.363,
-      "fala_fim": 24.843,
-      "t1": 25.643,
-      "palavras": 13
+      "t0": 19.864,
+      "fala_inicio": 20.064,
+      "fala_fim": 25.973,
+      "t1": 26.773,
+      "palavras": 17
     }
   ],
   "telas": [
@@ -57,41 +57,41 @@
       "id": "t1",
       "tipo": "fato",
       "t0": 3.727,
-      "t1": 6.087
+      "t1": 6.187
     },
     {
       "id": "t2",
       "tipo": "achado",
-      "t0": 6.087,
-      "t1": 10.739
+      "t0": 6.187,
+      "t1": 10.441
     },
     {
       "id": "t3",
       "tipo": "ressalva",
-      "t0": 10.739,
-      "t1": 16.999
+      "t0": 10.441,
+      "t1": 16.701
     },
     {
       "id": "t4",
       "tipo": "importa",
-      "t0": 16.999,
-      "t1": 20.163
+      "t0": 16.701,
+      "t1": 19.864
     },
     {
       "id": "t5",
       "tipo": "cta",
-      "t0": 20.163,
-      "t1": 25.643
+      "t0": 19.864,
+      "t1": 26.773
     }
   ],
   "falas": [
     "Tribunal anula decisões atribuídas à IA.",
-    "O caso: Quase trinta decisões sobre terras. Juiz indiano: a IA ajuda a redigir, mas não decide.",
+    "Na Índia: Quase trinta decisões sobre terras. O juiz: a IA ajuda a redigir, mas não decide.",
     "Ressalva: Uso de IA não provado e negado pela autoridade. Decisão oral, lida na imprensa. Para quem advoga, A tese: falta de exame humano.",
-    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários."
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
   ],
-  "bytes": 5145560,
-  "sha256": "3621bce576d6e2fd54daaa223de50c788bb44800aa41047d7b1de0ec11a2ee9a",
+  "bytes": 5199134,
+  "sha256": "a300a13f8b04588b4ceb6ac47510524cd8186344451342cd9c5ee5d57d677fee",
   "conferencia_fala": [
     {
       "tempo": 1,
@@ -100,7 +100,7 @@
     },
     {
       "tempo": 2,
-      "ouvido": "O caso quase 30 decisões sobre terras.  Juiz indiano, a inteligência artificial ajuda a redigir, mas não decide.",
+      "ouvido": "Na Índia, quase 30 decisões sobre terras.  O juiz, a inteligência artificial ajuda a redigir, mas não decide.",
       "distancia": 0.0
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "tempo": 4,
-      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.",
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
       "distancia": 0.0
     }
   ]
