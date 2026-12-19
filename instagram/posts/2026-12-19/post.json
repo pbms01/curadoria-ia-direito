@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-19",
+  "item_escolhido": 2,
+  "criterio": "O item 2 é o único cuja notícia é o próprio ato judicial (critério 1): voto da Suprema Corte do Paquistão que nega a soltura, fixa prazo para o julgamento e recomenda varas de rito rápido e perícia tempestiva do material digital, com risco e tese probatória para quem atua em crimes digitais. O item 1 é levantamento de terceiro sobre erros de citação em decisões de uma juíza, sem sanção nem norma e com efeito indireto sobre a advocacia; o item 3 é preprint e só venceria na falta de item do critério 1.",
+  "paragrafo": "Uma turma de dois juízes da Suprema Corte do Paquistão, presidida por Muhammad Ali Mazhar, negou a soltura de um acusado de chantagear e extorquir mulheres em troca da exclusão de material íntimo obtido ilicitamente, em processo regido pela lei de crimes eletrônicos (PECA). A corte entendeu que o atraso provocado pela própria defesa não justifica a soltura, mandou julgar o caso preferencialmente em quatro meses e recomendou varas especializadas de rito rápido, capacitação de investigadores, promotores e juízes e exame pericial tempestivo do material digital. Segundo o Express Tribune, o voto afirma que o objetivo da lei é sobretudo proteger a sociedade de deepfakes de IA e de conteúdo explícito não consentido. Para quem trabalha com prova digital, interessa o ponto pericial: o gargalo descrito é o mesmo da autenticação de mídia sintética. Ressalva: o inteiro teor, o número do processo e a data do julgamento não foram localizados, e tudo vem da imprensa; a frase sobre deepfakes está apenas no Tribune; nenhuma matéria indica uso de IA neste caso; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · Paquistão",
+      "titulo": "Suprema Corte do Paquistão pede *varas rápidas para crimes digitais.*",
+      "assinatura": true,
+      "rodape": "Voto de 12 páginas · noticiado em 18/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Suprema Corte do Paquistão: a lei de cibercrimes *mira deepfakes de IA.*",
+      "contexto": "A frase é do voto, segundo o Express Tribune. No caso julgado, de chantagem com material íntimo, nenhuma matéria indica uso de IA."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "O pedido: responder em liberdade",
+      "blocos": [
+        "Segundo a acusação, o réu extorquia mulheres em troca da exclusão de material íntimo obtido ilicitamente.",
+        "O processo corre em Gujranwala desde 24 de agosto, pela lei de crimes eletrônicos (PECA). Há *mais de oito registros policiais.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Soltura negada, *julgamento em quatro meses*",
+      "cartoes": [
+        {
+          "t": "Soltura negada",
+          "d": "O atraso provocado pela própria defesa não justifica a soltura. A corte mandou julgar o caso preferencialmente em quatro meses.",
+          "destaque": true
+        },
+        {
+          "t": "Recomendações",
+          "d": "Varas de rito rápido para assédio, chantagem, extorsão, difamação e conteúdo íntimo não consentido; capacitação de investigadores, promotores e juízes; perícia digital tempestiva."
+        }
+      ],
+      "ressalva": "Inteiro teor não localizado: tudo vem da imprensa. A frase sobre deepfakes só está no Tribune, e nenhuma matéria indica uso de IA neste caso.",
+      "fonte": "Voto do juiz Muhammad Ali Mazhar, Suprema Corte do Paquistão. Lido em Express Tribune, Nation, Dunya e Dawn.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Prova digital: *três pontos a cobrar*",
+      "pontos": [
+        {
+          "t": "A perícia veio a tempo?",
+          "d": "Segundo a Dunya News, a corte recomendou exame pericial tempestivo do material digital. O Dawn não registra o ponto."
+        },
+        {
+          "t": "Quem causou a demora?",
+          "d": "Para a corte, o atraso provocado pela própria defesa não justifica a soltura do acusado."
+        },
+        {
+          "t": "Vale para o Brasil?",
+          "d": "A transposição é inferência. O gargalo descrito, a perícia do material digital, é o mesmo da autenticação de mídia sintética."
+        }
+      ],
+      "envio": "Envie a quem atua em crimes digitais"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*100* itens triados. *3* entregues.",
+      "texto": "Hoje: corte do Paquistão pede varas rápidas para cibercrimes. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Suprema Corte do Paquistão, em turma presidida pelo juiz Muhammad Ali Mazhar, negou a soltura de um acusado de extorquir mulheres em troca da exclusão de material íntimo. Para a corte, atraso causado pela própria defesa não justifica soltura. O voto, noticiado em 18/12/2026, manda julgar o caso preferencialmente em quatro meses e recomenda varas de rito rápido para cibercrimes e perícia digital tempestiva.\n\nRessalva: inteiro teor, número do processo e data do julgamento não foram localizados. Tudo vem da imprensa, que diverge: a perícia está na Dunya News, não no Dawn. Só o Express Tribune traz a frase do voto sobre proteger a sociedade de deepfakes, e nenhuma matéria indica uso de IA neste caso.\n\nPara quem advoga: perícia a tempo do material digital é o ponto a cobrar. O gargalo é o mesmo da autenticação de mídia sintética. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #provadigital #crimesdigitais #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Suprema Corte",
+        "do Paquistão",
+        "pede varas",
+        "*de cibercrime.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A acusação",
+      "texto": "Chantagem com material íntimo. *Soltura negada.*"
+    },
+    "achado": {
+      "texto": "Para a corte, a lei *mira vídeos falsos de IA.*",
+      "nota": "Suprema Corte do Paquistão · lido no Tribune"
+    },
+    "ressalva": {
+      "texto": "Voto lido só na imprensa. *Nenhuma matéria aponta vídeo falso neste caso.*"
+    },
+    "importa": {
+      "texto": "Vale cobrar *perícia digital a tempo.*",
+      "nota": "Perícia tempestiva: recomendação registrada pela Dunya News, não pelo Dawn. A leitura para o Brasil é inferência."
+    }
+  }
+}
