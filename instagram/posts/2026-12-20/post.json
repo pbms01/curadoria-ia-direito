@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-20",
+  "item_escolhido": 1,
+  "itens_entregues": 2,
+  "criterio": "Item 1 por escolha expressa do usuário, em 21/12, entre os 2 itens entregues pela curadoria de 20/12. É o item de jurisdição brasileira (critério 2), com consequência acionável em ônus da prova (critério 3). Pela rubrica, o critério 1 favoreceria o item 2, ato judicial dos EUA, porque o item 1 é projeto de lei ainda não votado.",
+  "paragrafo": "O plenário da Câmara aprovou em 16/12/2026, por 298 votos a 154, com 2 abstenções, o regime de urgência para o PL 2.338/2023, o Marco Legal da IA. No mesmo dia, o relator, deputado Aguinaldo Ribeiro, protocolou dois pareceres preliminares de plenário; o de número 2 conclui pela aprovação do projeto na forma de substitutivo, isto é, com novo texto. O art. 6º do substitutivo classifica como alto risco, entre outros usos, os sistemas que auxiliem autoridades judiciárias na investigação dos fatos e na aplicação da lei quando houver risco às liberdades individuais, o estudo analítico de crimes com cruzamento de grandes bases e o uso por autoridades para avaliar a credibilidade de elementos de prova. Para quem advoga, o art. 59 permite inverter o ônus da prova quando for excessivamente oneroso à vítima provar a responsabilidade. Ressalva: o parecer é preliminar e pode ser substituído em plenário, e o texto ainda não foi votado; a curadoria leu apenas o parecer número 2, nos trechos citados, sem conferir a lista completa de mudanças em relação ao texto do Senado.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Projeto de lei · Brasil",
+      "titulo": "Câmara dá urgência ao Marco da IA. *Uso na Justiça seria alto risco.*",
+      "assinatura": true,
+      "rodape": "PL 2.338/2023 · urgência em 16/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Relator do Marco da IA trata como alto risco a *IA que auxilia juízes.*",
+      "contexto": "O parecer ao PL 2.338/2023, na Câmara, alcança sistemas que auxiliem autoridades judiciárias na investigação dos fatos e na aplicação da lei."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O projeto",
+      "titulo": "Urgência e parecer no mesmo dia",
+      "blocos": [
+        "Em 16/12, o plenário da Câmara pôs o PL 2.338/2023 em regime de urgência, por 298 votos a 154.",
+        "No mesmo dia, o relator protocolou dois pareceres. O de n. 2 propõe aprovar *com novo texto.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O parecer",
+      "titulo": "Usos que o texto trata como *alto risco*",
+      "cartoes": [
+        {
+          "t": "Na Justiça",
+          "d": "Sistemas que auxiliem autoridades judiciárias na investigação dos fatos e na aplicação da lei, quando houver risco às liberdades individuais. Atividades administrativas ficam fora.",
+          "destaque": true
+        },
+        {
+          "t": "Em crimes e provas",
+          "d": "Estudo analítico de crimes com cruzamento de grandes bases, e avaliação da credibilidade de provas por autoridades."
+        }
+      ],
+      "ressalva": "Parecer preliminar: pode ser substituído em plenário, e o texto ainda não foi votado. Só o parecer n. 2 foi lido, e apenas nos trechos citados.",
+      "fonte": "PRLP n. 2 ao PL 2.338/2023, de 16/12/2026. PDF da Câmara, lido em parte.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "O que acompanhar *antes da votação?*",
+      "pontos": [
+        {
+          "t": "Inversão do ônus da prova",
+          "d": "O art. 59 permite a inversão quando o funcionamento do sistema torna excessivamente oneroso à vítima provar a responsabilidade."
+        },
+        {
+          "t": "Deveres para quem já usa IA",
+          "d": "Avaliação de impacto e documentação recaem sobre tribunais, Ministério Público e polícias que já usam IA."
+        },
+        {
+          "t": "Treinamento e direitos autorais",
+          "d": "Arts. 62 e 63: sumário público do conteúdo protegido usado em treinamento; mineração de textos só a entidades sem fins comerciais."
+        }
+      ],
+      "envio": "Envie a quem atua em processo penal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *2 notícias* da curadoria de 20/12.",
+      "funil": "*126* itens triados. *2* entregues.",
+      "texto": "Câmara dá urgência ao Marco Legal da IA. A outra está no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Câmara aprovou em 16/12/2026, por 298 votos a 154, a urgência do PL 2.338/2023, o Marco Legal da IA. No mesmo dia, o relator, deputado Aguinaldo Ribeiro, apresentou parecer com novo texto. O art. 6º trata como alto risco os sistemas que auxiliem autoridades judiciárias na investigação dos fatos e na aplicação da lei, quando houver risco às liberdades individuais.\n\nRessalva: o parecer é preliminar e pode ser substituído em plenário, e o texto ainda não foi votado. A curadoria leu só um dos dois pareceres, nos trechos citados, sem conferir todas as mudanças frente ao texto do Senado. Em 20/12, o projeto estava na pauta do plenário de 21/12.\n\nPara quem advoga: o art. 59 permite inverter o ônus da prova quando for excessivamente oneroso à vítima provar a responsabilidade. Avaliação de impacto e documentação recairiam sobre tribunais, Ministério Público e polícias que já usam IA.\n\nEsta é 1 das 2 notícias da curadoria de 20/12. A outra está no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #marcolegaldaia #advocacia #processopenal",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "A Câmara",
+        "dá urgência",
+        "ao Marco",
+        "*da IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O parecer",
+      "texto": "Propõe *um novo texto.*"
+    },
+    "achado": {
+      "texto": "Relator: IA que apoia juízes *pode ser alto risco.*",
+      "nota": "PL 2.338/2023 · Câmara · parecer de 16/12"
+    },
+    "ressalva": {
+      "texto": "Parecer preliminar, ainda não votado, pode mudar. *Só um dos dois pareceres foi lido.*"
+    },
+    "importa": {
+      "texto": "O texto permite *inverter o ônus da prova.*",
+      "nota": "Art. 59: se for excessivamente oneroso à vítima provar a responsabilidade. Alto risco (art. 6º) supõe risco à liberdade."
+    }
+  }
+}
