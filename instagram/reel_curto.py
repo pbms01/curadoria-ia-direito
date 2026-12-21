@@ -23,8 +23,10 @@ Estrutura fixa, em 4 tempos e 6 telas:
                invertido, o achado (o ponto central)
   3. ressalva  a ressalva central, com a linha de fonte do slide 4, e a
                relevancia para quem advoga
-  4. convite   literal, com o aviso de que a legenda traz mais detalhes (dito
-               e mostrado, como segundo passo) e o funil do dia (do slide 6)
+  4. convite   literal, escolhido pelo numero de itens que a curadoria entregou
+               ("itens_entregues" do post.json: 3, 2 ou 1), com o aviso de que
+               a legenda traz mais detalhes (dito e mostrado, como segundo
+               passo) e o funil do dia (do slide 6)
 
 A letra do gancho tem 150 px e encolhe ate 108 px para a linha mais larga
 caber (cerca de 12 a 16 caracteres por linha).
@@ -74,7 +76,17 @@ PALAVRAS_TOTAL = (55, 80)
 LIMITES = {"gancho": 8, "fato": 14, "achado": 14, "ressalva": 16, "importa": 12}
 ROTULO_ACHADO = "O ponto central"
 ROTULO_IMPORTA = "Para quem advoga"
-FALA_CONVITE = "As outras duas notícias de hoje estão no *grupo Premium.*"
+# Convite conforme o numero de itens que a curadoria do dia entregou (campo "itens_entregues" do
+# post.json). Desde 2026-12-21 (instagram v9, pedido do usuario) o post sai com o que a curadoria
+# entregar, mesmo menos de 3 itens. A frase do convite continua literal e fixa aqui, mas nao pode
+# ser uma so: com 2 itens ha apenas uma outra noticia no grupo e com 1 nao ha outra, entao
+# "As outras duas" afirmaria o que nao existe. Um post.json sem o campo (todos os anteriores a
+# 2026-12-21) vale 3, e o reel sai identico ao de antes.
+FALAS_CONVITE = {
+    3: "As outras duas notícias de hoje estão no *grupo Premium.*",
+    2: "A outra notícia de hoje está no *grupo Premium.*",
+    1: "A curadoria completa de hoje está no *grupo Premium.*",
+}
 PASSO_CONVITE = "Link nos *comentários*"
 # Aviso de que a legenda traz mais detalhes da noticia, para quem acompanha o reel decidir se a abre
 # (pedido do usuario em 2026-12-18). E o segundo passo do convite, mostrado e dito por ultimo: o usuario
@@ -99,9 +111,18 @@ def marcadas(txt: str) -> list[tuple[str, bool]]:
     return out
 
 
+def fala_convite(post: dict) -> str:
+    """Frase do convite para o numero de itens entregues pela curadoria (3 quando o campo falta)."""
+    return FALAS_CONVITE[post.get("itens_entregues", 3)]
+
+
 def validar(post: dict) -> list[str]:
     """Confere o campo "roteiro" antes de gastar tempo com voz e video."""
     r, erros = post.get("roteiro"), []
+    # conferido antes de tudo: montar_falas() depende dele para escolher o convite
+    n = post.get("itens_entregues", 3)
+    if isinstance(n, bool) or n not in FALAS_CONVITE:
+        return ['"itens_entregues" precisa ser 1, 2 ou 3: quantos itens a curadoria do dia entregou']
     if not isinstance(r, dict):
         return ['falta o campo "roteiro" (objeto com gancho, fato, achado, ressalva e importa)']
     for chave in ("gancho", "fato", "achado", "ressalva", "importa"):
@@ -160,7 +181,7 @@ def montar_falas(post: dict) -> list[str]:
     return [sem_marca(" ".join(r["gancho"]["linhas"])),
             f'{sem_marca(r["fato"]["rotulo"])}: {t("fato")} {t("achado")}',
             f'Ressalva: {t("ressalva")} {ROTULO_IMPORTA}, {t("importa")}',
-            f"{sem_marca(FALA_CONVITE)} {sem_marca(PASSO_CONVITE)}. {sem_marca(PASSO_LEGENDA)}."]
+            f"{sem_marca(fala_convite(post))} {sem_marca(PASSO_CONVITE)}. {sem_marca(PASSO_LEGENDA)}."]
 
 
 class Montagem:
@@ -210,7 +231,7 @@ class Montagem:
         ini = len(self.tok)
         funil = f'<div class="funil ex" data-d="0.5">{forte(cta["funil"])}</div>' if cta.get("funil") else ""
         self.tela(3, "cta",
-                  f'<h2>{self.w(FALA_CONVITE, 3)}</h2>'
+                  f'<h2>{self.w(fala_convite(post), 3)}</h2>'
                   f'<div class="passo" data-m="passo"><span class="n">01</span><span>{self.w(PASSO_CONVITE, 3)}</span></div>'
                   f'<div class="passo p2" data-m="passo2"><span class="n">02</span><span>{self.w(PASSO_LEGENDA, 3)}</span></div>{funil}'
                   f'<div class="autor ex" data-d="0.0"><img src="{perfil}" alt=""><div><div class="h">{render.HANDLE}</div>'
