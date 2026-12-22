@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-22",
+  "item_escolhido": 2,
+  "itens_entregues": 3,
+  "criterio": "Os itens 1 e 2 tratam de ato judicial sobre citação indevida em peça (critério 1), mas só no item 2 o ato é a própria decisão, que concede habeas corpus e adverte o governo sobre sanção; no item 1 o fato novo é a resposta do advogado, ainda sem decisão. O critério 2 desempata a favor do item 2, que envolve cidadão brasileiro e que a curadoria liga ao Ministério Público e à advocacia pública no Brasil; o item 3 é preprint.",
+  "paragrafo": "Uma juíza federal dos EUA (N.D.N.Y., Mae A. D'Agostino, 17/12/2026) concedeu habeas corpus a um brasileiro detido pela imigração em 09/12/2026, sem audiência de fiança, e registrou que a resposta da Procuradoria Federal se apoiou em citação que não se sustenta. A peça invocou um precedente para exigir o esgotamento da via administrativa. Segundo a decisão, o número indicado na base Westlaw não devolve documento, nada foi protocolado no processo de origem na data apontada e o precedente real decide o oposto: dispensa o esgotamento por futilidade. A juíza escreveu \"That is false\", declarou preocupação sincera de que o erro decorra de IA e advertiu que material \"alucinado\" pode gerar sanções pela Rule 11(b), neste ou em casos futuros. Para quem advoga, o caso mostra um erro que escapa à conferência limitada ao nome do caso: precedente real, identificador falso e conclusão invertida. Ressalva: a juíza não afirma que houve uso de IA, apenas preocupação; não houve sanção, só advertência; o cumprimento da ordem de soltura não foi verificado; e a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · EUA",
+      "titulo": "Citação falsa em peça do governo dos EUA. *A juíza advertiu.*",
+      "assinatura": true,
+      "rodape": "9:26-cv-02546 (N.D.N.Y.) · 17/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O precedente citado pelo governo dos EUA *decide o oposto.*",
+      "contexto": "O caso citado é real, mas o número informado não devolve documento, anotou uma juíza federal em Nova York em habeas corpus de um brasileiro."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "Preso sem audiência de fiança",
+      "blocos": [
+        "Um cidadão brasileiro foi detido pela imigração dos EUA em 09/12/2026, sem audiência de fiança, e pediu habeas corpus.",
+        "A Procuradoria Federal respondeu que ele devia antes *esgotar a via administrativa.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Habeas concedido, *governo advertido*",
+      "cartoes": [
+        {
+          "t": "A citação",
+          "d": "O número informado não devolve documento. O precedente real dispensa o esgotamento por futilidade, o contrário do alegado. A juíza escreveu: \"That is false.\"",
+          "destaque": true
+        },
+        {
+          "t": "A advertência",
+          "d": "A juíza declara preocupação de que o erro venha de IA e adverte que material \"alucinado\" pode gerar sanções pela Rule 11(b), neste ou em casos futuros."
+        }
+      ],
+      "ressalva": "A juíza não afirma que houve uso de IA: declara apenas preocupação. Não houve sanção. O cumprimento da soltura não foi verificado.",
+      "fonte": "Dkt. 10, 9:26-cv-02546 (N.D.N.Y.), juíza Mae A. D'Agostino, 17/12/2026. PDF do govinfo.gov, lido em parte.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "O que conferir em *cada citação?*",
+      "pontos": [
+        {
+          "t": "O identificador existe?",
+          "d": "Segundo a juíza, o número informado pelo governo não devolve documento, e nada foi protocolado no caso de origem naquela data."
+        },
+        {
+          "t": "O precedente diz isso mesmo?",
+          "d": "O caso citado é real, mas dispensa o esgotamento que a peça dizia exigir. Conferir só o nome não detecta esse erro."
+        },
+        {
+          "t": "Vale também para o Estado",
+          "d": "O erro é do ente público, em caso sobre liberdade. O paralelo com Ministério Público e advocacia pública no Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em advocacia pública"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*51* itens triados. *3* entregues.",
+      "texto": "Hoje: citação falsa em peça do governo dos EUA rende advertência. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Uma juíza federal dos EUA, Mae A. D'Agostino (N.D.N.Y.), concedeu em 17/12/2026 habeas corpus a um brasileiro detido pela imigração sem audiência de fiança. Na decisão, registrou que a Procuradoria Federal citou um precedente com número que não devolve documento na base Westlaw e que o precedente real decide o oposto do alegado. \"That is false\", escreveu.\n\nRessalva: a juíza não afirma que houve uso de IA. Declara preocupação de que o erro venha daí e adverte que material \"alucinado\" pode gerar sanções, neste ou em casos futuros. Não houve sanção. A decisão foi lida em parte, no PDF oficial, e o cumprimento da soltura não foi verificado.\n\nPara quem advoga: o caso citado existe. O erro está no identificador e no conteúdo, e conferir só o nome do precedente não o detecta. A leitura para o Ministério Público e a advocacia pública no Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #habeascorpus #advocaciapublica #direitodigital #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Governo dos EUA",
+        "é advertido por",
+        "*citação falsa.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O caso",
+      "texto": "Um brasileiro *detido pela imigração.*"
+    },
+    "achado": {
+      "texto": "Juíza: o precedente citado pelo governo *decide o oposto.*",
+      "nota": "Corte federal em Nova York · 17/12/2026"
+    },
+    "ressalva": {
+      "texto": "A juíza não afirma uso de IA, apenas preocupação. *Não houve sanção.*"
+    },
+    "importa": {
+      "texto": "Conferir o nome do caso *não basta.*",
+      "nota": "Segundo a juíza, o número citado não devolve documento. Soltura não verificada. A leitura para o Brasil é inferência."
+    }
+  }
+}

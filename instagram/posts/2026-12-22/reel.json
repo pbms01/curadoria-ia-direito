@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.96,
+  "palavras": 64,
+  "capa_ms": 3320,
+  "gancho_px": 114,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.549,
+      "t1": 3.599,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 3.599,
+      "fala_inicio": 3.799,
+      "fala_fim": 9.985,
+      "t1": 10.035,
+      "palavras": 16
+    },
+    {
+      "tempo": 3,
+      "t0": 10.035,
+      "fala_inicio": 10.235,
+      "fala_fim": 19.003,
+      "t1": 19.053,
+      "palavras": 23
+    },
+    {
+      "tempo": 4,
+      "t0": 19.053,
+      "fala_inicio": 19.253,
+      "fala_fim": 25.163,
+      "t1": 25.963,
+      "palavras": 17
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.599
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.599,
+      "t1": 6.149
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 6.149,
+      "t1": 10.035
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 10.035,
+      "t1": 15.975
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.975,
+      "t1": 19.053
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.053,
+      "t1": 25.963
+    }
+  ],
+  "falas": [
+    "Governo dos EUA é advertido por citação falsa.",
+    "O caso: Um brasileiro detido pela imigração. Juíza: o precedente citado pelo governo decide o oposto.",
+    "Ressalva: A juíza não afirma uso de IA, apenas preocupação. Não houve sanção. Para quem advoga, Conferir o nome do caso não basta.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 5165197,
+  "sha256": "f5e7880f8f2d6c4f45489033a8c30cc94304f946b510de095d50672a2ef4431a",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "O governo dos Estados Unidos é advertido por citação falsa.",
+      "distancia": 0.111
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O caso um brasileiro detido pela imigração.  Juiza, o precedente citado pelo governo decide o oposto.",
+      "distancia": 0.062
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva, a juíza não afirma uso de inteligência artificial apenas preocupação.  Não houve sanção.  Para quem advoga, conferir o nome do caso não basta.",
+      "distancia": 0.042
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}
