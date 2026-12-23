@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-23",
+  "item_escolhido": 2,
+  "itens_entregues": 3,
+  "criterio": "O item 2 é o único que traz norma aprovada (critério 1): resolução do Plenário do CNJ que institui a estratégia de governança digital do Judiciário para 2027-2032, em vigor em 01/01/2027, sob a qual os tribunais vão contratar e implantar IA. O item 1 (Agenda Regulatória da ANPD para 2027-2028) é agenda que antecede normas, sem regra vigente; o item 3 é preprint e só venceria na falta de item do critério 1.",
+  "paragrafo": "O Plenário do CNJ aprovou por unanimidade, na 19ª Sessão Virtual de 2026, a resolução que institui a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Judiciário (ENGI-Jud) para o ciclo 2027-2032. A norma vale a partir de 01/01/2027 e sucede o ciclo da Resolução CNJ 370/2021. Tem dois eixos e nove objetivos, entre eles nuvem, segurança da informação e uso responsável de IA e automação. Cada órgão terá dois comitês, um estratégico e deliberativo e outro tático-operacional, além de um portfólio de soluções digitais com análise prévia de reaproveitamento de ferramentas da PDPJ-Br. Há diretriz de armazenamento de dados judiciais em território nacional. Para quem advoga, é sob esse enquadramento que os tribunais vão contratar e implantar IA nos próximos seis anos, o que interessa a quem assessora fornecedores de tecnologia do Judiciário. Ressalva: a fonte é a notícia da Agência CNJ; o número e o texto da resolução ainda não foram localizados, e a leitura de que a diretriz de dados restringe modelos hospedados fora do país é inferência da curadoria, a confirmar no texto normativo.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Resolução do CNJ · Brasil",
+      "titulo": "CNJ aprova estratégia digital. *Quer dados judiciais no Brasil.*",
+      "assinatura": true,
+      "rodape": "ENGI-Jud 2027-2032 · noticiada em 22/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "É sob a nova estratégia do CNJ que os tribunais *vão contratar e implantar IA.*",
+      "contexto": "O Plenário do CNJ aprovou, por unanimidade, a estratégia de governança digital do Judiciário para 2027 a 2032. Ela vale a partir de 01/01/2027."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "A norma",
+      "titulo": "Dois eixos, nove objetivos",
+      "blocos": [
+        "A ENGI-Jud sucede o ciclo da Resolução CNJ 370/2021. Entre os objetivos: nuvem, segurança da informação e *uso responsável de IA*.",
+        "A proposta passou por consulta pública de 20/05 a 12/06/2026 e recebeu 231 sugestões de 32 órgãos."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O que muda",
+      "titulo": "O que a norma *exige dos tribunais*",
+      "cartoes": [
+        {
+          "t": "Dados e sistemas",
+          "d": "Diretriz de armazenamento de dados judiciais em território nacional. O portfólio de soluções digitais exige análise prévia de reaproveitamento de ferramentas da PDPJ-Br.",
+          "destaque": true
+        },
+        {
+          "t": "Dois comitês",
+          "d": "Cada órgão terá um Comitê de Governança Digital e Inovação Tecnológica, estratégico e deliberativo, e um Comitê de Gestão, tático-operacional."
+        }
+      ],
+      "ressalva": "Número e texto da resolução ainda não localizados. Que a diretriz de dados restrinja modelos hospedados fora do país é inferência da curadoria.",
+      "fonte": "Notícia da Agência CNJ (cnj.jus.br), 22/12/2026. Ato Normativo 0009779-95.2026.2.00.0000.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Tecnologia em tribunal: *três perguntas*",
+      "pontos": [
+        {
+          "t": "Onde ficam os dados?",
+          "d": "A diretriz é armazenar dados judiciais em território nacional. Que ela restrinja modelos hospedados no exterior é inferência."
+        },
+        {
+          "t": "A PDPJ-Br já tem a ferramenta?",
+          "d": "O portfólio de soluções digitais de cada órgão exige análise prévia de reaproveitamento de ferramentas da PDPJ-Br."
+        },
+        {
+          "t": "Quem decide no tribunal?",
+          "d": "Cada órgão terá um comitê estratégico e deliberativo. É sob essa governança que a IA será contratada e implantada até 2032."
+        }
+      ],
+      "envio": "Envie a quem atua em contratação pública"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*52* itens triados. *3* entregues.",
+      "texto": "Hoje: CNJ aprova a estratégia digital do Judiciário até 2032. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "O Plenário do CNJ aprovou, por unanimidade, na 19ª Sessão Virtual de 2026, a estratégia de governança digital do Judiciário para 2027 a 2032 (ENGI-Jud). A norma vale a partir de 01/01/2027, cria dois comitês em cada órgão e fixa diretriz de armazenamento de dados judiciais em território nacional. O uso responsável de IA está entre os nove objetivos.\n\nRessalva: a fonte é a notícia da Agência CNJ, de 22/12/2026. O número e o texto da resolução ainda não foram localizados. Que a diretriz de dados restrinja modelos hospedados fora do país é inferência da curadoria, a confirmar no texto normativo.\n\nPara quem advoga: é sob essa norma que os tribunais vão contratar e implantar IA nos próximos seis anos. Em contrato de tecnologia com tribunal, convém conferir onde os dados ficam e se a PDPJ-Br já oferece a ferramenta.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #cnj #governancadigital #direitodigital #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "O CNJ quer",
+        "dados judiciais",
+        "*no Brasil.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A norma",
+      "texto": "Estratégia digital *por seis anos.*",
+      "itens": [
+        {
+          "t": "Comitês por órgão"
+        },
+        {
+          "t": "Reuso da PDPJ-Br"
+        },
+        {
+          "t": "Dados no Brasil"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "Tribunais vão contratar IA *sob essa norma do CNJ.*",
+      "nota": "Unânime · Plenário do CNJ · notícia de 22/12"
+    },
+    "ressalva": {
+      "texto": "A resolução ainda não foi localizada. Restrição a serviços no exterior *é inferência.*"
+    },
+    "importa": {
+      "texto": "Contrato com tribunal pede atenção *ao local dos dados.*",
+      "nota": "Diretriz de armazenamento em território nacional. O alcance sobre modelos hospedados fora do país é inferência."
+    }
+  }
+}
