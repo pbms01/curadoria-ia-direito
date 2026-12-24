@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.43,
+  "palavras": 63,
+  "capa_ms": 3605,
+  "gancho_px": 150,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 4.039,
+      "t1": 4.089,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 4.089,
+      "fala_inicio": 4.289,
+      "fala_fim": 11.009,
+      "t1": 11.059,
+      "palavras": 18
+    },
+    {
+      "tempo": 3,
+      "t0": 11.059,
+      "fala_inicio": 11.259,
+      "fala_fim": 19.11,
+      "t1": 19.16,
+      "palavras": 21
+    },
+    {
+      "tempo": 4,
+      "t0": 19.16,
+      "fala_inicio": 19.36,
+      "fala_fim": 24.629,
+      "t1": 25.429,
+      "palavras": 16
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 4.089
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 4.089,
+      "t1": 6.809
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 6.809,
+      "t1": 11.059
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 11.059,
+      "t1": 15.659
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.659,
+      "t1": 19.16
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.16,
+      "t1": 25.429
+    }
+  ],
+  "falas": [
+    "Advogados da Califórnia vão declarar uso de IA.",
+    "A regra: A lei manda declarar, sem dizer como. Tribunais da Califórnia exigem certificar a conferência das citações.",
+    "Ressalva: O texto da lei vem de fonte secundária. As ordens são provisórias. Para quem advoga, Falsa certificação pode render sanção.",
+    "A outra notícia de hoje está no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 5466789,
+  "sha256": "28e04a610e7a682fb5168678cf775ecb26e3c3d987ed8424925bfd0193264be4",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Advogados da Califórnia vão declarar uso de inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "A regra a lei manda declarar sem dizer como.  Tribunais da Califórnia exigem certificar a conferência das citações.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva o texto da lei Vem de fonte secundária.  As ordens são provisórias.  Para quem advoga, falsa certificação pode render sanção.",
+      "distancia": 0.048
+    },
+    {
+      "tempo": 4,
+      "ouvido": "A outra notícia de hoje está no grupo Premium, link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}

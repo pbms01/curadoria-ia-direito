@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-24",
+  "item_escolhido": 2,
+  "itens_entregues": 2,
+  "criterio": "O item 2 atende ao critério 1: normas de tribunal (quatro ordens administrativas e a Local Rule 10) que impõem ao advogado declarar o uso de IA e certificar a conferência das citações, um dever acionável (critério 3). O item 1 trata de litigante sem advogado, e a extinção ali decorre da falta de caução, não do uso de IA.",
+  "paragrafo": "Tribunais de apelação da Califórnia editaram, entre 16 e 23/12/2026, atos que definem como o advogado declara o uso de IA generativa nas peças. O dever vem de lei estadual (Business and Professions Code, section 6068.1, SB 574), vigente em 01/01/2027, que manda declarar o uso em todos os documentos submetidos, sem fixar o conteúdo da declaração. Quatro cortes supriram a lacuna por ordem administrativa provisória. Uma pede uma frase. Três exigem duas certificações: o uso de IA e a verificação razoável dos resultados, incluídas todas as citações, com correção de saídas erradas ou alucinadas. O Segundo Distrito adotou a Local Rule 10, vigente em 19/02/2027, com certificado obrigatório ao fim de toda peça, haja ou não uso de IA. Para quem advoga, a declaração cria registro que, na leitura da curadoria, poderá ser usado em sanção por falsa certificação. Ressalva: as ordens foram lidas no site oficial das cortes, mas o texto da lei vem de fonte secundária, sem conferência no site legislativo; as ordens são provisórias e a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Norma de tribunal · EUA",
+      "titulo": "Califórnia manda advogado declarar *o uso de IA em cada peça.*",
+      "assinatura": true,
+      "rodape": "Ordens de 16 a 23/12/2026 · Cal. Ct. App."
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A lei da Califórnia manda declarar o uso de IA. *Os tribunais escreveram como.*",
+      "contexto": "A partir de 01/01/2027, o advogado declara o uso de IA generativa em todo documento. Quatro cortes de apelação definiram o texto por ordem provisória."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "A norma",
+      "titulo": "Cada corte, um texto",
+      "blocos": [
+        "O Quarto Distrito, Divisão Três, pede uma frase de declaração. As outras três ordens exigem *duas certificações*.",
+        "As ordens alcançam qualquer documento com citações. Ficam fora os pedidos de prorrogação de prazo."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O que muda",
+      "titulo": "O que o advogado *passa a certificar*",
+      "cartoes": [
+        {
+          "t": "Duas certificações",
+          "d": "Em três ordens, o advogado declara o uso de IA e certifica que verificou os resultados, incluídas todas as citações, e que corrigiu saídas erradas ou alucinadas.",
+          "destaque": true
+        },
+        {
+          "t": "Local Rule 10",
+          "d": "No Segundo Distrito, a partir de 19/02/2027, um certificado fecha toda peça, com ou sem IA. O advogado marca entre 10 tarefas e atesta ter verificado pessoalmente as citações."
+        }
+      ],
+      "ressalva": "O texto da lei vem de fonte secundária, sem conferência no site legislativo. As ordens são provisórias. A leitura para o Brasil é inferência.",
+      "fonte": "Misc. Orders 2026-01, 122226, 2026-1 e 26-001 e Local Rule 10, lidas em appellate.courts.ca.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Você certificaria *cada citação da peça?*",
+      "pontos": [
+        {
+          "t": "A certificação deixa rastro",
+          "d": "Na leitura da curadoria, a declaração cria trilha documental que poderá ser usada em sanção por falsa certificação."
+        },
+        {
+          "t": "O texto muda de corte a corte",
+          "d": "Uma corte pede uma frase. Três exigem duas certificações. O Segundo Distrito lista 10 tarefas, da pesquisa à checagem de citações."
+        },
+        {
+          "t": "Um modelo para o Brasil?",
+          "d": "As ordens dão modelo concreto ao debate brasileiro sobre transparência do uso de IA em peças. A transposição é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *2 notícias* da curadoria de hoje.",
+      "funil": "*77* itens triados. *2* entregues.",
+      "texto": "Hoje: tribunais da Califórnia definem a declaração de uso de IA. A outra está no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Entre 16 e 23/12/2026, quatro tribunais de apelação da Califórnia editaram ordens provisórias que definem como o advogado declara o uso de IA generativa nas peças. O dever vem de lei estadual (SB 574), vigente em 01/01/2027, que não fixou o texto. Três ordens exigem duas certificações: o uso de IA e a conferência dos resultados, incluídas todas as citações. O Segundo Distrito adotou regra própria: certificado ao fim de toda peça, com ou sem IA, a partir de 19/02/2027.\n\nRessalva: as ordens e a regra foram lidas no site oficial das cortes, mas o texto da lei vem de fonte secundária, sem conferência no site legislativo. As ordens são provisórias. A leitura para o Brasil é inferência.\n\nPara quem advoga: na leitura da curadoria, a declaração cria registro que poderá ser usado em sanção por falsa certificação e dá modelo ao debate brasileiro sobre o uso de IA em peças.\n\nEsta é 1 das 2 notícias da curadoria de hoje. A outra está no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #inteligenciaartificial #advocacia #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Advogados",
+        "da Califórnia",
+        "vão declarar",
+        "*uso de IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A regra",
+      "texto": "A lei manda declarar, *sem dizer como.*"
+    },
+    "achado": {
+      "texto": "Tribunais da Califórnia exigem certificar *a conferência das citações.*",
+      "nota": "4 ordens e 1 regra local · 16 a 23/12/2026"
+    },
+    "ressalva": {
+      "texto": "O texto da lei vem de fonte secundária. As ordens *são provisórias.*"
+    },
+    "importa": {
+      "texto": "Falsa certificação *pode render sanção.*",
+      "nota": "Hipótese levantada pela curadoria a partir das ordens. A leitura para o Brasil é inferência."
+    }
+  }
+}
