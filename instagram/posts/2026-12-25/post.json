@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-25",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Nenhum dos 3 itens é ato judicial, sanção ou norma vigente: o item 1 é projeto de lei em parecer preliminar e os itens 2 e 3 são preprints. O item 1 vence pelos critérios 2 e 3: jurisdição brasileira e consequência acionável sobre a prova obtida por biometria e sobre o contraditório.",
+  "paragrafo": "O substitutivo do relator, deputado Aguinaldo Ribeiro, ao PL 2.338/2023, o Marco Legal da IA, foi apresentado na Câmara em 16/12/2026. O art. 5º, IV, veda a identificação biométrica à distância, em tempo real e em espaços públicos, caso do reconhecimento facial, com exceção do uso exclusivo para segurança pública. Para esse uso, o § 2º exige apenas que seja proporcional e estritamente necessário. Em artigo na ConJur de 23/12/2026, duas criminalistas afirmam que o texto do Senado só admitia a medida em investigação criminal com autorização judicial prévia e motivada. O documento, de 192 páginas, não traz as palavras acusado, réu e inocência, e o art. 59 só prevê inversão do ônus da prova na responsabilidade civil. Para quem advoga, a leitura da curadoria é que o texto não diz quem controla a proporcionalidade, o que pesa sobre a prova obtida por biometria e sobre o contraditório. Ressalva: é parecer preliminar, sujeito a alteração em plenário, com votação adiada para fevereiro de 2027; a redação final do Senado não foi conferida, e a comparação é das autoras.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Projeto de lei · Brasil",
+      "titulo": "Marco da IA pode liberar biometria *sem exigir ordem de um juiz.*",
+      "assinatura": true,
+      "rodape": "PL 2.338/2023 · substitutivo de 16/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O texto do Marco da IA na Câmara tem 192 páginas. *Nenhuma fala em acusado.*",
+      "contexto": "As palavras acusado, réu e inocência não aparecem no substitutivo ao PL 2.338/2023, que admite biometria em tempo real na segurança pública."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O projeto",
+      "titulo": "A leitura pelo processo penal",
+      "blocos": [
+        "Duas criminalistas leram, na ConJur, o substitutivo do relator, deputado Aguinaldo Ribeiro, de 16/12/2026.",
+        "Segundo elas, o texto do Senado só admitia a biometria em investigação criminal *com autorização judicial prévia.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O parecer",
+      "titulo": "O que o texto diz *sobre biometria*",
+      "cartoes": [
+        {
+          "t": "Segurança pública",
+          "d": "O art. 5º, IV, veda a identificação biométrica à distância, em tempo real e em espaços públicos, salvo para segurança pública. O § 2º exige apenas uso proporcional e estritamente necessário.",
+          "destaque": true
+        },
+        {
+          "t": "Explicabilidade",
+          "d": "O art. 9º, § 2º, deixa à unidade setorial definir o nível de explicabilidade dos sistemas de alto risco, respeitado o segredo comercial e industrial."
+        }
+      ],
+      "ressalva": "Parecer preliminar, não votado, pode mudar em plenário. A comparação com o Senado é das autoras: a redação final de lá não foi conferida.",
+      "fonte": "PRLP n. 2 ao PL 2.338/2023, PDF da Câmara. Artigo de opinião na ConJur, 23/12/2026.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Prova por biometria: *quem controla?*",
+      "pontos": [
+        {
+          "t": "Quem controla a proporção?",
+          "d": "O texto exige uso proporcional e necessário, sem dizer quem controla. Segundo as autoras, o Senado exigia ordem judicial."
+        },
+        {
+          "t": "Explicação e segredo comercial",
+          "d": "Na leitura da curadoria, o contraditório fica em risco quando a explicação do sistema esbarra no segredo comercial."
+        },
+        {
+          "t": "Ônus da prova só no cível",
+          "d": "O art. 59 só prevê inversão do ônus da prova na responsabilidade civil. Avaliar o impacto da biometria é facultativo (art. 20)."
+        }
+      ],
+      "envio": "Envie a quem atua em processo penal"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*63* itens triados. *3* entregues.",
+      "texto": "Hoje: parecer do Marco da IA admite biometria sem ordem judicial. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "O substitutivo do relator, deputado Aguinaldo Ribeiro, ao Marco Legal da IA (PL 2.338/2023), de 16/12/2026, veda a identificação biométrica à distância e em tempo real em espaços públicos, caso do reconhecimento facial, salvo para segurança pública. Para esse uso, exige apenas que seja proporcional e estritamente necessário. Em 192 páginas, não aparecem as palavras acusado, réu e inocência.\n\nRessalva: é parecer preliminar, não votado, que pode mudar em plenário; a votação ficou para fevereiro de 2027. Segundo duas criminalistas, em artigo de opinião na ConJur de 23/12/2026, o texto do Senado só admitia esse uso com autorização judicial prévia. A redação final do Senado não foi conferida.\n\nPara quem advoga: o texto não diz quem controla a proporcionalidade. Na leitura da curadoria, isso pesa sobre a prova obtida por biometria e sobre o contraditório.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #marcolegaldaia #processopenal #provadigital #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Marco da IA",
+        "pode liberar",
+        "biometria",
+        "*sem juiz.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A crítica",
+      "texto": "O Senado exigia *ordem judicial.*"
+    },
+    "achado": {
+      "texto": "Na Câmara, o relator só exige *biometria proporcional e necessária.*",
+      "nota": "Em tempo real, na segurança pública · art. 5º"
+    },
+    "ressalva": {
+      "texto": "Parecer preliminar, ainda não votado. O texto do Senado *não foi conferido.*"
+    },
+    "importa": {
+      "texto": "Falta dizer *quem controla a biometria.*",
+      "nota": "Leitura da curadoria: o texto não diz quem controla a proporcionalidade, o que pesa sobre a prova e o contraditório."
+    }
+  }
+}
