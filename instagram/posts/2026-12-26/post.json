@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-26",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Único dos 3 itens que é ato judicial com efeito direto na prática de quem peticiona (critério 1): ordem geral de tribunal federal sobre peças redigidas com IA generativa. Os itens 2 e 3 são preprints do arXiv. A norma é estrangeira, e a transposição ao Brasil (critério 2) é inferência, declarada no post.",
+  "paragrafo": "A juíza-chefe do distrito federal de Nova Jersey, nos EUA, Renee Marie Bumb, assinou em 21/12/2026 a Standing Order 2026-05, ordem geral com efeito imediato para advogados e litigantes sem advogado. O texto nomeia três riscos da IA generativa em peças: informação jurídica ou factual incorreta, citações jurídicas inexistentes ou sem suporte e referências inexistentes ou sem suporte aos próprios autos. A ordem adverte contra protocolar peça redigida com IA generativa sem conferir sua exatidão e fixa que quem assina responde pela peça sob a Rule 11, tenha a IA redigido ou não qualquer parte, com sanções que vão de medidas não pecuniárias a multa e honorários da parte contrária. Não proíbe a IA nem exige declaração de uso. Para quem advoga, o ponto sensível é a remissão a folhas e documentos, em que, na leitura da curadoria, a verificação manual é mais custosa. Ressalva: a ordem reforça dever que já existia, não cria regra nova; não foi verificado se havia ordens individuais de juízes do distrito nem se esta as substitui; a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Ordem judicial · EUA",
+      "titulo": "Corte federal dos EUA: quem assina *responde pela IA.*",
+      "assinatura": true,
+      "rodape": "Standing Order 2026-05 · 21/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Em Nova Jersey, tribunal federal cobra checar até as *referências aos autos.*",
+      "contexto": "A ordem vale para todo o distrito e nomeia três riscos da IA generativa em peças. Um deles é a referência inexistente ou sem suporte ao processo."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "A norma",
+      "titulo": "Uma página, efeito imediato",
+      "blocos": [
+        "A juíza-chefe Renee Marie Bumb assinou a ordem em 21/12/2026. Vale para advogados e para litigantes sem advogado.",
+        "O texto não proíbe a IA, não exige declaração de uso nem certificado e *não cria procedimento próprio.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A ordem",
+      "titulo": "Dois comandos *para quem assina*",
+      "cartoes": [
+        {
+          "t": "Quem assina responde",
+          "d": "Quem assina responde pela peça sob a Rule 11, tenha a IA redigido ou não qualquer parte dela. Sanções: medida não pecuniária, multa ao juízo ou honorários e despesas da outra parte.",
+          "destaque": true
+        },
+        {
+          "t": "Conferir antes",
+          "d": "A ordem adverte contra protocolar peça redigida com IA generativa sem antes conferir sua exatidão."
+        }
+      ],
+      "ressalva": "Reforça dever que já existia, não cria regra nova. Não foi verificado se havia ordens individuais de juízes do distrito nem se esta as substitui.",
+      "fonte": "Standing Order 2026-05, District of New Jersey. PDF lido em njd.uscourts.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Antes de assinar: *conferiu os autos?*",
+      "pontos": [
+        {
+          "t": "A assinatura responde",
+          "d": "Na ordem, quem assina responde pela peça, tenha a IA redigido ou não qualquer parte dela. Declarar o uso não é exigido."
+        },
+        {
+          "t": "Os autos entram na conta",
+          "d": "A ordem inclui a referência inexistente aos autos, não só o precedente. Para a curadoria, é a checagem manual mais custosa."
+        },
+        {
+          "t": "Dois modelos de controle",
+          "d": "Tribunais dos EUA se dividem entre exigir declaração de uso e exigir verificação. A leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso e usa IA"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*74* itens triados. *3* entregues.",
+      "texto": "Hoje: tribunal dos EUA cobra checagem de peça feita com IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A juíza-chefe do distrito federal de Nova Jersey (EUA), Renee Marie Bumb, assinou em 21/12/2026 a Standing Order 2026-05, para advogados e litigantes sem advogado. A ordem adverte contra protocolar peça redigida com IA generativa sem conferir sua exatidão e fixa que quem assina responde por ela sob a Rule 11, regra que prevê sanções, tenha a IA redigido ou não qualquer parte. Entre os riscos nomeados está a referência inexistente aos próprios autos.\n\nRessalva: a ordem reforça dever que já existia, não cria regra nova. Não proíbe a IA nem exige declaração de uso. Não foi verificado se havia ordens individuais de juízes do distrito nem se esta as substitui.\n\nPara quem advoga: o risco alcança a remissão a folhas e documentos dos autos, ponto em que, na leitura da curadoria, a verificação manual é mais custosa. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #inteligenciaartificial #advocacia #contencioso #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Corte americana:",
+        "quem assina",
+        "responde",
+        "*pela IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A ordem",
+      "texto": "Checar *antes de protocolar.*"
+    },
+    "achado": {
+      "texto": "A corte americana cobra checagem *até das referências aos autos.*",
+      "nota": "Distrito de Nova Jersey · EUA · 21/12/2026"
+    },
+    "ressalva": {
+      "texto": "Reforça dever já existente. Ordens anteriores do distrito *não foram verificadas.*"
+    },
+    "importa": {
+      "texto": "Conferir cada remissão *antes de assinar.*",
+      "nota": "Leitura da curadoria: remissão a folhas e documentos é a checagem mais custosa. A leitura para o Brasil é inferência."
+    }
+  }
+}
