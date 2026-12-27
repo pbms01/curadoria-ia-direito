@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-27",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Nenhum dos 3 itens é, em si, ato judicial ou norma nova. O item 1 é o único ancorado em decisão de órgão de controle (Acórdão 634/2025 do Plenário do TCU) e em norma brasileira (Lei 9.784/1999 e LGPD), com consequência acionável para quem advoga em previdenciário e administrativo (critérios 2 e 3). Os itens 2 e 3 são preprints do arXiv.",
+  "paragrafo": "Artigo de opinião de Tania Giandoni Wolkoff, publicado no ConJur em 26/12/2026, discute a negativa automatizada de benefícios na Administração Pública Federal. O ponto de partida é o Acórdão 634/2025 do Plenário do TCU (relator ministro Aroldo Cedraz), que auditou indeferimentos no INSS e encontrou desconformidade de 13,20% nas análises manuais e de 10,94% nas inteiramente automáticas, com comunicação genérica dos fundamentos da negativa. A autora confronta o dever de motivação do art. 50 da Lei 9.784/1999 com o art. 20 da LGPD, que trata da revisão de decisão tomada unicamente por tratamento automatizado, e sustenta que fórmula como \"inconsistência cadastral\" comunica a negativa sem motivá-la. Para quem advoga, o texto separa quatro vias do administrado (acesso aos autos e à motivação, retificação de dados, revisão da decisão automatizada e recurso). Ressalva: é opinião, não decisão; o caso narrado é hipotético; o dado é de 2025 e não isola o efeito de IA, porque a análise automática do INSS inclui regras determinísticas; os dispositivos legais não foram conferidos em fonte oficial nesta curadoria.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Artigo de opinião · Brasil",
+      "titulo": "INSS: negativa automática *tem de ser motivada.*",
+      "assinatura": true,
+      "rodape": "ConJur · 26/12/2026 · Acórdão 634/2025-TCU"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "TCU: desconformidade em 10,94% das análises inteiramente automáticas *do INSS.*",
+      "contexto": "A auditoria de negativas de benefícios apontou comunicação genérica dos motivos. Nas análises manuais, o índice foi de 13,20%. O acórdão é de 2025."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O artigo",
+      "titulo": "Três cenários, os mesmos dados",
+      "blocos": [
+        "No ConJur, Tania Giandoni Wolkoff testa três cenários: a servidora que confere, o aval em lote e a negativa só do sistema.",
+        "Para a autora, fórmula como \"inconsistência cadastral\" comunica a negativa, *mas não a motiva.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "O dado do TCU e *a tese do artigo*",
+      "cartoes": [
+        {
+          "t": "Dado do TCU",
+          "d": "Acórdão 634/2025, relator ministro Aroldo Cedraz: desconformidade de 13,20% nas análises manuais e de 10,94% nas inteiramente automáticas de negativas do INSS.",
+          "destaque": true
+        },
+        {
+          "t": "Tese do artigo",
+          "d": "A notificação deve trazer fato decisivo, critério normativo e nexo. No aval em lote, a assinatura humana deixa de afastar o regime da decisão automatizada."
+        }
+      ],
+      "ressalva": "Opinião, com caso hipotético. O dado, de 2025, não isola a IA: análise automática inclui regras determinísticas. Leis não conferidas em fonte oficial.",
+      "fonte": "Artigo de Tania G. Wolkoff, ConJur, 26/12/2026. Acórdão 634/2025-TCU conferido em notícia do TCU.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Negativa genérica do INSS? *Há quatro vias.*",
+      "pontos": [
+        {
+          "t": "Acesso e retificação",
+          "d": "Segundo o artigo, o administrado pode pedir acesso aos autos e à motivação e a retificação de dados (art. 18, III, da LGPD)."
+        },
+        {
+          "t": "Revisão e recurso",
+          "d": "O artigo aponta ainda a revisão da decisão automatizada (art. 20 da LGPD) e o recurso (art. 56 da Lei 9.784/1999)."
+        },
+        {
+          "t": "Aval em lote",
+          "d": "No artigo, confirmar em lote, sem lastro documental, é o ponto em que a assinatura humana deixa de afastar a decisão automatizada."
+        }
+      ],
+      "envio": "Envie a quem atua em direito previdenciário"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*53* itens triados. *3* entregues.",
+      "texto": "Hoje: negativa automática do INSS e o dever de motivar. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Em artigo de opinião publicado no ConJur em 26/12/2026, Tania Giandoni Wolkoff sustenta que negar benefício com fórmula como \"inconsistência cadastral\" comunica a negativa, mas não a motiva. A base é o Acórdão 634/2025 do Plenário do TCU (relator ministro Aroldo Cedraz, sessão de 26/03/2025), que auditou indeferimentos no INSS: desconformidade de 13,20% nas análises manuais e de 10,94% nas inteiramente automáticas.\n\nRessalva: é opinião, não decisão, e o caso narrado é hipotético. O dado é de 2025 e não isola o efeito de IA, porque a análise automática do INSS inclui regras determinísticas. Os dispositivos legais citados não foram conferidos em fonte oficial nesta curadoria.\n\nPara quem advoga: o artigo separa quatro vias do administrado. São o acesso aos autos e à motivação, a retificação de dados, a revisão da decisão automatizada (LGPD) e o recurso (Lei 9.784/1999).\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitoprevidenciario #inss #lgpd #advocacia",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "O INSS nega",
+        "por algoritmo",
+        "*e deve motivar.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A tese",
+      "texto": "Inconsistência cadastral *não é motivação.*"
+    },
+    "achado": {
+      "texto": "TCU: falhas em negativas automáticas *e manuais.*",
+      "nota": "Desconformidade: 10,94% e 13,20% · INSS, 2025"
+    },
+    "ressalva": {
+      "texto": "Opinião, com caso hipotético. A auditoria *não separa o efeito da IA.*"
+    },
+    "importa": {
+      "texto": "Há quatro vias *contra a negativa.*",
+      "nota": "Segundo o artigo: acesso aos autos e à motivação, retificação, revisão e recurso. Leis não conferidas em fonte oficial."
+    }
+  }
+}

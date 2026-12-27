@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.26,
+  "palavras": 61,
+  "capa_ms": 2620,
+  "gancho_px": 132,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 2.973,
+      "t1": 3.023,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 3.023,
+      "fala_inicio": 3.223,
+      "fala_fim": 9.409,
+      "t1": 9.459,
+      "palavras": 14
+    },
+    {
+      "tempo": 3,
+      "t0": 9.459,
+      "fala_inicio": 9.659,
+      "fala_fim": 18.299,
+      "t1": 18.349,
+      "palavras": 22
+    },
+    {
+      "tempo": 4,
+      "t0": 18.349,
+      "fala_inicio": 18.549,
+      "fala_fim": 24.459,
+      "t1": 25.259,
+      "palavras": 17
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.023
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.023,
+      "t1": 5.823
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 5.823,
+      "t1": 9.459
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 9.459,
+      "t1": 15.079
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.079,
+      "t1": 18.349
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 18.349,
+      "t1": 25.259
+    }
+  ],
+  "falas": [
+    "O INSS nega por algoritmo e deve motivar.",
+    "A tese: Inconsistência cadastral não é motivação. TCU: falhas em negativas automáticas e manuais.",
+    "Ressalva: Opinião, com caso hipotético. A auditoria não separa o efeito da IA. Para quem advoga, Há quatro vias contra a negativa.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 4969477,
+  "sha256": "be1bdd571cb0b683c72138ed904d427ab39f71738df7809d95c5a4c418e61499",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "O INSS se nega por algoritmo e deve motivar.",
+      "distancia": 0.125
+    },
+    {
+      "tempo": 2,
+      "ouvido": "A tese inconsistência cadastral não é motivação.  TCU, falhas em negativas automáticas e manuais.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva opinião com caso hipotético.  A auditoria não separa o efeito da inteligência artificial para quem advoga a quatro vias  contra a negativa.",
+      "distancia": 0.087
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}
