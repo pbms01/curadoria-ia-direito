@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-28",
+  "item_escolhido": 1,
+  "itens_entregues": 2,
+  "criterio": "A curadoria entregou 2 de 3 itens, e nenhum é ato novo: ambos são artigos de opinião. O item 1 trata de sanções judiciais já aplicadas (multa por litigância de má-fé e comunicação à OAB por precedente inexistente), em jurisdição brasileira, com dever acionável de conferência de citações (critérios 1 a 3). O item 2 discute projeto de lei sobre direitos autorais no treinamento de IA, sem efeito direto na prática de quem advoga.",
+  "paragrafo": "Artigo de opinião de Fernanda Bardi, publicado no JOTA em 27/12/2026, informa que o Observatório da IA na Justiça, mantido pela autora, reúne 92 casos brasileiros com erro de citação, conferidos na fonte oficial, e que nem todos confirmam o uso de IA. O texto retoma decisões já noticiadas. A 6ª Câmara Civil do TJSC multou a parte por litigância de má-fé e mandou comunicar a OAB/SC depois que o advogado atribuiu precedentes inexistentes ao \"uso inadvertido\" do ChatGPT. Segundo a autora, a 6ª Turma do TST aplicou penalidade pecuniária diretamente ao advogado, ao passo que, para o STJ, essa responsabilidade se apura em ação própria (art. 32 do Estatuto da Advocacia). Para quem advoga, o artigo defende a conferência de existência, fidelidade, vigência e contexto de cada citação como etapa obrigatória do fluxo. Ressalva: é opinião; os 92 casos não foram verificados, porque o artigo não traz link; das decisões citadas, só a do TJSC, de 2025, foi conferida em página oficial; as do TST e do TRT-2 e a posição atribuída ao STJ não foram verificadas.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Artigo de opinião · Brasil",
+      "titulo": "Artigo conta 92 casos de citação com erro. *Tribunais multam.*",
+      "assinatura": true,
+      "rodape": "JOTA · artigo de Fernanda Bardi · 27/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Advogado atribuiu ao ChatGPT precedentes inexistentes. *A parte levou multa.*",
+      "contexto": "A 6ª Câmara Civil do TJSC aplicou multa de 10% do valor da causa por litigância de má-fé e mandou comunicar a OAB/SC. Decisão de fevereiro de 2025."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O artigo",
+      "titulo": "92 casos, IA nem sempre confirmada",
+      "blocos": [
+        "No JOTA, Fernanda Bardi diz que o Observatório da IA na Justiça reúne 92 casos brasileiros com erro de citação.",
+        "Hipótese da autora: raciocínio motivado. O modelo entrega o precedente que o advogado *gostaria que existisse.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Multa à parte ou *pena ao advogado?*",
+      "cartoes": [
+        {
+          "t": "No TST",
+          "d": "Segundo a autora, a 6ª Turma multou a empresa e aplicou penalidade pecuniária diretamente ao advogado, em fevereiro de 2026. A 1ª Turma multou a parte e oficiou a OAB.",
+          "destaque": true
+        },
+        {
+          "t": "No STJ",
+          "d": "Ainda segundo a autora, a responsabilidade do advogado por dano processual se apura em ação própria (art. 32 do Estatuto da Advocacia)."
+        }
+      ],
+      "ressalva": "Opinião. Os 92 casos, as decisões do TST e a posição do STJ não foram verificados. Só a decisão do TJSC, de 2025, foi conferida em página oficial.",
+      "fonte": "Artigo de Fernanda Bardi, JOTA, 27/12/2026, lido no feed RSS. TJSC: página oficial do tribunal, 18/02/2025.",
+      "fonte_primaria": false
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Cada citação pede *quatro conferências.*",
+      "pontos": [
+        {
+          "t": "O que conferir",
+          "d": "A autora defende checar existência, fidelidade, vigência e contexto de cada citação, como etapa obrigatória do fluxo."
+        },
+        {
+          "t": "Quem responde pela multa",
+          "d": "Pelo artigo, o CPC faz a multa recair sobre o litigante. A pena direta ao advogado, atribuída ao TST, não foi verificada."
+        },
+        {
+          "t": "Comunicação à OAB",
+          "d": "O TJSC mandou comunicar a OAB/SC. O artigo remete à Recomendação 001/2024 do Conselho Federal da OAB."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *2 notícias* da curadoria de hoje.",
+      "funil": "*80* itens triados. *2* entregues.",
+      "texto": "Hoje: artigo conta 92 casos de erro de citação no Brasil. A outra está no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Em artigo de opinião no JOTA (27/12/2026), a advogada Fernanda Bardi informa que o Observatório da IA na Justiça, que ela mantém, reúne 92 casos brasileiros com erro de citação. O texto retoma decisão da 6ª Câmara Civil do TJSC, de fevereiro de 2025: multa de 10% do valor da causa à parte e comunicação à OAB/SC, depois que o advogado atribuiu precedentes inexistentes ao ChatGPT.\n\nRessalva: é opinião. A contagem não foi verificada (o artigo não traz link) e, segundo a autora, nem todos os casos confirmam uso de IA. Das decisões citadas, só a do TJSC foi conferida em página oficial; as do TST e a posição atribuída ao STJ, não.\n\nPara quem advoga: segundo a autora, uma turma do TST puniu diretamente o advogado, mas, para o STJ, essa responsabilidade se apura em ação própria. Ela defende conferir existência, fidelidade, vigência e contexto de cada citação.\n\nEsta é 1 das 2 notícias da curadoria de hoje. A outra está no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #inteligenciaartificial #processocivil #litiganciademafe",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Tribunais multam",
+        "por citação",
+        "*que não existe.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "Diz o artigo",
+      "texto": "Noventa e dois casos de *erro de citação.*"
+    },
+    "achado": {
+      "texto": "O tribunal catarinense multou a parte e *comunicou a OAB.*",
+      "nota": "Por precedente inexistente · TJSC · fev/2025"
+    },
+    "ressalva": {
+      "texto": "Opinião. A contagem não foi verificada, e a decisão *não é recente.*"
+    },
+    "importa": {
+      "texto": "Conferir cada citação é *etapa obrigatória.*",
+      "nota": "Segundo a autora, nem todo caso confirma uso de IA. Ela pede checar existência, fidelidade, vigência e contexto."
+    }
+  }
+}

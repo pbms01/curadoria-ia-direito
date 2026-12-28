@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 23.94,
+  "palavras": 66,
+  "capa_ms": 2360,
+  "gancho_px": 114,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 2.674,
+      "t1": 2.724,
+      "palavras": 7
+    },
+    {
+      "tempo": 2,
+      "t0": 2.724,
+      "fala_inicio": 2.924,
+      "fala_fim": 9.516,
+      "t1": 9.566,
+      "palavras": 21
+    },
+    {
+      "tempo": 3,
+      "t0": 9.566,
+      "fala_inicio": 9.766,
+      "fala_fim": 17.617,
+      "t1": 17.667,
+      "palavras": 22
+    },
+    {
+      "tempo": 4,
+      "t0": 17.667,
+      "fala_inicio": 17.867,
+      "fala_fim": 23.136,
+      "t1": 23.936,
+      "palavras": 16
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 2.724
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 2.724,
+      "t1": 6.104
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 6.104,
+      "t1": 9.566
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 9.566,
+      "t1": 13.926
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 13.926,
+      "t1": 17.667
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 17.667,
+      "t1": 23.936
+    }
+  ],
+  "falas": [
+    "Tribunais multam por citação que não existe.",
+    "Diz o artigo: Noventa e dois casos de erro de citação. O tribunal catarinense multou a parte e comunicou a OAB.",
+    "Ressalva: Opinião. A contagem não foi verificada, e a decisão não é recente. Para quem advoga, Conferir cada citação é etapa obrigatória.",
+    "A outra notícia de hoje está no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 4753700,
+  "sha256": "1ae06fee01040945ac93c51e19269492b6894cd77c9b3096d0b24b483b8d6b4a",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Tribunais mutam por citação que não existe.",
+      "distancia": 0.143
+    },
+    {
+      "tempo": 2,
+      "ouvido": "Diz o artigo 92 casos de erro de citação.  O tribunal catarinense mutou a parte e comunicou ao AB.",
+      "distancia": 0.143
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva opinião, a contagem não foi verificada e a decisão não é recente.  Para quem advoga, conferir cada citação é etapa obrigatória.",
+      "distancia": 0.045
+    },
+    {
+      "tempo": 4,
+      "ouvido": "A outra notícia de hoje está no grupo Premium, link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}
