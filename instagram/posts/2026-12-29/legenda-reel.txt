@@ -1,0 +1,11 @@
+O substitutivo da Câmara ao Marco Legal da IA (PL 2.338/2023), apresentado em 16/12/2026 pelo relator, deputado Aguinaldo Ribeiro, não reproduz a regra do Senado que obrigava o poder público, ao contratar IA de alto risco, a garantir acesso aos bancos de dados, portabilidade e padrão mínimo de metadados (os dados que descrevem outros dados). Quem aponta é Vinicius Abrantes, em artigo de opinião na ConJur (28/12/2026).
+
+Ressalva: o projeto ainda não foi votado, e o mérito ficou para fevereiro de 2027. A omissão foi conferida no PDF oficial da Câmara, mas a regra do Senado, só pela descrição do relatório.
+
+Para quem advoga: segundo o autor, o CNJ padroniza os dados do processo, mas os da atuação (tese, risco, valor provável) dependem do contrato com o fornecedor do sistema. As resoluções do CNJ que ele cita como precedentes não foram verificadas.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+Narração em voz sintética.
+
+#iajuridica #marcolegaldaia #advocacia #governancadedados #direitodigital

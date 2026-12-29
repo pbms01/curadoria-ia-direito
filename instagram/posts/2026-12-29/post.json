@@ -1,0 +1,118 @@
+{
+  "data": "2026-12-29",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Nenhum dos 3 itens é ato judicial, sanção ou norma vigente com efeito direto na advocacia. O item 1 é o que mais se aproxima do critério 1: trata de texto normativo em tramitação (substitutivo da Câmara ao PL 2.338/2023), com a omissão conferida no PDF oficial, em jurisdição brasileira (critério 2) e com consequência acionável, a cláusula contratual de acesso e portabilidade de dados (critério 3). O item 2 é análise comparativa de lei estrangeira cujo artigo central não foi lido no original, e o item 3 é preprint.",
+  "paragrafo": "O substitutivo da Câmara ao Marco Legal da IA (PL 2.338/2023), apresentado em 16/12/2026 pelo relator, deputado Aguinaldo Ribeiro, deixou de reproduzir a regra do Senado pela qual o poder público, ao contratar ou adotar sistema de alto risco, deve garantir acesso aos bancos de dados, portabilidade plena e padronização mínima de dados e metadados. O ponto vem de artigo de opinião de Vinicius Abrantes na ConJur, de 28/12/2026, e a omissão foi conferida no PDF oficial da Câmara: o art. 19 do substitutivo prevê protocolos de acesso e registro de uso, explicação e revisão humana e prioridade a modelos abertos, e permite ao CBIA flexibilizar ou dispensar essas obrigações. Para quem advoga, o autor distingue os metadados do processo, padronizados pelo CNJ, dos metadados da atuação (tese, risco, valor provável), que dependem do contrato com o fornecedor do sistema. Ressalva: o projeto ainda não foi votado, e o mérito ficou para fevereiro de 2027; a regra do Senado foi conferida só pela descrição do relatório da Câmara; as resoluções do CNJ citadas pelo autor como precedentes não foram verificadas.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Projeto de lei · Brasil",
+      "titulo": "Marco da IA: texto da Câmara retira dever de *acesso aos dados.*",
+      "assinatura": true,
+      "rodape": "Substitutivo ao PL 2.338/2023 · 16/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Estado que contrata IA de alto risco não precisaria *garantir acesso aos dados.*",
+      "contexto": "É o efeito do substitutivo da Câmara ao Marco Legal da IA, de 16/12/2026. O Senado previa esse dever, com portabilidade e padrão de metadados."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O projeto",
+      "titulo": "O que ficou no art. 19",
+      "blocos": [
+        "O art. 19 do substitutivo prevê protocolos de acesso e registro de uso, explicação, revisão humana e prioridade a modelos abertos.",
+        "O texto ainda permite *flexibilizar ou dispensar* essas obrigações. A votação de mérito ficou para fevereiro de 2027."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Senado previa. *Câmara não reproduz.*",
+      "cartoes": [
+        {
+          "t": "Na Câmara",
+          "d": "O substitutivo não obriga o poder público que contrata IA de alto risco a garantir acesso às bases, portabilidade e padrão de metadados. Conferido no PDF oficial.",
+          "destaque": true
+        },
+        {
+          "t": "No Senado",
+          "d": "Segundo o relatório da própria Câmara, o art. 22 previa acesso aos bancos de dados, portabilidade plena e padronização mínima de dados e metadados."
+        }
+      ],
+      "ressalva": "Projeto ainda não votado: o mérito ficou para fevereiro de 2027. A regra do Senado foi conferida só pela descrição do relatório da Câmara.",
+      "fonte": "PRLP n. 2 ao PL 2.338/2023, de 16/12/2026, PDF oficial da Câmara. Artigo de opinião na ConJur, 28/12/2026.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Seu contrato garante *acesso aos dados?*",
+      "pontos": [
+        {
+          "t": "Dados do processo",
+          "d": "Segundo o autor, os metadados do processo já seguem padrões do CNJ, como o DataJud."
+        },
+        {
+          "t": "Dados da atuação",
+          "d": "Tese, risco e valor provável de cada caso dependem, segundo o autor, do contrato com o fornecedor do sistema."
+        },
+        {
+          "t": "Decreto 13.201/2026",
+          "d": "Trata a governança de dados como base do uso responsável de IA, mas só alcança a administração federal."
+        }
+      ],
+      "envio": "Envie a quem atua em contratos de tecnologia"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*40* itens triados. *3* entregues.",
+      "texto": "Hoje: Marco da IA na Câmara sem regra de portabilidade de dados. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "O substitutivo da Câmara ao Marco Legal da IA (PL 2.338/2023), apresentado em 16/12/2026 pelo relator, deputado Aguinaldo Ribeiro, não reproduz a regra do Senado que obrigava o poder público, ao contratar IA de alto risco, a garantir acesso aos bancos de dados, portabilidade e padrão mínimo de metadados (os dados que descrevem outros dados). Quem aponta é Vinicius Abrantes, em artigo de opinião na ConJur (28/12/2026).\n\nRessalva: o projeto ainda não foi votado, e o mérito ficou para fevereiro de 2027. A omissão foi conferida no PDF oficial da Câmara, mas a regra do Senado, só pela descrição do relatório.\n\nPara quem advoga: segundo o autor, o CNJ padroniza os dados do processo, mas os da atuação (tese, risco, valor provável) dependem do contrato com o fornecedor do sistema. As resoluções do CNJ que ele cita como precedentes não foram verificadas.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #marcolegaldaia #advocacia #governancadedados #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Marco da IA",
+        "pode perder",
+        "*regra de dados.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "No Senado",
+      "texto": "Ao contratar, o Estado devia garantir *acesso aos dados.*",
+      "itens": [
+        {
+          "t": "Acesso às bases",
+          "em": "acesso"
+        },
+        {
+          "t": "Portabilidade"
+        },
+        {
+          "t": "Padrão de metadados"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "O relator na Câmara retirou *a portabilidade de dados.*",
+      "nota": "PL 2.338/2023 · substitutivo de 16/12/2026"
+    },
+    "ressalva": {
+      "texto": "Texto não votado. A regra do Senado *não foi lida no original.*"
+    },
+    "importa": {
+      "texto": "Seus dados dependem *do contrato.*",
+      "nota": "Segundo o autor, tese, risco e valor provável de cada caso dependem do contrato com o fornecedor do sistema."
+    }
+  }
+}
