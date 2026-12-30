@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 26.28,
+  "palavras": 66,
+  "capa_ms": 2500,
+  "gancho_px": 124,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 2.951,
+      "t1": 3.001,
+      "palavras": 7
+    },
+    {
+      "tempo": 2,
+      "t0": 3.001,
+      "fala_inicio": 3.201,
+      "fala_fim": 11.457,
+      "t1": 11.507,
+      "palavras": 20
+    },
+    {
+      "tempo": 3,
+      "t0": 11.507,
+      "fala_inicio": 11.707,
+      "fala_fim": 19.323,
+      "t1": 19.373,
+      "palavras": 22
+    },
+    {
+      "tempo": 4,
+      "t0": 19.373,
+      "fala_inicio": 19.573,
+      "fala_fim": 25.483,
+      "t1": 26.283,
+      "palavras": 17
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.001
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.001,
+      "t1": 7.081
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 7.081,
+      "t1": 11.507
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 11.507,
+      "t1": 15.967
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.967,
+      "t1": 19.373
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.373,
+      "t1": 26.283
+    }
+  ],
+  "falas": [
+    "Regulador americano citou autores que não existiriam.",
+    "A proposta: Uma estimativa sobre criptoativos cita texto de um site. Segundo reportagem americana, autores citados na proposta não existem.",
+    "Ressalva: A inexistência vem só da reportagem. A proposta não foi retificada. Para quem advoga, Conferir que a citação existe não basta.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 5603024,
+  "sha256": "1c9b1269369754d927bcf0f143382b74e13c13b14f1ad53f498684cd6eeb40ba",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Regulador americano citou autores que não existiriam.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "A proposta, uma estimativa sobre criptoativo, cita texto de um site.  Segundo reportagem americana, autores citados na proposta não existem.",
+      "distancia": 0.05
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva a inexistência vem só da reportagem.  A proposta não foi retificada.  Para quem advoga, conferir que a citação existe não basta.",
+      "distancia": 0.045
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}

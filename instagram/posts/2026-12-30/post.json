@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-30",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Nenhum dos 3 itens é ato judicial, sanção ou norma vigente com efeito direto na advocacia. O item 1 é o que mais se aproxima do critério 1: trata de ato normativo (proposta de regra da SEC submetida a consulta pública), com a citação conferida no Federal Register. Os itens 2 e 3 são preprints do arXiv, que só venceriam se nenhum item se aproximasse do critério 1. A jurisdição é estrangeira, e a transposição ao Brasil é inferência (critério 2); a consequência acionável é o dever de conferir a autoria da fonte citada, e não só a existência da citação (critério 3).",
+  "paragrafo": "A SEC, agência que regula o mercado de capitais dos EUA, publicou no Federal Register, em 21/08/2026, a proposta de regras para criptoativos (Regulation Crypto Assets, 91 FR 54510). Na análise econômica, o texto estima que havia 248 ICOs (ofertas iniciais de criptoativos) no país até julho de 2025, de 1.096 no mundo. A nota 437 atribui o dado a um texto do site CoinLaw, de 11/07/2025, assinado por dois autores. Segundo reportagem da Futurism, de 29/12/2026, esses autores não existem: as fotos de perfil seriam geradas por IA, UC Berkeley e Universidade de Chicago disseram não ter registro deles e os nomes seriam pseudônimos. Para quem advoga, o caso mostra um vetor diferente da citação inventada em petição: aqui a citação é real, e o problema apontado está na autoria da fonte. Ressalva: a nota e o número foram conferidos no texto oficial, mas a inexistência dos autores repousa só na Futurism; a SEC não respondeu nem retificou a proposta; a página do CoinLaw foi lida em 30/12/2026, sem acesso à versão de julho de 2025.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Proposta de norma · EUA",
+      "titulo": "Proposta da SEC cita dois autores *que não existiriam.*",
+      "assinatura": true,
+      "rodape": "SEC · 91 FR 54510 · nota 437 · 21/08/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "A página citada pela SEC agora cita *a própria proposta da SEC.*",
+      "contexto": "A proposta de regras de criptoativos da SEC, agência dos EUA, apoia um dado em texto do site CoinLaw. Lida em 30/12/2026, a página não traz o dado."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "A norma",
+      "titulo": "O dado e a nota 437",
+      "blocos": [
+        "A análise econômica estima 248 ICOs (ofertas iniciais de criptoativos) nos EUA até julho de 2025, de 1.096 no mundo.",
+        "A nota 437 atribui o dado a texto de 11/07/2025 no site CoinLaw, *assinado por dois autores.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Citação real, *autoria posta em dúvida*",
+      "cartoes": [
+        {
+          "t": "Segundo a Futurism",
+          "d": "Os dois autores não existem: as fotos seriam geradas por IA, duas universidades disseram não ter registro deles e os nomes seriam pseudônimos.",
+          "destaque": true
+        },
+        {
+          "t": "No texto oficial",
+          "d": "A nota 437, na página 54566 do Federal Register, e o trecho dos 248 ICOs foram localizados no texto da proposta, lido no GovInfo."
+        }
+      ],
+      "ressalva": "A inexistência dos autores repousa só na Futurism, sem segunda fonte. A SEC não retificou a proposta. A versão original da página não foi acessada.",
+      "fonte": "91 FR 54510, nota 437, p. 54566 (GovInfo). Sobre os autores: só Futurism, 29/12/2026.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Quem assina a fonte *que você cita?*",
+      "pontos": [
+        {
+          "t": "A citação existe. E a autoria?",
+          "d": "A nota 437 remete a uma página que existe. Segundo a Futurism, os autores indicados na nota é que não existem."
+        },
+        {
+          "t": "A página citada muda",
+          "d": "A página do CoinLaw registra alteração em 11/11/2026. Lida em 30/12/2026, não traz os números e cita a proposta da SEC."
+        },
+        {
+          "t": "Norma em consulta pública",
+          "d": "O dado integra a análise econômica da proposta. A SEC não respondeu ao pedido de comentário. A leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em direito regulatório"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*62* itens triados. *3* entregues.",
+      "texto": "Hoje: proposta da SEC cita autores que não existiriam. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A SEC, reguladora do mercado de capitais dos EUA, publicou em 21/08/2026 proposta de regras para criptoativos (91 FR 54510). Ela estima 248 ofertas iniciais de criptoativos no país, e a nota 437 atribui o número a texto do site CoinLaw assinado por dois autores. Segundo a Futurism (29/12/2026), eles não existem: fotos que seriam geradas por IA, universidades sem registro deles e nomes que seriam pseudônimos.\n\nRessalva: a nota e o número foram conferidos no texto oficial. A inexistência dos autores repousa só na reportagem. A SEC não comentou nem retificou a proposta. A página do CoinLaw, lida em 30/12/2026, não traz os números e cita a própria proposta da SEC; a versão original não foi acessada.\n\nPara quem advoga: a citação existe, e o problema apontado está em quem assina a fonte. Conferir se a referência existe não basta. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #regulacao #criptoativos #advocacia #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Regulador",
+        "americano citou",
+        "autores que",
+        "*não existiriam.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A proposta",
+      "texto": "Uma estimativa sobre criptoativos cita *texto de um site.*"
+    },
+    "achado": {
+      "texto": "Segundo reportagem americana, autores citados na proposta *não existem.*",
+      "nota": "Futurism, 29/12/2026 · SEC, 91 FR 54510"
+    },
+    "ressalva": {
+      "texto": "A inexistência vem só da reportagem. A proposta *não foi retificada.*"
+    },
+    "importa": {
+      "texto": "Conferir que a citação existe *não basta.*",
+      "nota": "O site citado (CoinLaw) foi lido em 30/12/2026, sem acesso à versão original. A leitura para o Brasil é inferência."
+    }
+  }
+}
