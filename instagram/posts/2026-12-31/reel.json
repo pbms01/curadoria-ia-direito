@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 25.34,
+  "palavras": 66,
+  "capa_ms": 3940,
+  "gancho_px": 118,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 4.039,
+      "t1": 4.089,
+      "palavras": 8
+    },
+    {
+      "tempo": 2,
+      "t0": 4.089,
+      "fala_inicio": 4.289,
+      "fala_fim": 11.713,
+      "t1": 11.763,
+      "palavras": 20
+    },
+    {
+      "tempo": 3,
+      "t0": 11.763,
+      "fala_inicio": 11.963,
+      "fala_fim": 18.385,
+      "t1": 18.435,
+      "palavras": 21
+    },
+    {
+      "tempo": 4,
+      "t0": 18.435,
+      "fala_inicio": 18.635,
+      "fala_fim": 24.544,
+      "t1": 25.344,
+      "palavras": 17
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 4.089
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 4.089,
+      "t1": 7.969
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 7.969,
+      "t1": 11.763
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 11.763,
+      "t1": 15.323
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.323,
+      "t1": 18.435
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 18.435,
+      "t1": 25.344
+    }
+  ],
+  "falas": [
+    "Tribunais punem citação falsa, com IA ou sem.",
+    "O levantamento: Mais de mil processos com citação falsa reconhecida. Na maioria, a Justiça determinou multa ou ofício à OAB.",
+    "Ressalva: Não é dado oficial, e nenhum caso pôde ser auditado. Para quem advoga, A sanção não variou com a ferramenta.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 5104198,
+  "sha256": "9adacc25b653349c37edfe5edee0600d3af2a950440cca986c3f71a1b1229e49",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Tribunais punem citação falsa com inteligência artificial ou sem.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O levantamento, mais de mil processos com citação falsa reconhecida.  Na maioria, a justiça determinou multa ou ofício ao AB.",
+      "distancia": 0.1
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Essalva não é dado oficial e nenhum caso pode ser auditado.  Para quem advoga, a sanção não variou com a ferramenta.",
+      "distancia": 0.095
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-31",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Critério 1 em substância: o item 1 documenta, em agregado, sanções aplicadas por tribunais brasileiros (multa e ofício à OAB) por citação falsa reconhecida pelo próprio órgão julgador, com efeito direto na prática de quem advoga, embora a fonte seja levantamento independente, e não um ato. O item 2 também é ato judicial (negativa de liminar nos EUA), mas com efeito indireto na advocacia, e o critério 2 (jurisdição brasileira) desempata a favor do item 1; o item 3 é artigo de opinião.",
+  "paragrafo": "Um levantamento independente publicado em 29/12/2026 (Curso com IA, de Marcelo Piton) buscou 28 expressões, como “precedentes inexistentes” e “jurisprudência fictícia”, no Diário de Justiça Eletrônico Nacional, entre 25/12/2025 e 29/12/2026. Contou 1.175 processos em que o próprio órgão julgador reconheceu, como fato ou forte indício, citação inexistente ou de conteúdo inventado. Em 520 deles (44%), a decisão apontou uso, ou possível uso, de IA. Houve multa em 629 processos e ofício à OAB em 403, e a proporção com multa ou ofício foi de 62% nos casos ligados a IA e também nos demais. Para quem advoga, o dado indica que a resposta sancionatória não variou com a atribuição a IA, o que interessa à discussão sobre responsabilidade profissional. Ressalva: não é dado oficial (o CNJ não participou); nenhum caso individual pôde ser auditado, porque a página não divulga números de processo; a classificação foi feita com IA (Claude), com conferência manual de 50 casos sorteados (48 mantidos); a página fica no site do curso pago do autor e é atualizada diariamente, com números lidos em 31/12/2026.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Levantamento · Brasil",
+      "titulo": "Juízes apontam citação falsa em *1.175 processos.*",
+      "assinatura": true,
+      "rodape": "Curso com IA · DJEN · 29/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Citação falsa rendeu multa ou ofício à OAB em 62% dos casos, *com IA ou sem.*",
+      "contexto": "Levantamento contou 1.175 processos, no Diário de Justiça Eletrônico Nacional, em que o próprio julgador reconheceu citação falsa. Não é dado oficial."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O estudo",
+      "titulo": "Como a contagem foi feita",
+      "blocos": [
+        "Busca por 28 expressões, como “jurisprudência fictícia”, em publicações do DJEN de 25/12/2025 a 29/12/2026.",
+        "Alegação da parte contrária não bastou. A leitura foi feita com IA, e o autor *conferiu 50 casos sorteados.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O achado",
+      "titulo": "Multa em 629 processos, *ofício à OAB em 403*",
+      "cartoes": [
+        {
+          "t": "Sanção",
+          "d": "Multa em 629 processos e ofício à OAB em 403 (300 com ambos). A proporção com multa ou ofício foi de 62% nos casos ligados a IA e também nos demais.",
+          "destaque": true
+        },
+        {
+          "t": "Menção a IA",
+          "d": "Em 520 dos 1.175 processos (44%), a própria decisão apontou uso, ou possível uso, de IA. A Justiça estadual concentra 930 casos."
+        }
+      ],
+      "ressalva": "Não é dado oficial. Nenhum caso pôde ser auditado: a página não divulga números de processo. Classificação feita com IA, conferida só em 50 casos.",
+      "fonte": "Página do levantamento (Curso com IA, de Marcelo Piton), no site do curso pago do autor. Lida em 31/12/2026.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Citação falsa: *o risco independe da IA*",
+      "pontos": [
+        {
+          "t": "A sanção não variou com a IA",
+          "d": "Segundo o levantamento, multa ou ofício à OAB apareceram em 62% dos casos, tenha ou não a decisão apontado uso de IA."
+        },
+        {
+          "t": "Onde os casos se concentram",
+          "d": "Justiça estadual, 930; Trabalho, 163; Federal, 64; STJ, 18. A página adverte que os números não servem para comparar tribunais."
+        },
+        {
+          "t": "Leia o número com cautela",
+          "d": "A página diz que o total é um mínimo e é atualizada todo dia. Os valores aqui são os lidos em 31/12/2026."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*49* itens triados. *3* entregues.",
+      "texto": "Hoje: levantamento conta 1.175 processos com citação falsa. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "Um levantamento publicado em 29/12/2026 (Curso com IA, de Marcelo Piton) buscou 28 expressões no Diário de Justiça Eletrônico Nacional e contou 1.175 processos, de 25/12/2025 a 29/12/2026, em que o próprio órgão julgador reconheceu citação inexistente ou inventada. Em 520 (44%), a decisão apontou uso, ou possível uso, de IA. Houve multa em 629 e ofício à OAB em 403.\n\nRessalva: não é dado oficial, o CNJ não participou. Nenhum caso pôde ser auditado, porque a página não divulga números de processo. A classificação foi feita com IA (Claude), com 50 casos conferidos à mão (48 mantidos). A página fica no site do curso pago do autor e muda todo dia: números lidos em 31/12/2026.\n\nPara quem advoga: multa ou ofício apareceram em 62% dos casos, tenha ou não a decisão apontado IA. O dado interessa a quem discute responsabilidade profissional independente da ferramenta.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #advocacia #oab #jurisprudencia #inteligenciaartificial",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Tribunais punem",
+        "citação falsa,",
+        "*com IA ou sem.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O levantamento",
+      "texto": "Mais de mil processos com *citação falsa reconhecida.*",
+      "itens": [
+        {
+          "t": "Multa: 629"
+        },
+        {
+          "t": "Ofício à OAB: 403"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "Na maioria, a Justiça determinou *multa ou ofício à OAB.*",
+      "nota": "62% dos 1.175 processos com citação falsa"
+    },
+    "ressalva": {
+      "texto": "Não é dado oficial, e *nenhum caso pôde ser auditado.*"
+    },
+    "importa": {
+      "texto": "A sanção não variou *com a ferramenta.*",
+      "nota": "Segundo o levantamento: 62% com multa ou ofício, com menção a IA ou sem. A classificação dos casos foi feita com IA."
+    }
+  }
+}
