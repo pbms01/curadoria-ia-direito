@@ -1,0 +1,105 @@
+{
+  "data": "2027-01-01",
+  "item_escolhido": 1,
+  "itens_entregues": 3,
+  "criterio": "Critério 1: o item 1 é o único ato judicial consumado, um acórdão que anula sentença, com consequência processual verificável e íntegra conferida. O item 2 é minuta de opinião ética ainda aberta a comentários e o item 3 é preprint. Os dois atos são estrangeiros, de modo que o critério 2 não desempata; o item 1 ainda oferece tese probatória acionável (critério 3): o mesmo precedente citado com proposições contraditórias como indício de IA não conferida.",
+  "paragrafo": "A Alta Corte de Délhi (High Court of Delhi), em acórdão de 16/12/2026 com voto da juíza Prathiba M. Singh, anulou a sentença de uma corte comercial que condenara a operadora da companhia aérea Akasa Air a pagar 10,88 milhões de rúpias a uma agência que reservara 640 assentos. A empresa sustentou que a sentença usou IA e atribuiu a precedentes proposições inexistentes, o que o advogado da parte contrária admitiu em audiência. A corte verificou que o mesmo precedente foi parafraseado com proposições contraditórias em pontos distintos e concluiu que houve uso de IA sem o devido exame do julgador. Para quem advoga, o caso traz um indício verificável de IA não conferida em decisão judicial e registra a vedação de inserir peças do processo em plataformas públicas de IA. Ressalva: a corte também reconheceu erro de mérito, o processo volta à primeira instância, só para alegações finais, o regulamento invocado é minuta conhecida só pelo acórdão, lido em cópia hospedada pelo Bar and Bench, e a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Decisão judicial · Índia",
+      "titulo": "Tribunal indiano conclui que sentença usou IA. *E anula a decisão.*",
+      "assinatura": true,
+      "rodape": "RFA(COMM) 284/2026 · Délhi · 16/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "Na mesma sentença, um precedente com *duas teses opostas.*",
+      "contexto": "A Alta Corte de Délhi, na Índia, viu uso de IA sem o devido exame do juiz e anulou a condenação de uma companhia aérea."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O caso",
+      "titulo": "640 assentos e uma condenação",
+      "blocos": [
+        "Uma corte comercial condenou a operadora da Akasa Air a pagar 10,88 milhões de rúpias a uma agência que reservara 640 assentos.",
+        "No recurso, a empresa apontou uso de IA. O advogado da agência admitiu *proposições inexistentes* atribuídas a precedentes."
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "A decisão",
+      "titulo": "Sentença anulada, *juiz no circuito*",
+      "cartoes": [
+        {
+          "t": "Anulada",
+          "d": "Para a corte, houve uso de IA sem o devido exame do juiz. Também houve erro de mérito: o valor total dos bilhetes foi tratado como lucro cessante.",
+          "destaque": true
+        },
+        {
+          "t": "Conduta",
+          "d": "O acórdão afirma que o juiz no circuito é obrigatório e veda inserir peças do processo em plataformas públicas de IA, mesmo para resumo."
+        }
+      ],
+      "ressalva": "Houve também erro de mérito, e o caso volta à 1ª instância. Regras de IA: minuta conhecida só pelo acórdão, lido em cópia da imprensa.",
+      "fonte": "RFA(COMM) 284/2026, High Court of Delhi, 16/12/2026. Íntegra assinada, em cópia hospedada pelo Bar and Bench.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "Você confere os precedentes *da sentença?*",
+      "pontos": [
+        {
+          "t": "Alucinação também em sentença",
+          "d": "Segundo a apelante, a sentença atribuiu a precedentes proposições que eles não continham. O advogado da outra parte admitiu."
+        },
+        {
+          "t": "Um indício verificável",
+          "d": "A corte comparou os trechos: o mesmo precedente aparecia com proposições contraditórias em pontos distintos da sentença."
+        },
+        {
+          "t": "Autos fora de IA pública",
+          "d": "O acórdão veda inserir peças do processo em plataformas públicas de IA, mesmo para resumo. A leitura para o Brasil é inferência."
+        }
+      ],
+      "envio": "Envie a quem atua em contencioso cível"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*76* itens triados. *3* entregues.",
+      "texto": "Hoje: tribunal indiano anula sentença que usou IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Alta Corte de Délhi, na Índia, anulou em 16/12/2026 a sentença que condenava a operadora da Akasa Air a pagar 10,88 milhões de rúpias a uma agência que reservara 640 assentos. A corte verificou que o mesmo precedente aparecia com proposições contraditórias e concluiu que houve uso de IA sem o devido exame do juiz.\n\nRessalvas: a corte também reconheceu erro de mérito no cálculo da indenização, e o caso volta à primeira instância, só para alegações finais. As regras de IA invocadas são minuta de regulamento da Suprema Corte indiana, conhecida só pelo acórdão, lido em cópia hospedada pelo Bar and Bench, não no site do tribunal.\n\nPara quem advoga: precedente citado em sentença também se confere na fonte. O acórdão ainda veda inserir peças do processo em plataformas públicas de IA, mesmo para resumo. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #inteligenciaartificial #processocivil #advocacia #direitodigital",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Tribunal anula",
+        "sentença que",
+        "*usou IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "O indício",
+      "texto": "Um precedente com *duas teses opostas.*"
+    },
+    "achado": {
+      "texto": "O tribunal indiano viu IA *sem o devido exame do juiz.*",
+      "nota": "Alta Corte de Délhi · decisão de 16/12/2026"
+    },
+    "ressalva": {
+      "texto": "Houve também erro de mérito. O caso segue. Decisão lida em *cópia da imprensa.*"
+    },
+    "importa": {
+      "texto": "Confira os precedentes *da sentença.*",
+      "nota": "A apelante apontou proposições inexistentes em precedentes. A leitura para o Brasil é inferência."
+    }
+  }
+}

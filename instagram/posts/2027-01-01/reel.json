@@ -1,0 +1,117 @@
+{
+  "template": "v4",
+  "formato": "reel curto 1080x1920 30fps",
+  "voz": "kokoro-v1.0/pf_dora@8d07950c9b6c (fastrtc/kokoro-onnx)",
+  "motor": "kokoro-onnx",
+  "velocidade": 1.1,
+  "voz_sha256": {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "duracao_s": 26.05,
+  "palavras": 65,
+  "capa_ms": 2894,
+  "gancho_px": 142,
+  "tempos": [
+    {
+      "tempo": 1,
+      "t0": 0.0,
+      "fala_inicio": 0.05,
+      "fala_fim": 3.378,
+      "t1": 3.428,
+      "palavras": 6
+    },
+    {
+      "tempo": 2,
+      "t0": 3.428,
+      "fala_inicio": 3.628,
+      "fala_fim": 10.86,
+      "t1": 10.91,
+      "palavras": 19
+    },
+    {
+      "tempo": 3,
+      "t0": 10.91,
+      "fala_inicio": 11.11,
+      "fala_fim": 19.089,
+      "t1": 19.139,
+      "palavras": 23
+    },
+    {
+      "tempo": 4,
+      "t0": 19.139,
+      "fala_inicio": 19.339,
+      "fala_fim": 25.248,
+      "t1": 26.048,
+      "palavras": 17
+    }
+  ],
+  "telas": [
+    {
+      "id": "t0",
+      "tipo": "gancho",
+      "t0": 0.0,
+      "t1": 3.428
+    },
+    {
+      "id": "t1",
+      "tipo": "fato",
+      "t0": 3.428,
+      "t1": 6.568
+    },
+    {
+      "id": "t2",
+      "tipo": "achado",
+      "t0": 6.568,
+      "t1": 10.91
+    },
+    {
+      "id": "t3",
+      "tipo": "ressalva",
+      "t0": 10.91,
+      "t1": 15.87
+    },
+    {
+      "id": "t4",
+      "tipo": "importa",
+      "t0": 15.87,
+      "t1": 19.139
+    },
+    {
+      "id": "t5",
+      "tipo": "cta",
+      "t0": 19.139,
+      "t1": 26.048
+    }
+  ],
+  "falas": [
+    "Tribunal anula sentença que usou IA.",
+    "O indício: Um precedente com duas teses opostas. O tribunal indiano viu IA sem o devido exame do juiz.",
+    "Ressalva: Houve também erro de mérito. O caso segue. Decisão lida em cópia da imprensa. Para quem advoga, Confira os precedentes da sentença.",
+    "As outras duas notícias de hoje estão no grupo Premium. Link nos comentários. Mais detalhes na legenda."
+  ],
+  "bytes": 5233606,
+  "sha256": "e8062570dbfee54bc17b7f091918b2b5e23a2aa903a83ebdcc9b2962792c29a9",
+  "conferencia_fala": [
+    {
+      "tempo": 1,
+      "ouvido": "Tribunal anula sentença que usou inteligência artificial.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 2,
+      "ouvido": "O indício, um precedente com duas teses opostas.  O tribunal indiano viu inteligência artificial sem o devido exame do juiz.",
+      "distancia": 0.0
+    },
+    {
+      "tempo": 3,
+      "ouvido": "Resalva ouve também erro de mérito. O caso segue. Decisão lida em cópia da imprensa.  Para quem advoga, confira os precedentes da sentença.",
+      "distancia": 0.087
+    },
+    {
+      "tempo": 4,
+      "ouvido": "As outras duas notícias de hoje estão no grupo premium.  Link nos comentários.  Mais detalhes na legenda.",
+      "distancia": 0.0
+    }
+  ]
+}
