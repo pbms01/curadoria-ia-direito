@@ -1,0 +1,9 @@
+A Casa Branca divulgou em 22/12/2026 um memorando do Super Intelligence Force aos chefes das agências federais dos EUA. Ele orienta o uso das normas penais, civis e regulatórias já existentes contra ilícitos praticados ou facilitados por IA e afirma que desenvolvedores e usuários respondem quando presentes os elementos do ilícito, inclusive com agentes autônomos.
+
+Ressalvas: é orientação a agências, não lei nova. O documento não tem data nem assinatura, e a data é a da divulgação. Para o GovInfoSecurity, o texto não explica como provar dolo quando um agente invade uma rede sem instrução humana.
+
+Para quem advoga: segundo o memorando, monitoramento, salvaguardas e uso continuado podem indicar participação consciente ou cegueira deliberada. Logs, políticas de uso e registros de supervisão ganham peso como prova. A leitura para o Brasil é inferência.
+
+Esta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.
+
+#iajuridica #direitopenal #compliance #provadigital #inteligenciaartificial

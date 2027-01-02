@@ -1,0 +1,117 @@
+{
+  "data": "2027-01-02",
+  "item_escolhido": 2,
+  "itens_entregues": 3,
+  "criterio": "Os itens 1 e 2 atendem ao critério 1 (decisões judiciais corrigidas em Nova York; memorando executivo que orienta a aplicação da lei pelas agências federais dos EUA) e ambos são estrangeiros com tese transponível, de modo que o critério 2 não desempata. Decide o critério 3: o item 2 traz tese probatória acionável (monitoramento e salvaguardas como indício de participação consciente ou de cegueira deliberada) e teve o documento primário lido na íntegra, enquanto o fato novo do item 1 tem datas e achados não verificados; o item 3 é preprint.",
+  "paragrafo": "A Casa Branca divulgou em 22/12/2026 um memorando do Super Intelligence Force, dirigido aos chefes de todas as agências federais dos EUA, que orienta o uso das normas penais, civis e regulatórias já existentes contra ilícitos praticados ou facilitados por sistemas de IA, com base na Executive Order 14409. O texto afirma que desenvolvedores e usuários respondem quando presentes os elementos do ilícito, inclusive em casos com agentes autônomos, e que fatos sobre desenvolvimento, operação, monitoramento, salvaguardas e uso continuado podem ser relevantes para apurar se pessoas, e em alguns casos empresas, participaram conscientemente do crime ou agiram em cegueira deliberada, isto é, fecharam os olhos de propósito para o ilícito. Para quem advoga, a consequência é probatória: na leitura da curadoria, logs, políticas de uso e registros de supervisão passam a servir de prova do elemento subjetivo. Ressalva: é orientação a agências, não lei nova; o documento não tem data nem assinatura; segundo o GovInfoSecurity, não explica como provar dolo quando um agente invade uma rede sem instrução humana; e a leitura para o Brasil é inferência.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Memorando executivo · EUA",
+      "titulo": "Casa Branca mira crimes com IA. *Quem cria ou usa pode responder.*",
+      "assinatura": true,
+      "rodape": "Memorando SI Force · divulgado em 22/12/2026"
+    },
+    {
+      "tipo": "achado",
+      "rotulo": "O ponto central",
+      "titulo": "O modo de monitorar a IA *pode indicar cegueira deliberada.*",
+      "contexto": "Memorando da Casa Branca a agências federais dos EUA diz que monitoramento e salvaguardas podem mostrar se houve participação consciente no crime."
+    },
+    {
+      "tipo": "texto",
+      "rotulo": "O memorando",
+      "titulo": "Leis atuais contra crimes com IA",
+      "blocos": [
+        "A orientação vai aos chefes de todas as agências federais: usar as normas penais, civis e regulatórias já existentes.",
+        "Desenvolvedores e usuários respondem quando presentes os elementos do ilícito, *inclusive com agentes autônomos.*"
+      ]
+    },
+    {
+      "tipo": "decisao",
+      "rotulo": "O que muda",
+      "titulo": "A supervisão do sistema *vira matéria de prova*",
+      "cartoes": [
+        {
+          "t": "Elemento subjetivo",
+          "d": "Fatos sobre operação, monitoramento, salvaguardas e uso continuado podem indicar se pessoas, e em alguns casos empresas, participaram cientes ou em cegueira deliberada.",
+          "destaque": true
+        },
+        {
+          "t": "Fora do penal",
+          "d": "O memorando registra que algumas normas civis e regulatórias impõem responsabilidade independentemente de dolo."
+        }
+      ],
+      "ressalva": "Orientação a agências sobre leis já existentes, sem data e sem assinatura. Não é lei nova. A leitura para o Brasil é inferência.",
+      "fonte": "Memorando do Super Intelligence Force, 18 páginas, divulgado em 22/12/2026. PDF lido em whitehouse.gov.",
+      "fonte_primaria": true
+    },
+    {
+      "tipo": "pontos",
+      "rotulo": "Por que importa a quem advoga",
+      "titulo": "O cliente registra *como supervisiona a IA?*",
+      "pontos": [
+        {
+          "t": "Registros como prova",
+          "d": "Na leitura da curadoria, logs, políticas de uso e registros de supervisão passam a servir de prova de dolo ou cegueira deliberada."
+        },
+        {
+          "t": "Quatro frentes de risco",
+          "d": "O memorando agrupa as normas em quatro riscos: crianças e famílias, fraude financeira, ataques cibernéticos e segurança nacional."
+        },
+        {
+          "t": "Como provar o dolo?",
+          "d": "Para o GovInfoSecurity, o texto não explica como provar dolo quando um agente invade uma rede sem instrução humana."
+        }
+      ],
+      "envio": "Envie a quem atua em penal e compliance"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Esta é 1 das *3 notícias* da curadoria de hoje.",
+      "funil": "*92* itens triados. *3* entregues.",
+      "texto": "Hoje: Casa Branca mira crimes cometidos com IA. As outras duas estão no grupo Premium IA Jurídica por Dentro.",
+      "passos": [
+        "O link do grupo está nos *comentários*"
+      ],
+      "rodape": "Curadoria Anti-Hype por Pedro Mourão"
+    }
+  ],
+  "legenda": "A Casa Branca divulgou em 22/12/2026 um memorando do Super Intelligence Force aos chefes das agências federais dos EUA. Ele orienta o uso das normas penais, civis e regulatórias já existentes contra ilícitos praticados ou facilitados por IA e afirma que desenvolvedores e usuários respondem quando presentes os elementos do ilícito, inclusive com agentes autônomos.\n\nRessalvas: é orientação a agências, não lei nova. O documento não tem data nem assinatura, e a data é a da divulgação. Para o GovInfoSecurity, o texto não explica como provar dolo quando um agente invade uma rede sem instrução humana.\n\nPara quem advoga: segundo o memorando, monitoramento, salvaguardas e uso continuado podem indicar participação consciente ou cegueira deliberada. Logs, políticas de uso e registros de supervisão ganham peso como prova. A leitura para o Brasil é inferência.\n\nEsta é 1 das 3 notícias da curadoria de hoje. As outras duas estão no grupo Premium IA Jurídica por Dentro. O link de convite está nos comentários deste post.\n\n#iajuridica #direitopenal #compliance #provadigital #inteligenciaartificial",
+  "roteiro": {
+    "gancho": {
+      "linhas": [
+        "Casa Branca",
+        "mira crimes",
+        "cometidos",
+        "*com IA.*"
+      ]
+    },
+    "fato": {
+      "rotulo": "A orientação",
+      "texto": "Quem cria ou usa *pode responder.*",
+      "itens": [
+        {
+          "t": "Desenvolvedores",
+          "em": "cria"
+        },
+        {
+          "t": "Usuários",
+          "em": "usa"
+        }
+      ],
+      "efeito": "acende"
+    },
+    "achado": {
+      "texto": "Para a Casa Branca, o monitoramento *pode entrar na prova do dolo.*",
+      "nota": "Memorando sobre IA · divulgado em 22/12/2026"
+    },
+    "ressalva": {
+      "texto": "Só orienta agências, *não é lei nova.* Sem data nem assinatura."
+    },
+    "importa": {
+      "texto": "Registros de supervisão *podem indicar cegueira deliberada.*",
+      "nota": "Leitura da curadoria. Para o GovInfoSecurity, falta dizer como provar o dolo. A leitura para o Brasil é inferência."
+    }
+  }
+}
